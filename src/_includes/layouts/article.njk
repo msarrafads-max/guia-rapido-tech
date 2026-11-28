@@ -73,6 +73,7 @@ layout: layouts/base.njk
   {% elif specs %}
   <section class="spec-section technical-sheet-section review-section-card"><div class="section-heading"><div><span class="eyebrow">ESPECIFICAÇÕES</span><h2>Ficha técnica e principais características</h2><p>Os detalhes que mais importam na hora de escolher.</p></div></div><div class="technical-groups-grid">{% for pair in [["Tela / display", specs.screen], ["Processador", specs.processor], ["Memória / armazenamento", specs.memory], ["Bateria / autonomia", specs.battery], ["Câmeras / gráficos", specs.camera_graphics], ["Sistema operacional", specs.os]] %}{% if pair[1] %}<section class="technical-group-card"><header class="technical-group-heading"><h3>{{ pair[0] }}</h3></header><dl class="technical-spec-list"><div class="technical-spec-row"><dt>{{ pair[0] }}</dt><dd>{{ pair[1] }}</dd></div></dl></section>{% endif %}{% endfor %}</div></section>
   {% endif %}
+  {% endif %}
   {% if feature_checklist %}
   {% set checklist_defs = [["NFC para pagamentos por aproximação","nfc"],["Carregador incluído na caixa","charger_in_box"],["Capa protetora incluída","case_included"],["Proteção contra água e poeira","water_resistance"],["Suporte a eSIM","esim"],["Carregamento sem fio","wireless_charging"],["Som estéreo","stereo_speakers"],["Entrada para cartão microSD","microsd"],["Entrada P2 para fone de ouvido","headphone_jack"],["Película aplicada de fábrica","factory_screen_protector"],["Leitor de impressão digital","fingerprint_reader"],["Reconhecimento facial","face_recognition"],["Caneta stylus incluída ou compatível","stylus"],["Teclado incluído ou compatível","keyboard"]] %}
   {% set has_fixed_checklist = feature_checklist.nfc.status or feature_checklist.charger_in_box.status or feature_checklist.case_included.status or feature_checklist.water_resistance.status or feature_checklist.esim.status or feature_checklist.wireless_charging.status or feature_checklist.stereo_speakers.status or feature_checklist.microsd.status or feature_checklist.headphone_jack.status or feature_checklist.factory_screen_protector.status or feature_checklist.fingerprint_reader.status or feature_checklist.face_recognition.status or feature_checklist.stylus.status or feature_checklist.keyboard.status %}
@@ -120,45 +121,7 @@ layout: layouts/base.njk
     <p class="gaming-performance-note">Os resultados variam conforme a versão do aparelho, as configurações gráficas, a temperatura e a versão do jogo. Consulte os vídeos de referência para ver as condições dos testes.</p>
   </section>
   {% endif %}
-  {% if gaming_performance and gaming_performance.enabled and gaming_performance.games and gaming_performance.games.length %}
-  <section class="gaming-performance-section review-section-card" aria-labelledby="gaming-performance-title">
-    <div class="section-heading">
-      <div>
-        <span class="eyebrow">DESEMPENHO EM JOGOS</span>
-        <h2 id="gaming-performance-title">Desempenho em Jogos (FPS Médio)</h2>
-        <p>{{ gaming_performance.intro or "Média de quadros por segundo em testes públicos no YouTube." }}</p>
-      </div>
-    </div>
-    <div class="gaming-performance-scale" aria-label="Escala de referência de FPS">
-      <strong>Escala de referência (0 a 60 FPS)</strong>
-      <span><i class="fps-legend-low"></i> 0–27 FPS (Baixo)</span>
-      <span><i class="fps-legend-mid"></i> 28–47 FPS (Médio / Jogável)</span>
-      <span><i class="fps-legend-high"></i> 48–60 FPS (Alto / Fluido)</span>
-    </div>
-    <div class="gaming-performance-grid">
-      {% for game in gaming_performance.games %}
-        {% if game.game_name and game.fps != null and game.fps != "" %}
-          {% set fps = game.fps %}
-          {% if fps >= 48 %}{% set fps_class = "high" %}{% set fps_label = "Fluido" %}{% elif fps >= 28 %}{% set fps_class = "mid" %}{% set fps_label = "Jogável" %}{% else %}{% set fps_class = "low" %}{% set fps_label = "Baixo" %}{% endif %}
-          <article class="gaming-game-card">
-            <div class="gaming-game-topline"><span class="gaming-game-index">TESTE #{{ loop.index }}</span><span class="gaming-game-status fps-status-{{ fps_class }}">{{ fps_label }}</span></div>
-            <h3>{{ game.game_name }}</h3>
-            {% if game.graphics %}<p class="gaming-game-graphics">{{ game.graphics }}</p>{% endif %}
-            <div class="gaming-fps-number fps-number-{{ fps_class }}"><strong>{% if fps >= 60 %}60+{% else %}{{ fps }}{% endif %} FPS</strong><span>/ 60 FPS</span><b>{{ ((fps / 60) * 100) | round }}%</b></div>
-            <div class="gaming-fps-bar fps-bar-{{ fps_class }}" role="img" aria-label="{{ fps }} de 60 FPS">
-              {% for segment in [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] %}
-                <span class="gaming-fps-segment{% if fps >= (segment * 4) %} is-filled{% endif %}"></span>
-              {% endfor %}
-            </div>
-            <div class="gaming-fps-axis"><span>0 FPS</span><span>30 FPS</span><span>60 FPS</span></div>
-            {% if game.channel_name or game.video_url %}<div class="gaming-video-source"><span class="gaming-video-source-icon" aria-hidden="true">▶</span><div><span class="gaming-video-source-label">FONTE NO YOUTUBE</span>{% if game.video_url and game.channel_name %}<a href="{{ game.video_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ game.channel_name }} ↗</a>{% elif game.video_url %}<a href="{{ game.video_url }}" target="_blank" rel="noopener noreferrer nofollow">Assistir ao teste ↗</a>{% else %}<span class="gaming-video-channel">{{ game.channel_name }}</span>{% endif %}</div></div>{% endif %}
-          </article>
-        {% endif %}
-      {% endfor %}
-    </div>
-    <p class="gaming-performance-note">Os resultados variam conforme a versão do aparelho, as configurações gráficas, a temperatura e a versão do jogo. Consulte os vídeos de referência para ver as condições dos testes.</p>
-  </section>
-  {% endif %}
+
   {% if comparisons and comparisons.length %}
   {% set previous_enabled = previous_model and previous_model.enabled %}
   <section class="comparison-section review-section-card">
