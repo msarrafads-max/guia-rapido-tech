@@ -1,4 +1,6 @@
 ---
+gaming_performance:
+  enabled: false
 previous_model:
   memory: 8 GB RAM + 128 GB ou 256 GB
   enabled: true
@@ -41,6 +43,87 @@ specs:
   os: Android 17 de fábrica sob a interface One UI 9, com pacote completo Galaxy
     AI e garantia oficial de 7 gerações de sistema Android e 7 anos de
     atualizações de segurança.
+technical_sheet:
+  title: Ficha técnica do Galaxy S26 FE
+  screen:
+    size: 'Tamanho: 6,7" (6,6" com cantos arredondados)'
+    panel: "Painel: Dynamic AMOLED 2X"
+    resolution: "Resolução: 2340 x 1080 px (Full HD+)"
+    refresh_rate: "Taxa de atualização: até 120 Hz (60/120 Hz)"
+    brightness: "Brilho máximo: 1.900 nits"
+    protection: "Proteção: Corning Gorilla Glass Victus+"
+  processor_gpu:
+    chipset: Samsung Exynos 2500 (3 nm)
+    cpu: Deca-core, até 3,3 GHz
+    gpu: Samsung Xclipse 950
+  memory_storage:
+    ram: "Memória RAM: 8 GB (+ até 8 GB de RAM Plus virtual)"
+    ram_type: "-"
+    storage: "Armazenamento interno: 128 GB | 256 GB"
+    storage_type: "Tipo de armazenamento: UFS 4.0"
+    microsd: "-"
+  battery:
+    capacity: 4.900 mAh
+    wired_charging: 45 W (adaptador de 45 W vendido à parte, carregador de 25 W na caixa)
+    wireless_charging: 15 W
+    reverse_charging: Sim (Wireless PowerShare)
+  cameras:
+    primary:
+      megapixels: 50 MP
+      details: f/1.8 | OIS | Dual Pixel AF | 84° | zoom de qualidade óptica 2x
+    ultrawide:
+      megapixels: 12 MP
+      details: f/2.2 | 123°
+    telephoto:
+      megapixels: 8 MP zoom óptico 3x | zoom digital até 30x
+      details: f/2.4 | OIS | zoom óptico 3x | zoom digital até 30x
+    video_recording: Vídeo até 8K a 30 fps
+    front:
+      megapixels: 12 MP
+      details: f/2.2 | 85° | foco fixo | vídeo 4K a 60 fps
+  connectivity:
+    os: Android 17 com One UI 9
+    mobile_network: 5G Sub-6 | 4G LTE | Dual SIM (nano-SIM + eSIM ou dual eSIM)
+    wifi: Wi-Fi 6E (2,4, 5 e 6 GHz) | Wi-Fi Direct
+    bluetooth: "5.4"
+    ports: USB-C 2.0 | NFC | GPS, GLONASS, BeiDou, Galileo
+    security: Leitor de digital óptico sob a tela
+feature_checklist:
+  water_resistance:
+    status: custom
+    custom_text: IP68
+  keyboard:
+    status: no
+  case_included:
+    status: no
+  nfc:
+    status: yes
+  headphone_jack:
+    status: no
+  wireless_charging:
+    status: yes
+    custom_text: 15 W
+  esim:
+    status: yes
+    custom_text: Aceita dual eSIM
+  stylus:
+    status: no
+  charger_in_box:
+    status: yes
+    custom_text: 25 W
+  factory_screen_protector:
+    status: no
+  microsd:
+    status: no
+  face_recognition:
+    status: yes
+    custom_text: 2D
+  title: Confira o essencial do Galaxy S26 FE
+  stereo_speakers:
+    status: yes
+    custom_text: Dolby Atmos
+  fingerprint_reader:
+    status: yes
 pros:
   - Sai de fábrica já com Android 17 (One UI 9) e recebe 7 anos de atualizações
     de sistema e segurança.
