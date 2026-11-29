@@ -334,11 +334,6 @@ collections:
             widget: "object"
             required: false
             fields: *check_item_fields
-          - label: "Película aplicada de fábrica"
-            name: "factory_screen_protector"
-            widget: "object"
-            required: false
-            fields: *check_item_fields
           - label: "Leitor de impressão digital"
             name: "fingerprint_reader"
             widget: "object"
@@ -349,13 +344,8 @@ collections:
             widget: "object"
             required: false
             fields: *check_item_fields
-          - label: "Caneta stylus incluída ou compatível"
+          - label: "Caneta incluída na caixa"
             name: "stylus"
-            widget: "object"
-            required: false
-            fields: *check_item_fields
-          - label: "Teclado incluído ou compatível"
-            name: "keyboard"
             widget: "object"
             required: false
             fields: *check_item_fields
@@ -374,7 +364,7 @@ collections:
             summary: "{{fields.game_name}} — {{fields.fps}} FPS"
             fields:
               - { label: "Nome do jogo", name: "game_name", widget: "string" }
-              - { label: "FPS médio (0 a 60)", name: "fps", widget: "number", value_type: "int", min: 0, max: 60 }
+              - { label: "FPS médio (permite acima de 60)", name: "fps", widget: "number", value_type: "int", min: 0, max: 500 }
               - { label: "Configuração gráfica (opcional)", name: "graphics", widget: "string", required: false, hint: "Ex.: Gráfico Ultra, Médio / Alto" }
               - { label: "Nome do canal", name: "channel_name", widget: "string" }
               - { label: "Link do vídeo no YouTube", name: "video_url", widget: "string", pattern: ["^https?://.+", "Informe uma URL iniciada por http:// ou https://"] }

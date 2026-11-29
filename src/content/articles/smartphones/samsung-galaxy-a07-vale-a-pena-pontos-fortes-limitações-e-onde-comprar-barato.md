@@ -14,7 +14,6 @@ keywords: samsung galaxy a07, galaxy a07 128gb, galaxy a07 256gb, samsung galaxy
   a07 e bom, galaxy a07 4g analise, celular samsung barato 2026, galaxy a07
   pontos positivos e negativos
 image: https://http2.mlstatic.com/D_NQ_NP_2X_765861-MLA95532186080_102025-F.webp
-comparison_image: https://http2.mlstatic.com/D_NQ_NP_2X_765861-MLA95532186080_102025-F.webp
 gallery:
   - image: https://http2.mlstatic.com/D_Q_NP_798192-MLA119791461575_102026-F.webp
     caption: "Destaque do processador (Foto: Divulgação / Mercado Livre)"
@@ -81,26 +80,6 @@ offers:
     price: R$800,31
     detail: Confira variações na loja.
     rating: 5
-comparisons:
-  - memory: 4 GB RAM + 128 GB ou 256 GB (microSD dedicado)
-    camera_graphics: Traseira 50 MP (Sony LYTIA 600) + 5 MP Ultrawide | Frontal 32
-      MP | GPU Mali-G52 MC2
-    price: R$ 800 – R$ 920 (128 GB)  ; R$ 1.010 – R$ 1.200 (256 GB)
-    name: Motorola Moto G17
-    screen: 6,7" IPS LCD Full HD+ (1080p), 60 Hz
-    battery: 5.200 mAh | Carregador TurboPower 20 W incluso na caixa
-    processor: MediaTek Helio G81 Extreme (Octa-Core até 2,0 GHz, 12 nm)
-    highlight: Tela Full HD+, som estéreo Dolby Atmos, NFC e selfie de 32 MP
-    image: https://http2.mlstatic.com/D_Q_NP_708257-MLA105493089072_012026-F.webp
-  - memory: 6 GB RAM + 128 GB ou 8 GB RAM + 256 GB (expansível via microSD)
-    camera_graphics: Traseira 50 MP + sensor auxiliar | Frontal 8 MP | GPU Mali-G52 MC2
-    price: R$ 920 – R$ 1.095 (128 GB)R$ 1.100 – R$ 1.299 (256 GB)
-    name: Xiaomi POCO C85
-    screen: 6,9" IPS LCD HD+ (720p), 120 Hz
-    battery: 6.000 mAh | Carregamento rápido de 33 W + carga reversa de 10 W
-    processor: MediaTek Helio G81 Ultra (Octa-Core até 2,0 GHz, 12 nm)
-    highlight: Tela gigante de 6,9" (120 Hz), NFC e recarga rápida de 33 W
-    image: https://http2.mlstatic.com/D_Q_NP_807157-MLA112396751796_062026-F.webp
 ---
 
 

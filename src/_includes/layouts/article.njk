@@ -9,14 +9,14 @@ layout: layouts/base.njk
     {% if seo_description %}<p class="review-deck">{{ seo_description }}</p>{% endif %}
     <p class="published-date">Publicado em <time datetime="{{ date | dateISO }}">{{ date | dateBR }}</time>{% if updated %} · Atualizado em <time datetime="{{ updated | dateISO }}">{{ updated | dateBR }}</time>{% endif %}</p>
   </header>
-  {# Compatibilidade com reviews antigos: os novos dados ficam organizados em comparison_table. #}
-  {% set comparison_competitors = comparisons or [] %}
-  {% set comparison_featured = specs or {} %}
-  {% set comparison_previous = previous_model or {} %}
+  {# A tabela comparativa usa apenas o subformulário dedicado do Decap CMS. #}
+  {% set comparison_featured = {} %}
+  {% set comparison_previous = {} %}
+  {% set comparison_competitors = [] %}
   {% if comparison_table %}
-    {% if comparison_table.competitors and comparison_table.competitors.length %}{% set comparison_competitors = comparison_table.competitors %}{% endif %}
     {% if comparison_table.featured_device %}{% set comparison_featured = comparison_table.featured_device %}{% endif %}
     {% if comparison_table.previous_model %}{% set comparison_previous = comparison_table.previous_model %}{% endif %}
+    {% if comparison_table.competitors %}{% set comparison_competitors = comparison_table.competitors %}{% endif %}
   {% endif %}
   <section class="product-overview review-hero-panel">
     <div class="product-photo product-gallery-wrap">
@@ -85,8 +85,8 @@ layout: layouts/base.njk
   {% endif %}
   {% endif %}
   {% if feature_checklist %}
-  {% set checklist_defs = [["NFC para pagamentos por aproximação","nfc"],["Carregador incluído na caixa","charger_in_box"],["Capa protetora incluída","case_included"],["Proteção contra água e poeira","water_resistance"],["Suporte a eSIM","esim"],["Carregamento sem fio","wireless_charging"],["Som estéreo","stereo_speakers"],["Entrada para cartão microSD","microsd"],["Entrada P2 para fone de ouvido","headphone_jack"],["Película aplicada de fábrica","factory_screen_protector"],["Leitor de impressão digital","fingerprint_reader"],["Reconhecimento facial","face_recognition"],["Caneta stylus incluída ou compatível","stylus"],["Teclado incluído ou compatível","keyboard"]] %}
-  {% set has_fixed_checklist = feature_checklist.nfc.status or feature_checklist.charger_in_box.status or feature_checklist.case_included.status or feature_checklist.water_resistance.status or feature_checklist.esim.status or feature_checklist.wireless_charging.status or feature_checklist.stereo_speakers.status or feature_checklist.microsd.status or feature_checklist.headphone_jack.status or feature_checklist.factory_screen_protector.status or feature_checklist.fingerprint_reader.status or feature_checklist.face_recognition.status or feature_checklist.stylus.status or feature_checklist.keyboard.status %}
+  {% set checklist_defs = [["NFC para pagamentos por aproximação","nfc"],["Carregador incluído na caixa","charger_in_box"],["Capa protetora incluída","case_included"],["Proteção contra água e poeira","water_resistance"],["Suporte a eSIM","esim"],["Carregamento sem fio","wireless_charging"],["Som estéreo","stereo_speakers"],["Entrada para cartão microSD","microsd"],["Entrada P2 para fone de ouvido","headphone_jack"],["Leitor de impressão digital","fingerprint_reader"],["Reconhecimento facial","face_recognition"],["Caneta incluída na caixa","stylus"]] %}
+  {% set has_fixed_checklist = feature_checklist.nfc.status or feature_checklist.charger_in_box.status or feature_checklist.case_included.status or feature_checklist.water_resistance.status or feature_checklist.esim.status or feature_checklist.wireless_charging.status or feature_checklist.stereo_speakers.status or feature_checklist.microsd.status or feature_checklist.headphone_jack.status or feature_checklist.fingerprint_reader.status or feature_checklist.face_recognition.status or feature_checklist.stylus.status %}
   {% if has_fixed_checklist %}<section class="feature-checklist-section review-section-card"><div class="section-heading"><div><span class="eyebrow">RECURSOS E EXTRAS</span><h2>{{ feature_checklist.title or "O que o aparelho oferece" }}</h2>{% if feature_checklist.intro %}<p>{{ feature_checklist.intro }}</p>{% endif %}</div></div><div class="feature-checklist-grid">{% for pair in checklist_defs %}{% set item = feature_checklist[pair[1]] %}{% if item and item.status %}<div class="feature-checklist-item"><span class="feature-checklist-label">{{ pair[0] }}</span>{% if item.status == "yes" %}<span class="feature-status feature-status-yes">Sim</span>{% elif item.status == "no" %}<span class="feature-status feature-status-no">Não</span>{% else %}<span class="feature-status feature-status-custom">{{ item.custom_text or "Confira os detalhes" }}</span>{% endif %}</div>{% endif %}{% endfor %}</div></section>
   {% elif feature_checklist.items and feature_checklist.items.length %}
   <section class="feature-checklist-section review-section-card"><div class="section-heading"><div><span class="eyebrow">RECURSOS E EXTRAS</span><h2>{{ feature_checklist.title or "O que o aparelho oferece" }}</h2>{% if feature_checklist.intro %}<p>{{ feature_checklist.intro }}</p>{% endif %}</div></div><div class="feature-checklist-grid">{% for item in feature_checklist.items %}{% if item.label %}<div class="feature-checklist-item"><span class="feature-checklist-label">{{ item.label }}</span>{% if item.status == "yes" %}<span class="feature-status feature-status-yes">Sim</span>{% elif item.status == "no" %}<span class="feature-status feature-status-no">Não</span>{% else %}<span class="feature-status feature-status-custom">{{ item.custom_text or "Confira os detalhes" }}</span>{% endif %}</div>{% endif %}{% endfor %}</div></section>
@@ -102,27 +102,28 @@ layout: layouts/base.njk
       </div>
     </div>
     <div class="gaming-performance-scale" aria-label="Escala de referência de FPS">
-      <strong>Escala de referência (0 a 60 FPS)</strong>
+      <strong>Escala de referência (60 FPS)</strong>
       <span><i class="fps-legend-low"></i> 0–27 FPS (Baixo)</span>
-      <span><i class="fps-legend-mid"></i> 28–47 FPS (Médio / Jogável)</span>
-      <span><i class="fps-legend-high"></i> 48–60 FPS (Alto / Fluido)</span>
+      <span><i class="fps-legend-mid"></i> 28–47 FPS (Jogável)</span>
+      <span><i class="fps-legend-high"></i> 48–60 FPS (Fluido)</span>
+      <span><i class="fps-legend-ultra"></i> Acima de 60 FPS (Muito alto)</span>
     </div>
     <div class="gaming-performance-grid">
       {% for game in gaming_performance.games %}
         {% if game.game_name and game.fps != null and game.fps != "" %}
           {% set fps = game.fps %}
-          {% if fps >= 48 %}{% set fps_class = "high" %}{% set fps_label = "Fluido" %}{% elif fps >= 28 %}{% set fps_class = "mid" %}{% set fps_label = "Jogável" %}{% else %}{% set fps_class = "low" %}{% set fps_label = "Baixo" %}{% endif %}
+          {% if fps > 60 %}{% set fps_class = "ultra" %}{% set fps_label = "Muito alto" %}{% elif fps >= 48 %}{% set fps_class = "high" %}{% set fps_label = "Fluido" %}{% elif fps >= 28 %}{% set fps_class = "mid" %}{% set fps_label = "Jogável" %}{% else %}{% set fps_class = "low" %}{% set fps_label = "Baixo" %}{% endif %}
           <article class="gaming-game-card">
             <div class="gaming-game-topline"><span class="gaming-game-index">TESTE #{{ loop.index }}</span><span class="gaming-game-status fps-status-{{ fps_class }}">{{ fps_label }}</span></div>
             <h3>{{ game.game_name }}</h3>
             {% if game.graphics %}<p class="gaming-game-graphics">{{ game.graphics }}</p>{% endif %}
-            <div class="gaming-fps-number fps-number-{{ fps_class }}"><strong>{% if fps >= 60 %}60+{% else %}{{ fps }}{% endif %} FPS</strong><span>/ 60 FPS</span><b>{{ ((fps / 60) * 100) | round }}%</b></div>
+            <div class="gaming-fps-number fps-number-{{ fps_class }}"><strong>{{ fps }} FPS</strong><span>/ 60 FPS de referência</span><b>{{ ((fps / 60) * 100) | round }}%</b></div>
             <div class="gaming-fps-bar fps-bar-{{ fps_class }}" role="img" aria-label="{{ fps }} de 60 FPS">
               {% for segment in [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] %}
                 <span class="gaming-fps-segment{% if fps >= (segment * 4) %} is-filled{% endif %}"></span>
               {% endfor %}
             </div>
-            <div class="gaming-fps-axis"><span>0 FPS</span><span>30 FPS</span><span>60 FPS</span></div>
+            <div class="gaming-fps-axis"><span>0 FPS</span><span>30 FPS</span><span>60+ FPS</span></div>
             {% if game.channel_name or game.video_url %}<div class="gaming-video-source"><span class="gaming-video-source-icon" aria-hidden="true">▶</span><div><span class="gaming-video-source-label">FONTE NO YOUTUBE</span>{% if game.video_url and game.channel_name %}<a href="{{ game.video_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ game.channel_name }} ↗</a>{% elif game.video_url %}<a href="{{ game.video_url }}" target="_blank" rel="noopener noreferrer nofollow">Assistir ao teste ↗</a>{% else %}<span class="gaming-video-channel">{{ game.channel_name }}</span>{% endif %}</div></div>{% endif %}
           </article>
         {% endif %}
@@ -132,29 +133,31 @@ layout: layouts/base.njk
   </section>
   {% endif %}
 
-  {% if comparison_competitors and comparison_competitors.length %}
-  {% set previous_enabled = comparison_previous and comparison_previous.enabled %}
+  {% if comparison_competitors and comparison_competitors.length and comparison_competitors[0].name %}
+  {% set previous_enabled = false %}
+  {% if comparison_previous.enabled and comparison_previous.name %}{% set previous_enabled = true %}{% endif %}
   <section class="comparison-section review-section-card">
     <div class="section-heading"><div><span class="eyebrow">COMPARATIVO</span><h2>{{ model or title }} vs. concorrentes</h2><p>Compare os principais dados lado a lado antes de decidir.</p></div></div>
-    <div class="table-wrap comparison-table-wrap" role="region" aria-label="Tabela comparativa dos produtos" tabindex="0"><table class="comparison-table"><colgroup><col class="comparison-label-col"><col class="comparison-product-col">{% if previous_enabled %}<col class="comparison-product-col">{% endif %}<col class="comparison-product-col"><col class="comparison-product-col"></colgroup>
-      <thead><tr><th scope="col" class="comparison-feature-heading">Característica</th><th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_featured.image or comparison_image or image %}<img src="{{ comparison_featured.image or comparison_image or image }}" alt="{{ comparison_featured.image_alt or comparison_image_alt or image_alt or (model or title) }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_featured.name or model or title }}</span><span class="comparison-device-tag">Produto analisado</span></div></th>
-      {% if previous_enabled %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_previous.image %}<img src="{{ comparison_previous.image }}" alt="{{ comparison_previous.image_alt or comparison_previous.name or 'Modelo anterior' }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_previous.name or "Modelo anterior" }}</span><span class="comparison-device-tag">Modelo anterior</span></div></th>{% endif %}
-      {% for competitor in comparison_competitors %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if competitor.image %}<img src="{{ competitor.image }}" alt="{{ competitor.image_alt or competitor.name }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ competitor.name }}</span><span class="comparison-device-tag">Concorrente {{ loop.index }}</span></div></th>{% endfor %}</tr></thead>
-      <tbody>
-      {% set rows = [["Destaque", comparison_featured.highlight or badge or "—", comparison_competitors[0].highlight, comparison_competitors[1].highlight], ["Tela / display", comparison_featured.screen or specs.screen, comparison_competitors[0].screen, comparison_competitors[1].screen], ["Processador", comparison_featured.processor or specs.processor, comparison_competitors[0].processor, comparison_competitors[1].processor], ["Memória / armazenamento", comparison_featured.memory or specs.memory, comparison_competitors[0].memory, comparison_competitors[1].memory], ["Bateria / autonomia", comparison_featured.battery or specs.battery, comparison_competitors[0].battery, comparison_competitors[1].battery], ["Câmeras / gráficos", comparison_featured.camera_graphics or specs.camera_graphics, comparison_competitors[0].camera_graphics, comparison_competitors[1].camera_graphics], ["Preço estimado", comparison_featured.price or estimated_price, comparison_competitors[0].price, comparison_competitors[1].price]] %}
-      {% for row in rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] or "—" }}</td>
-        {% if previous_enabled %}
-          {% if row[0] == "Destaque" %}<td>{{ comparison_previous.highlight or "—" }}</td>
-          {% elif row[0] == "Tela / display" %}<td>{{ comparison_previous.screen or "—" }}</td>
-          {% elif row[0] == "Processador" %}<td>{{ comparison_previous.processor or "—" }}</td>
-          {% elif row[0] == "Memória / armazenamento" %}<td>{{ comparison_previous.memory or "—" }}</td>
-          {% elif row[0] == "Bateria / autonomia" %}<td>{{ comparison_previous.battery or "—" }}</td>
-          {% elif row[0] == "Câmeras / gráficos" %}<td>{{ comparison_previous.camera_graphics or "—" }}</td>
-          {% elif row[0] == "Preço estimado" %}<td>{{ comparison_previous.price or "—" }}</td>{% endif %}
-        {% endif %}
-        <td>{{ row[2] or "—" }}</td><td>{{ row[3] or "—" }}</td></tr>{% endfor %}
-      </tbody>
-    </table></div>
+    <div class="table-wrap comparison-table-wrap" role="region" aria-label="Tabela comparativa dos produtos" tabindex="0">
+      <table class="comparison-table">
+        <colgroup><col class="comparison-label-col"><col class="comparison-product-col">{% if previous_enabled %}<col class="comparison-product-col">{% endif %}{% for competitor in comparison_competitors %}<col class="comparison-product-col">{% endfor %}</colgroup>
+        <thead><tr>
+          <th scope="col" class="comparison-feature-heading">Característica</th>
+          <th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_featured.image or image %}<img src="{{ comparison_featured.image or image }}" alt="{{ comparison_featured.image_alt or image_alt or (model or title) }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_featured.name or model or title }}</span><span class="comparison-device-tag">Produto analisado</span></div></th>
+          {% if previous_enabled %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_previous.image %}<img src="{{ comparison_previous.image }}" alt="{{ comparison_previous.image_alt or comparison_previous.name }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_previous.name }}</span><span class="comparison-device-tag">Modelo anterior</span></div></th>{% endif %}
+          {% for competitor in comparison_competitors %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if competitor.image %}<img src="{{ competitor.image }}" alt="{{ competitor.image_alt or competitor.name }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ competitor.name }}</span><span class="comparison-device-tag">Concorrente {{ loop.index }}</span></div></th>{% endfor %}
+        </tr></thead>
+        <tbody>
+          {% set rows = [["Destaque","highlight"],["Tela / display","screen"],["Processador","processor"],["Memória / armazenamento","memory"],["Bateria / autonomia","battery"],["Câmeras / gráficos","camera_graphics"],["Preço estimado","price"]] %}
+          {% for row in rows %}
+          <tr><th scope="row">{{ row[0] }}</th><td>{{ comparison_featured[row[1]] or "—" }}</td>
+            {% if previous_enabled %}<td>{{ comparison_previous[row[1]] or "—" }}</td>{% endif %}
+            {% for competitor in comparison_competitors %}<td>{{ competitor[row[1]] or "—" }}</td>{% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
     <div class="comparison-actions">{% for competitor in comparison_competitors %}{% if competitor.article_slug %}<a class="button button-secondary" href="/{{ category }}/{{ competitor.article_slug }}.html">Ver análise de {{ competitor.name }} ↗</a>{% elif competitor.external_url %}<a class="button button-secondary" href="{{ competitor.external_url }}" target="_blank" rel="nofollow noopener">Ver {{ competitor.name }} ↗</a>{% endif %}{% endfor %}</div>
     <p class="comparison-note">As especificações e os preços podem variar conforme a versão e a loja. Confirme as informações antes da compra.</p>
   </section>
