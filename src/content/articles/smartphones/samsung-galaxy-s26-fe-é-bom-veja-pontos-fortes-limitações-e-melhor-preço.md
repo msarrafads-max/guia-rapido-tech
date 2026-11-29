@@ -1,6 +1,12 @@
 ---
 gaming_performance:
-  enabled: false
+  enabled: true
+  games:
+    - game_name: Genshin Impact
+      fps: 53
+      graphics: Gráfico no mais alto
+      channel_name: Infofull
+      video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
 previous_model:
   memory: 8 GB RAM + 128 GB ou 256 GB
   enabled: true
