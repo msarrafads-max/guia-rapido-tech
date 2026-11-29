@@ -9,9 +9,19 @@ layout: layouts/base.njk
     {% if seo_description %}<p class="review-deck">{{ seo_description }}</p>{% endif %}
     <p class="published-date">Publicado em <time datetime="{{ date | dateISO }}">{{ date | dateBR }}</time>{% if updated %} · Atualizado em <time datetime="{{ updated | dateISO }}">{{ updated | dateBR }}</time>{% endif %}</p>
   </header>
+  {# Compatibilidade com reviews antigos: os novos dados ficam organizados em comparison_table. #}
+  {% set comparison_competitors = comparisons or [] %}
+  {% set comparison_featured = specs or {} %}
+  {% set comparison_previous = previous_model or {} %}
+  {% if comparison_table %}
+    {% if comparison_table.competitors and comparison_table.competitors.length %}{% set comparison_competitors = comparison_table.competitors %}{% endif %}
+    {% if comparison_table.featured_device %}{% set comparison_featured = comparison_table.featured_device %}{% endif %}
+    {% if comparison_table.previous_model %}{% set comparison_previous = comparison_table.previous_model %}{% endif %}
+  {% endif %}
   <section class="product-overview review-hero-panel">
     <div class="product-photo product-gallery-wrap">
       {% if image %}<a class="product-main-image" href="{{ image }}" target="_blank" rel="noopener" aria-label="Ampliar imagem de {{ title }}"><img src="{{ image }}" alt="{{ image_alt or title }}" fetchpriority="high"></a>{% else %}<div class="image-placeholder large"><span>Adicione a imagem principal no CMS</span></div>{% endif %}
+      {% if image_caption %}<p class="product-image-caption">{{ image_caption }}</p>{% endif %}
       {% if gallery and gallery.length %}<div class="product-gallery" aria-label="Mais fotos do produto">{% for photo in gallery %}{% if photo.image %}<a class="gallery-thumb" href="{{ photo.image }}" target="_blank" rel="noopener"><img src="{{ photo.image }}" alt="{{ photo.alt or photo.caption or (title + ' — foto ' + loop.index) }}" loading="lazy">{% if photo.caption %}<span>{{ photo.caption }}</span>{% endif %}</a>{% endif %}{% endfor %}</div>{% endif %}
       {% if estimated_price %}<p class="estimated-price">Preço estimado: <strong>{{ estimated_price }}</strong></p>{% endif %}
     </div>
@@ -122,30 +132,30 @@ layout: layouts/base.njk
   </section>
   {% endif %}
 
-  {% if comparisons and comparisons.length %}
-  {% set previous_enabled = previous_model and previous_model.enabled %}
+  {% if comparison_competitors and comparison_competitors.length %}
+  {% set previous_enabled = comparison_previous and comparison_previous.enabled %}
   <section class="comparison-section review-section-card">
     <div class="section-heading"><div><span class="eyebrow">COMPARATIVO</span><h2>{{ model or title }} vs. concorrentes</h2><p>Compare os principais dados lado a lado antes de decidir.</p></div></div>
     <div class="table-wrap comparison-table-wrap" role="region" aria-label="Tabela comparativa dos produtos" tabindex="0"><table class="comparison-table"><colgroup><col class="comparison-label-col"><col class="comparison-product-col">{% if previous_enabled %}<col class="comparison-product-col">{% endif %}<col class="comparison-product-col"><col class="comparison-product-col"></colgroup>
-      <thead><tr><th scope="col" class="comparison-feature-heading">Característica</th><th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_image or image %}<img src="{{ comparison_image or image }}" alt="{{ comparison_image_alt or image_alt or (model or title) }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ model or title }}</span><span class="comparison-device-tag">Produto analisado</span></div></th>
-      {% if previous_enabled %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if previous_model.image %}<img src="{{ previous_model.image }}" alt="{{ previous_model.image_alt or previous_model.name or 'Modelo anterior' }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ previous_model.name or "Modelo anterior" }}</span><span class="comparison-device-tag">Modelo anterior</span></div></th>{% endif %}
-      {% for competitor in comparisons %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if competitor.image %}<img src="{{ competitor.image }}" alt="{{ competitor.image_alt or competitor.name }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ competitor.name }}</span><span class="comparison-device-tag">Concorrente {{ loop.index }}</span></div></th>{% endfor %}</tr></thead>
+      <thead><tr><th scope="col" class="comparison-feature-heading">Característica</th><th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_featured.image or comparison_image or image %}<img src="{{ comparison_featured.image or comparison_image or image }}" alt="{{ comparison_featured.image_alt or comparison_image_alt or image_alt or (model or title) }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_featured.name or model or title }}</span><span class="comparison-device-tag">Produto analisado</span></div></th>
+      {% if previous_enabled %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if comparison_previous.image %}<img src="{{ comparison_previous.image }}" alt="{{ comparison_previous.image_alt or comparison_previous.name or 'Modelo anterior' }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ comparison_previous.name or "Modelo anterior" }}</span><span class="comparison-device-tag">Modelo anterior</span></div></th>{% endif %}
+      {% for competitor in comparison_competitors %}<th scope="col"><div class="comparison-device"><div class="comparison-device-image">{% if competitor.image %}<img src="{{ competitor.image }}" alt="{{ competitor.image_alt or competitor.name }}" loading="lazy">{% else %}<span class="comparison-image-placeholder">Imagem não cadastrada</span>{% endif %}</div><span class="comparison-device-name">{{ competitor.name }}</span><span class="comparison-device-tag">Concorrente {{ loop.index }}</span></div></th>{% endfor %}</tr></thead>
       <tbody>
-      {% set rows = [["Destaque", badge or "—", comparisons[0].highlight, comparisons[1].highlight], ["Tela / display", specs.screen, comparisons[0].screen, comparisons[1].screen], ["Processador", specs.processor, comparisons[0].processor, comparisons[1].processor], ["Memória / armazenamento", specs.memory, comparisons[0].memory, comparisons[1].memory], ["Bateria / autonomia", specs.battery, comparisons[0].battery, comparisons[1].battery], ["Câmeras / gráficos", specs.camera_graphics, comparisons[0].camera_graphics, comparisons[1].camera_graphics], ["Preço estimado", estimated_price, comparisons[0].price, comparisons[1].price]] %}
+      {% set rows = [["Destaque", comparison_featured.highlight or badge or "—", comparison_competitors[0].highlight, comparison_competitors[1].highlight], ["Tela / display", comparison_featured.screen or specs.screen, comparison_competitors[0].screen, comparison_competitors[1].screen], ["Processador", comparison_featured.processor or specs.processor, comparison_competitors[0].processor, comparison_competitors[1].processor], ["Memória / armazenamento", comparison_featured.memory or specs.memory, comparison_competitors[0].memory, comparison_competitors[1].memory], ["Bateria / autonomia", comparison_featured.battery or specs.battery, comparison_competitors[0].battery, comparison_competitors[1].battery], ["Câmeras / gráficos", comparison_featured.camera_graphics or specs.camera_graphics, comparison_competitors[0].camera_graphics, comparison_competitors[1].camera_graphics], ["Preço estimado", comparison_featured.price or estimated_price, comparison_competitors[0].price, comparison_competitors[1].price]] %}
       {% for row in rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] or "—" }}</td>
         {% if previous_enabled %}
-          {% if row[0] == "Destaque" %}<td>{{ previous_model.highlight or "—" }}</td>
-          {% elif row[0] == "Tela / display" %}<td>{{ previous_model.screen or "—" }}</td>
-          {% elif row[0] == "Processador" %}<td>{{ previous_model.processor or "—" }}</td>
-          {% elif row[0] == "Memória / armazenamento" %}<td>{{ previous_model.memory or "—" }}</td>
-          {% elif row[0] == "Bateria / autonomia" %}<td>{{ previous_model.battery or "—" }}</td>
-          {% elif row[0] == "Câmeras / gráficos" %}<td>{{ previous_model.camera_graphics or "—" }}</td>
-          {% elif row[0] == "Preço estimado" %}<td>{{ previous_model.price or "—" }}</td>{% endif %}
+          {% if row[0] == "Destaque" %}<td>{{ comparison_previous.highlight or "—" }}</td>
+          {% elif row[0] == "Tela / display" %}<td>{{ comparison_previous.screen or "—" }}</td>
+          {% elif row[0] == "Processador" %}<td>{{ comparison_previous.processor or "—" }}</td>
+          {% elif row[0] == "Memória / armazenamento" %}<td>{{ comparison_previous.memory or "—" }}</td>
+          {% elif row[0] == "Bateria / autonomia" %}<td>{{ comparison_previous.battery or "—" }}</td>
+          {% elif row[0] == "Câmeras / gráficos" %}<td>{{ comparison_previous.camera_graphics or "—" }}</td>
+          {% elif row[0] == "Preço estimado" %}<td>{{ comparison_previous.price or "—" }}</td>{% endif %}
         {% endif %}
         <td>{{ row[2] or "—" }}</td><td>{{ row[3] or "—" }}</td></tr>{% endfor %}
       </tbody>
     </table></div>
-    <div class="comparison-actions">{% for competitor in comparisons %}{% if competitor.article_slug %}<a class="button button-secondary" href="/{{ category }}/{{ competitor.article_slug }}.html">Ver análise de {{ competitor.name }} ↗</a>{% elif competitor.external_url %}<a class="button button-secondary" href="{{ competitor.external_url }}" target="_blank" rel="nofollow noopener">Ver {{ competitor.name }} ↗</a>{% endif %}{% endfor %}</div>
+    <div class="comparison-actions">{% for competitor in comparison_competitors %}{% if competitor.article_slug %}<a class="button button-secondary" href="/{{ category }}/{{ competitor.article_slug }}.html">Ver análise de {{ competitor.name }} ↗</a>{% elif competitor.external_url %}<a class="button button-secondary" href="{{ competitor.external_url }}" target="_blank" rel="nofollow noopener">Ver {{ competitor.name }} ↗</a>{% endif %}{% endfor %}</div>
     <p class="comparison-note">As especificações e os preços podem variar conforme a versão e a loja. Confirme as informações antes da compra.</p>
   </section>
   {% endif %}
