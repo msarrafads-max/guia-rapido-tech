@@ -14,6 +14,7 @@ keywords: positivo vision tab 10, tablet positivo vision tab 10, positivo vision
   tablet para estudar barato, positivo vision tab 10 preco, review positivo
   vision tab 10
 image: https://http2.mlstatic.com/D_Q_NP_668584-MLA115945453370_092026-F.webp
+comparison_image: https://http2.mlstatic.com/D_Q_NP_668584-MLA115945453370_092026-F.webp
 badge: 128 GB de espaço, chip 4G e carregador na caixa por preço baixo
 estimated_price: R$ 839,00 – R$ 1.139,00 (varia conforme a inclusão da capa
   teclado inteligente).
@@ -67,7 +68,25 @@ offers:
     url: https://s.shopee.com.br/9AQKKXxiLo
     price: R$949,05
     rating: 4.9
-
+comparisons:
+  - memory: 4 GB RAM / 64 GB (microSD até 1 TB)
+    camera_graphics: Traseira 8 MP + Frontal 5 MP / GPU Mali-G52 MC2
+    price: R$ 935 – R$ 1.186
+    name: Lenovo Tab 10.1" (TB311FU / LTE)
+    screen: 10,1" LCD WUXGA (1920 x 1200 px), 60 Hz, 400 nits
+    battery: 5.100 mAh (suporte até 15 W)
+    processor: MediaTek Helio G85 Octa-Core (até 2,0 GHz)
+    highlight: Tela Full HD+ (WUXGA), som Dolby Atmos e corpo em metal leve (425 g)
+    image: https://http2.mlstatic.com/D_Q_NP_960027-MLA117523932931_092026-F.webp
+  - memory: 4 GB RAM / 64 GB (microSD até 2 TB)
+    camera_graphics: Traseira 8 MP + Frontal 5 MP / GPU Mali-G57 MC2
+    price: R$ 994 – R$ 1.171
+    name: Samsung Galaxy Tab A11
+    screen: 8,7" LCD TFT HD+ (1340 x 800 px), 90 Hz
+    battery: 5.100 mAh (carregamento de 15 W)
+    processor: MediaTek Helio G99 Octa-Core (até 2,2 GHz)
+    highlight: Tela fluida de 90 Hz e promessa longa de atualizações de sistema
+    image: https://http2.mlstatic.com/D_Q_NP_611717-MLA106533716665_022026-F.webp
 ---
 **Visão geral:**
 O Positivo Vision Tab 10 é um tablet de entrada focado em custo-benefício para tarefas cotidianas, estudos leves e consumo de mídia. Seu maior diferencial frente aos rivais da mesma faixa de preço é entregar 128 GB de armazenamento, suporte a chip 4G e carregador na caixa sem encarecer o pacote. Em contrapartida, economiza na resolução apenas HD da tela de 10,1 polegadas, no carregamento lento de 10 W e no sistema Android 13 sem garantia de upgrades futuros.

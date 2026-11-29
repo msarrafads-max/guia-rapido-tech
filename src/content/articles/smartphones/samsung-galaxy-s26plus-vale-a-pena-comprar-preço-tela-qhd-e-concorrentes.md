@@ -15,6 +15,7 @@ keywords: samsung galaxy s26 plus, galaxy s26+ vale a pena, samsung galaxy s26
   galaxy s26 plus analise, galaxy s26 plus bateria carregador, smartphone
   samsung galaxy s26+ 256gb
 image: https://http2.mlstatic.com/D_Q_NP_761495-MLB120270446577_102026-F-samsung-galaxy-s26-plus-5g-256gb-cam50mp-67--excelente.webp
+comparison_image: https://http2.mlstatic.com/D_Q_NP_761495-MLB120270446577_102026-F-samsung-galaxy-s26-plus-5g-256gb-cam50mp-67--excelente.webp
 gallery:
   - image: https://samsungbrshop.vtexassets.com/arquivos/ids/278648-400-auto?v=639076212703430000
     caption: "Disponível em diversas cores (Foto: Divulgação / Samsung)"
@@ -75,7 +76,30 @@ offers:
     price: R$5.349,79
     url: https://s.shopee.com.br/2LaAwbz7MP
     detail: Confira variações no site.
-
+comparisons:
+  - memory: 8 GB de RAM | 256 GB / 512 GB
+    camera_graphics: "Dupla: 48 MP Fusion Principal (OIS) + 48 MP Ultrawide/Macro |
+      Frontal 18 MP Center Stage (vídeo 4K 60fps Dolby Vision)"
+    price: R$ 5.120 - R$ 5.399 (256 GB) | R$ 5.899 - R$ 6.754 (512 GB)
+    name: Apple iPhone 17
+    screen: Super Retina XDR OLED de 6,3" (2622 x 1206 px), ProMotion 1 a 120Hz,
+      HDR10 e Ceramic Shield 2
+    battery: ~3.692 mAh (até 30h vídeo) | 50% em 20 min (adaptador separado) +
+      MagSafe/Qi2 25W
+    processor: Apple A19 (3 nm, 6 núcleos) | GPU Apple 5-core
+    highlight: Tela ProMotion 120Hz + ecossistema iOS e câmeras de 48 MP
+    image: https://http2.mlstatic.com/D_Q_NP_641716-MLA94920239704_102025-F.webp
+  - memory: 12 GB de RAM (+12 GB RAM Boost) | 256 GB / 512 GB
+    camera_graphics: "Tripla Sony LYTIA: 50 MP (OIS) + 50 MP UW/Macro + 50 MP Tele
+      3x (OIS) | Frontal 50 MP (vídeo 8K 30fps)"
+    price: R$ 4.499 - R$ 4.999 (256 GB) | R$ 5.399 - R$ 6.299 (512 GB)
+    name: Motorola Signature 5G
+    screen: Extreme AMOLED de 6,8" 1.5K (2780 x 1264 px), 165Hz, Dolby Vision, 6.200
+      nits
+    battery: 5.200 mAh com carregador TurboPower 90W na caixa + sem fio 50W
+    processor: Qualcomm Snapdragon 8 Gen 5 (3 nm, Octa-Core até 3,8 GHz) | GPU Adreno 829
+    highlight: Câmeras triplas de 50 MP Sony + recarga de 90W na caixa
+    image: https://http2.mlstatic.com/D_Q_NP_891995-MLA109970488927_042026-F.webp
 ---
 ## **Visão geral**
 

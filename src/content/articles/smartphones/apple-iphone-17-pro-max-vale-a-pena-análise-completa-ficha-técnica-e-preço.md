@@ -14,6 +14,7 @@ keywords: iphone 17 pro max  apple iphone 17 pro max  iphone 17 pro max ficha
   max analise  iphone 17 pro max review  iphone 17 pro max 512gb  iphone 17 pro
   max vs galaxy s26 ultra  melhor iphone para fotos e videos
 image: https://http2.mlstatic.com/D_Q_NP_646159-MLA94808505684_102025-F.webp
+comparison_image: https://http2.mlstatic.com/D_Q_NP_646159-MLA94808505684_102025-F.webp
 badge: Referência em vídeo profissional e desempenho
 estimated_price: R$ 8.700 a R$ 12.600
 specs:
@@ -79,7 +80,34 @@ offers:
     detail: Confira condições no site
     url: https://s.shopee.com.br/2BGV2Dyuuf
     rating: 5
-
+comparisons:
+  - memory: 12 GB ou 16 GB de RAM / 256 GB, 512 GB ou 1 TB
+    camera_graphics: "Quádrupla: 200 MP (Principal) + 50 MP (Periscópica 5x) + 10 MP
+      (Telefoto 3x) + 50 MP (Ultrawide) / Frontal de 12 MP"
+    price: R$ 7.300 a R$ 9.500
+    name: Samsung Galaxy S26 Ultra 5G
+    screen: 6,9" Dynamic LTPO AMOLED 2X QHD+, 1–120 Hz, Gorilla Armor 2 e Tela de
+      Privacidade
+    battery: 5.000 mAh / Carregamento de 60 W com fio e 25 W sem fio (Qi2)
+    processor: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy (3 nm)
+    article_slug: galaxy-s26-ultra-analise-completa
+    highlight: Tela de Privacidade nativa, caneta S Pen integrada e zoom digital de
+      até 100x
+    image: https://samsungbrshop.vtexassets.com/arquivos/ids/278553-400-auto?v=639076207602700000
+    external_url: https://guiarapidotech.com.br/smartphones/galaxy-s26-ultra-analise-completa
+  - memory: 8 GB de RAM / 256 GB, 512 GB ou 1 TB
+    camera_graphics: "Tripla: 48 MP (Principal) + 48 MP (Ultrawide) + 12 MP
+      (Teleobjetiva Tetraprisma 5x) + Frontal de 12 MP"
+    price: R$ 8.200 a R$ 10.500
+    name: Apple iPhone 16 Pro Max
+    screen: 6,9" Super Retina XDR OLED, ProMotion 1–120 Hz, brilho de pico de 2.000
+      nits
+    battery: 4.685 mAh (até 33h de vídeo) / Recarga rápida USB-C (50% em 30 min com
+      fonte de 20 W+) e MagSafe 25 W
+    processor: Apple A18 Pro (3 nm, CPU 6-core + GPU 6-core)
+    highlight: Estrutura em titânio e praticamente o mesmo pacote de câmeras e vídeo
+      por um preço menor
+    image: https://http2.mlstatic.com/D_Q_NP_778900-MLA99916519859_112025-F.webp
 ---
 .
 

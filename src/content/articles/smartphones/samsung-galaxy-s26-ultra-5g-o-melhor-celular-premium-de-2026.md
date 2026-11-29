@@ -14,6 +14,7 @@ keywords: samsung galaxy s26 ultra 5g  galaxy s26 ultra vale a pena  galaxy s26
   s26 ultra camera  galaxy s26 ultra vs iphone 17 pro max  comprar galaxy s26
   ultra mais barato
 image: https://samsungbrshop.vtexassets.com/arquivos/ids/278553-400-auto?v=639076207602700000
+comparison_image: https://http2.mlstatic.com/D_Q_NP_716447-MLA109972299903_042026-F.webp
 badge: Câmeras e desempenho
 estimated_price: Consulte as ofertas
 specs:
@@ -70,7 +71,27 @@ offers:
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
     price: R$8.708,32
     rating: 4.9
-
+comparisons:
+  - memory: 12 GB RAM / 256 GB, 512 GB, 1 TB ou 2 TB
+    camera_graphics: Tripla de 48 MP (zoom até 10x) + Frontal de 18 MP
+    price: R$ 8.300 a R$ 10.700
+    name: Apple iPhone 17 Pro Max
+    screen: 6,9" Super Retina XDR OLED, 120 Hz, 3.000 nits
+    battery: 6.000 mAh / Carga rápida USB-C e MagSafe
+    processor: Apple A19 Pro (3 nm)
+    article_slug: iphone-17-pro-max-analise-completa
+    highlight: Referência absoluta em gravação de vídeo profissional
+    image: https://www.pngall.com/wp-content/uploads/20/iPhone-17-Pro-Max-Artwork-PNG.png
+    external_url: https://guiarapidotech.com.br/smartphones/iphone-17-pro-max-analise-completa
+  - memory: 12 GB RAM / 256 GB, 512 GB ou 1 TB
+    camera_graphics: 200 MP + 50 MP + 50 MP + 10 MP / Frontal 12 MP
+    price: R$ 4.100 a R$ 5.800
+    name: Samsung Galaxy S25 Ultra 5G
+    screen: 6,9" Dynamic AMOLED 2X QHD+, 120 Hz, Gorilla Armor 2
+    battery: 5.000 mAh / 45 W com fio e 15 W sem fio
+    processor: Snapdragon 8 Elite for Galaxy (3 nm)
+    highlight: Mesma S Pen e câmeras de 200 MP por um preço bem menor
+    image: https://http2.mlstatic.com/D_Q_NP_642017-MLA119565999344_112026-F.webp
 ---
 
 

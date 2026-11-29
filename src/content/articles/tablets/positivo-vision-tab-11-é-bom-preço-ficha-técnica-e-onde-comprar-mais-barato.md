@@ -16,6 +16,7 @@ keywords: tablet positivo vision tab 11, positivo vision tab 11 vale a pena,
   polegadas 4g barato, positivo vision tab 11 analise, positivo vision tab 11 e
   bom, tablet para estudar com caneta e teclado
 image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71JoMkfQ-XL._AC_SL1500_.jpg
+comparison_image: https://lojapositivo.vtexassets.com/arquivos/ids/172373/2_TABLET_POSITIVO_VISION_TAB_11_1000X1000.jpg?v=639159169112730000
 gallery: []
 badge: Kit com capa teclado, caneta ativa e conexão 4G inclusos
 estimated_price: R$ 1.310,00 – R$ 1.650,00
@@ -67,7 +68,25 @@ offers:
     price: R$1.366,31
     url: https://s.shopee.com.br/1qdhgMBcVV
     rating: 4.9
-
+comparisons:
+  - memory: 6 GB RAM | 128 GB (microSD até 2 TB)
+    camera_graphics: Traseira 8 MP + Frontal 5 MP | GPU Mali-G615 MC2
+    price: R$ 1.350,00 – R$ 1.650,00
+    name: Samsung Galaxy Tab A11+
+    screen: 11" TFT LCD WUXGA (1920x1200), 90 Hz
+    battery: 7.040 mAh | Suporte a 25 W (carregador de 15 W)
+    processor: MediaTek Dimensity 7300 / MT8775 (até 2,5 GHz)
+    highlight: Desempenho superior, 5G opcional e modo Samsung DeX
+    image: https://http2.mlstatic.com/D_Q_NP_784513-MLA107202361084_032026-F.webp
+  - memory: 8 GB RAM | 128 GB UFS 2.2 (microSD até 2 TB)
+    camera_graphics: Traseira 8 MP + Frontal 5 MP | GPU Mali-G57 MC2
+    price: R$ 1.720,00 – R$ 1.880,00
+    name: Lenovo Idea Tab 11"
+    screen: 11" IPS LCD 2.5K (2560x1600), 90 Hz, 500 nits
+    battery: 7.040 mAh | Suporte a 20 W (carregador incluso)
+    processor: MediaTek Dimensity 6300 Octa-Core (até 2,4 GHz)
+    highlight: Tela 2.5K de 90 Hz com capa e caneta na caixa
+    image: https://http2.mlstatic.com/D_Q_NP_787413-MLA107293507781_022026-F.webp
 ---
 
 

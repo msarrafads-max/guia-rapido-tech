@@ -14,6 +14,7 @@ keywords: samsung galaxy a08, galaxy a08 analise, galaxy a08 ficha tecnica,
 image: https://down-br.img.susercontent.com/file/sg-11134201-825b0-mu19fsyw0u16b5@resize_w900_nl.webp
 image_alt: Samsung Galaxy A08 na cor Prata com acabamento plano, módulo duplo
   vertical de câmeras e corpo fino de 8 mm.
+comparison_image: https://down-br.img.susercontent.com/file/sg-11134201-825b0-mu19fsyw0u16b5@resize_w900_nl.webp
 badge: Bateria de 6.000 mAh e 6 anos de atualizações Android
 estimated_price: R$ 915,00 – R$ 1.099,00
 specs:
@@ -66,7 +67,25 @@ offers:
     price: R$960,53
     url: https://s.shopee.com.br/gRibYoJPt
     rating: 5
-
+comparisons:
+  - memory: 4 GB RAM (+8 GB Boost) | 128 GB (microSD até 1 TB)
+    camera_graphics: Traseira 50 MP (Sony LYTIA 600) + 5 MP Ultrawide | Frontal 32 MP
+    price: R$ 798,00 – R$ 999,00
+    name: Motorola Moto G17
+    screen: 6,72" IPS LCD Full HD+ (1080p), 60 Hz, Gorilla Glass 3
+    battery: 5.200 mAh | Carregador TurboPower 20 W incluso
+    processor: MediaTek Helio G81 Extreme (Octa-Core até 2,0 GHz)
+    highlight: Tela Full HD+ mais nítida, NFC e selfie de 32 MP
+    image: https://http2.mlstatic.com/D_Q_NP_773592-MLA105493148200_012026-F.webp
+  - memory: 4 GB RAM (+4 GB Virtual) | 128 GB (microSD até 1 TB)
+    camera_graphics: Traseira 50 MP + auxiliar | Frontal 8 MP | GPU Mali-G52 MC2
+    price: R$ 1.050,00 – R$ 1.250,00
+    name: Xiaomi Redmi 15C (128 GB)
+    screen: 6,9" IPS LCD HD+ (720p), 120 Hz, Wet Touch 2.0
+    battery: 6.000 mAh | Carregamento turbo de 33 W
+    processor: MediaTek Helio G81 Ultra (Octa-Core até 2,0 GHz)
+    highlight: Tela gigante de 6,9" a 120 Hz com NFC e 6.000 mAh
+    image: https://http2.mlstatic.com/D_Q_NP_727375-MLA100488101335_122025-F.webp
 ---
 #### Visão geral
 

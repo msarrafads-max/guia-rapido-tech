@@ -15,6 +15,7 @@ keywords: motorola edge 70 pro, motorola edge 70 pro vale a pena, motorola edge
   70 pro 5g 256gb, comprar motorola edge 70 pro, motorola edge 70 pro vs
   concorrentes
 image: https://http2.mlstatic.com/D_Q_NP_660092-MLA110410356432_052026-F.webp
+comparison_image: https://http2.mlstatic.com/D_Q_NP_660092-MLA110410356432_052026-F.webp
 gallery:
   - image: https://http2.mlstatic.com/D_Q_NP_942035-MLA110410296756_052026-F.webp
     caption: "Acabamento inspirado em lã (Foto: Divulgação / Motorola)"
@@ -70,7 +71,27 @@ offers:
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
     price: R$3.127,08
     rating: 5
-
+comparisons:
+  - memory: 8 GB RAM / 128 GB | 256 GB | 512 GB
+    camera_graphics: 50 MP (OIS) + 12 MP UW + 8 MP Tele 3x (OIS) | Frontal 12 MP
+      (Traseira 8K 30fps)
+    price: R$ 2.789 (128 GB) | R$ 3.599 (256 GB)
+    name: Samsung Galaxy S25 FE
+    screen: 6,7" Dynamic AMOLED 2X FHD+ (2340 x 1080 px), 120Hz
+    battery: 4.900 mAh | 45W (sem fonte potente) + 25W sem fio e reverso
+    processor: Samsung Exynos 2400 (4 nm, 10-core) | GPU Xclipse 940
+    highlight: Ecossistema Galaxy AI + 7 anos de atualizações
+    image: https://http2.mlstatic.com/D_Q_NP_993303-MLA96666133268_112025-F.webp
+  - memory: 12 GB RAM (+12 GB virtual) | 256 GB / 512 GB
+    camera_graphics: 50 MP Light Fusion 800 (OIS) + 50 MP Tele 2.5x + 8 MP UW |
+      Frontal 20 MP (8K 30fps)
+    price: R$ 3.361 - R$ 4.353
+    name: POCO F8 Pro
+    screen: 6,59" HyperRGB AMOLED 1.5K (2510x1156), 120Hz, 3.500 nits, Dolby Vision
+    battery: 6.210 mAh | 100W HyperCharge na caixa + 22,5W reverso (sem wireless)
+    processor: Qualcomm Snapdragon 8 Elite (3 nm) | GPU Adreno 830
+    highlight: Chip topo de linha Snapdragon 8 Elite e áudio Bose
+    image: https://http2.mlstatic.com/D_Q_NP_904449-MLA109612791409_032026-F.webp
 ---
 
 
