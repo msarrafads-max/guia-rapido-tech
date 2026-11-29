@@ -14,7 +14,6 @@ keywords: samsung galaxy s26, galaxy s26 vale a pena, samsung galaxy s26 5g
   s26 review, galaxy s26 vs iphone 17, galaxy s26 vs galaxy s25, celular
   compacto samsung 2026
 image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61BaAGJAeYL._AC_SL1500_.jpg
-comparison_image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61BaAGJAeYL._AC_SL1500_.jpg
 gallery:
   - image: https://http2.mlstatic.com/D_NQ_NP_2X_729459-MLA106844686734_022026-F.webp
     caption: "Disponível em diversas cores (Foto: Divulgação / Samsung)"
@@ -69,27 +68,7 @@ offers:
     url: https://s.shopee.com.br/2LaBDtfFMe
     price: R$4.077,32
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
-comparisons:
-  - memory: 8 GB RAM | 256 GB / 512 GB
-    camera_graphics: Traseira única 48 MP Fusion (OIS, crop 2x) | Frontal 12 MP (4K
-      60fps, sem UW)
-    price: R$ 4.098 - R$ 4.999 (256 GB) | R$ 5.199 (512 GB)
-    name: Apple iPhone 17e
-    screen: 6,1" Super Retina XDR OLED (2532 x 1170 px), 60Hz, 1.200 nits
-    battery: 4.005 mAh (até 26h vídeo) | 50% em 30 min (sem fonte) + MagSafe/Qi2 15W
-    processor: Apple A19 (3 nm, 6-core) | GPU Apple 4-core
-    highlight: Compacto de 6,1" com chip A19 + ecossistema iOS
-    image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41aApj0ACOL._AC_SL1000_.jpg
-  - memory: 12 GB RAM (+12 GB RAM Boost) | 256 GB / 512 GB
-    camera_graphics: 50 MP Sony LYTIA 710 (OIS) + 50 MP UW + 50 MP Tele 3,5x (OIS) |
-      Frontal 50 MP (4K 60fps)
-    price: R$ 3.149 (256 GB) | R$ 3.569 - R$ 3.869 (512 GB)
-    name: Motorola Edge 70 Pro
-    screen: 6,8" Extreme AMOLED 1.5K (2712 x 1220 px), 144Hz, 5.200 nits, HDR10+
-    battery: 6.500 mAh (silício-carbono) | 90W na caixa + 15W sem fio
-    processor: MediaTek Dimensity 8500 Extreme (4 nm, Octa-Core) | GPU Mali-G720
-    highlight: Bateria gigante de 6.500 mAh + recarga de 90W na caixa
-    image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61QCeDQ0JaL._AC_SL1000_.jpg
+
 ---
 ## **Visão geral**
 

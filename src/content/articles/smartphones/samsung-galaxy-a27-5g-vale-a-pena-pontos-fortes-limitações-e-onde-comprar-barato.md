@@ -14,7 +14,6 @@ keywords: samsung galaxy a27 5g, galaxy a27 vale a pena, galaxy a27 é bom,
   galaxy a27 256gb, galaxy a27 camera, galaxy a27 pontos positivos e negativos,
   comprar galaxy a27 barato
 image: https://http2.mlstatic.com/D_Q_NP_980851-MLA114915974381_072026-F.webp
-comparison_image: https://http2.mlstatic.com/D_Q_NP_980851-MLA114915974381_072026-F.webp
 gallery:
   - image: https://http2.mlstatic.com/D_Q_NP_797541-MLA113635854234_072026-F.webp
     caption: "Câmera (Foto: Divulgação / Mercado Livre)"
@@ -75,25 +74,7 @@ offers:
     detail: Confira variações na loja.
     url: https://s.shopee.com.br/4fxzeCVVGw
     rating: 5
-comparisons:
-  - memory: 8 GB + 256 GB (microSD até 2 TB)
-    camera_graphics: 108 MP + 8 MP UW | Frontal 32 MP | Mali-G57 MC2
-    price: R$ 1.589 – R$ 1.899 (256 GB)
-    name: Moto G77
-    screen: 6,8" Extreme AMOLED 1.5K (1220p), 120 Hz, Gorilla Glass 7i
-    battery: 5.200 mAh | Carregador TurboPower 33 W incluso na caixa
-    processor: MediaTek Dimensity 6400 (6 nm, até 2,5 GHz)
-    highlight: Tela 1.5K de 5.000 nits, câmera de 108 MP e resistência militar
-    image: https://http2.mlstatic.com/D_Q_NP_773794-MLA121202373013_112026-F.webp
-  - memory: 8 GB ou 12 GB + 256 GB (microSD híbrido)
-    camera_graphics: 50 MP (Sony IMX852) + 2 MP | Frontal 50 MP | Mali-G57 MC2
-    price: R$ 1.979 – R$ 2.299 (256 GB)
-    name: Xiaomi Redmi 15
-    screen: 6,57" AMOLED FHD+ (1080p), 120 Hz, pico de 4.200 nits
-    battery: 6.550 mAh | Carregador rápido de 45 W incluso na caixa
-    processor: MediaTek Dimensity 6400 Turbo (6 nm, até 2,5 GHz)
-    highlight: Bateria gigante de 6.550 mAh, proteção IP69K e selfie de 50 MP
-    image: https://http2.mlstatic.com/D_NQ_NP_2X_721044-MLA99233178334_112025-F.webp
+
 ---
 
 

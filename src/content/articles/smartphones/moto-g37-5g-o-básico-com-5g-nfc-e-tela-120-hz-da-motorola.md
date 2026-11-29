@@ -16,7 +16,6 @@ keywords: moto g37 5g, motorola moto g37 5g, moto g37 5g vale a pena, moto g37
 image: https://http2.mlstatic.com/D_NQ_NP_2X_787572-MLA115696797466_092026-F.webp
 image_alt: Motorola Moto G37 5G na cor Azul Náutico com acabamento fosco e
   leitor biométrico lateral.
-comparison_image: https://http2.mlstatic.com/D_Q_NP_983670-MLA117146986151_092026-F.webp
 badge: 5G, NFC e som estéreo pelo menor preço de entrada
 estimated_price: R$ 899,00 (versão de 64 GB no varejo nacional) e R$1099,00 (versão de 128 GB)
 specs:
@@ -70,26 +69,7 @@ offers:
     price: R$1.047,93
     url: https://s.shopee.com.br/70Lm2ea921
     rating: 4.9
-comparisons:
-  - memory: 4 GB RAM | 128 GB (expansível via microSD)
-    camera_graphics: Traseira Tripla 50 MP (OIS) + 5 MP + 2 MP | Frontal 13 MP | GPU
-      Mali-G68 MP2
-    price: R$ 965,00 – R$ 1.199,00
-    name: Samsung Galaxy A17 5G (128 GB)
-    screen: 6,7" Super AMOLED FHD+ (1080p), 90 Hz, Gorilla Glass Victus+
-    battery: 5.000 mAh | Suporte até 25 W (adaptador 15 W na caixa)
-    processor: Samsung Exynos 1330 (Octa-Core até 2,4 GHz)
-    highlight: Tela Super AMOLED e 6 anos de atualizações Android
-    image: https://images.samsung.com/is/image/samsung/p6pim/br/sm-a176bzaozto/gallery/br-galaxy-a17-5g-sm-a176-sm-a176bzaozto-548807124?$Q90_2052_1641_JPG$
-  - memory: 4 GB RAM (+8 GB Boost) | 128 GB (expansível via microSD)
-    camera_graphics: Traseira 50 MP + 5 MP (Ultrawide) | Frontal 8 MP
-    price: R$ 899,00 – R$ 1.049,00
-    name: Motorola Moto G17 (128 GB)
-    screen: 6,7" LCD FHD+ (1080p), 90 Hz
-    battery: 5.200 mAh | Carregador TurboPower 20 W incluso
-    processor: MediaTek Helio G81 Extreme (4G, até 2,0 GHz)
-    highlight: Resolução Full HD+ mais nítida pelo mesmo preço
-    image: https://http2.mlstatic.com/D_Q_NP_772407-MLA105670783766_012026-F.webp
+
 ---
 
 

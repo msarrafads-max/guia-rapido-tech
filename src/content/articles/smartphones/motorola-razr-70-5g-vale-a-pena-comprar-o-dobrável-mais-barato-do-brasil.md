@@ -15,7 +15,6 @@ keywords: motorola razr 70 5g, motorola razr 70 vale a pena, celular dobravel
   amazon mercado livre shopee, melhor celular flip 2026, motorola razr 70 pontos
   positivos e negativos
 image: https://brmotorolanew.vtexassets.com/arquivos/ids/180690-1200-auto?v=639167330065100000&width=1200&height=auto&aspect=true
-comparison_image: https://http2.mlstatic.com/D_Q_NP_756866-MLA111076127367_042026-F.webp
 gallery:
   - image: https://brmotorolanew.vtexassets.com/arquivos/ids/180703-1200-auto?v=639181026284970000&width=1200&height=auto&aspect=true
     caption: "Disponível em 4 cores (Foto: Divulgação / Motorola)"
@@ -66,28 +65,7 @@ offers:
     rating: 5
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
     price: R$4.047,08
-comparisons:
-  - memory: 12 GB RAM | 256 GB ou 512 GB
-    camera_graphics: Traseira 50 MP (OIS) + 12 MP Ultrawide; Frontal 10 MP | GPU Xclipse 960
-    price: R$ 5.875,00 – R$ 8.279,00
-    name: Samsung Galaxy Z Flip 8
-    screen: Interna 6,9" Dynamic AMOLED 2X FHD+ (120 Hz) + Externa 4,1" Super AMOLED
-      (120 Hz)
-    battery: 4.300 mAh | 25 W com fio e 15 W sem fio
-    processor: Samsung Exynos 2600 (Deca-Core)
-    highlight: (Dobrável Flip Premium — mais caro)
-    image: https://http2.mlstatic.com/D_Q_NP_961471-MLA115243622117_072026-F.webp
-  - memory: 12 GB RAM | 256 GB ou 512 GB
-    camera_graphics: Traseira 50 MP (OIS) + 50 MP Ultrawide; Frontal 10 MP (interna)
-      + 10 MP (externa) | GPU Adreno 840
-    price: R$ 8.936,00 – R$ 12.239,00
-    name: Samsung Galaxy Z Fold 8
-    screen: Interna 7,6" Dynamic AMOLED 2X QXGA+ (120 Hz) + Externa 5,5" Dynamic
-      AMOLED 2X (120 Hz)
-    battery: 4.800 mAh | 45 W com fio e 20 W sem fio
-    processor: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy (3 nm)
-    highlight: (Dobrável Formato Livro — bem mais caro)
-    image: https://http2.mlstatic.com/D_Q_NP_958735-MLA115240497703_072026-F.webp
+
 ---
 
 
