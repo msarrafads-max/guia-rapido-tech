@@ -7,6 +7,16 @@ gaming_performance:
       graphics: Gráfico no mais alto
       channel_name: Infofull
       video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
+    - game_name: COD Mobile (Multiplayer)
+      fps: 60
+      graphics: Baixa
+      channel_name: Roda Liso
+      video_url: https://www.youtube.com/watch?v=OIJfzOJDKY0
+    - game_name: Free Fire
+      fps: 58
+      graphics: Max
+      channel_name: Infofull
+      video_url: https://www.youtube.com/watch?v=MPqT3G1Wad8
 previous_model:
   memory: 8 GB RAM + 128 GB ou 256 GB
   enabled: true
