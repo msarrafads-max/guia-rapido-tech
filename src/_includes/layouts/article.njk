@@ -10,11 +10,17 @@ layout: layouts/base.njk
     <p class="published-date">Publicado em <time datetime="{{ date | dateISO }}">{{ date | dateBR }}</time>{% if updated %} · Atualizado em <time datetime="{{ updated | dateISO }}">{{ updated | dateBR }}</time>{% endif %}</p>
   </header>
   {# A tabela comparativa usa exclusivamente o novo subformulário do Decap. #}
-  {% set comparison_featured = (comparison_table and comparison_table.featured_device) or {} %}
-  {% set comparison_previous = (comparison_table and comparison_table.previous_model) or {} %}
-  {% set comparison_competitors = (comparison_table and comparison_table.competitors) or [] %}
+  {% set comparison_featured = {} %}
+  {% set comparison_previous = {} %}
+  {% set comparison_competitors = [] %}
+  {% if comparison_table %}
+    {% if comparison_table.featured_device %}{% set comparison_featured = comparison_table.featured_device %}{% endif %}
+    {% if comparison_table.previous_model %}{% set comparison_previous = comparison_table.previous_model %}{% endif %}
+    {% if comparison_table.competitors %}{% set comparison_competitors = comparison_table.competitors %}{% endif %}
+  {% endif %}
   {% set comparison_featured_has_data = comparison_featured.name or comparison_featured.highlight or comparison_featured.screen or comparison_featured.processor or comparison_featured.memory or comparison_featured.battery or comparison_featured.camera_graphics or comparison_featured.price %}
-  {% set comparison_ready = comparison_featured_has_data and comparison_competitors and comparison_competitors.length and comparison_competitors[0].name %}
+  {% set comparison_ready = false %}
+  {% if comparison_featured_has_data and comparison_competitors and comparison_competitors.length and comparison_competitors[0].name %}{% set comparison_ready = true %}{% endif %}
   <section class="product-overview review-hero-panel">
     <div class="product-photo product-gallery-wrap">
       {% if image %}<a class="product-main-image" href="{{ image }}" target="_blank" rel="noopener" aria-label="Ampliar imagem de {{ title }}"><img src="{{ image }}" alt="{{ image_alt or title }}" fetchpriority="high"></a>{% else %}<div class="image-placeholder large"><span>Adicione a imagem principal no CMS</span></div>{% endif %}
