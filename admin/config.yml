@@ -195,6 +195,7 @@ collections:
           - label: "1. Tela"
             name: "screen"
             widget: "object"
+            required: false
             fields:
               - { label: "Tamanho", name: "size", widget: "string", required: false }
               - { label: "Painel", name: "panel", widget: "string", required: false }
@@ -205,6 +206,7 @@ collections:
           - label: "2. Processador e GPU"
             name: "processor_gpu"
             widget: "object"
+            required: false
             fields:
               - { label: "Chipset / SoC", name: "chipset", widget: "string", required: false }
               - { label: "CPU", name: "cpu", widget: "string", required: false }
@@ -212,6 +214,7 @@ collections:
           - label: "3. Memória e armazenamento"
             name: "memory_storage"
             widget: "object"
+            required: false
             fields:
               - { label: "Memória RAM", name: "ram", widget: "string", required: false }
               - { label: "Tipo de RAM", name: "ram_type", widget: "string", required: false }
@@ -221,6 +224,7 @@ collections:
           - label: "4. Bateria e carregamento"
             name: "battery"
             widget: "object"
+            required: false
             fields:
               - { label: "Capacidade", name: "capacity", widget: "string", required: false }
               - { label: "Carregamento com fio", name: "wired_charging", widget: "string", required: false }
@@ -229,10 +233,12 @@ collections:
           - label: "5. Câmeras"
             name: "cameras"
             widget: "object"
+            required: false
             fields:
               - label: "Câmera principal"
                 name: "primary"
                 widget: "object"
+                required: false
                 fields:
                   - { label: "Resolução", name: "megapixels", widget: "string", required: false }
                   - { label: "Detalhes (abertura, zoom etc.)", name: "details", widget: "string", required: false }
@@ -240,6 +246,7 @@ collections:
               - label: "Câmera ultrawide"
                 name: "ultrawide"
                 widget: "object"
+                required: false
                 fields:
                   - { label: "Resolução", name: "megapixels", widget: "string", required: false }
                   - { label: "Detalhes (abertura, ângulo etc.)", name: "details", widget: "string", required: false }
@@ -247,6 +254,7 @@ collections:
               - label: "Câmera telefoto"
                 name: "telephoto"
                 widget: "object"
+                required: false
                 fields:
                   - { label: "Resolução", name: "megapixels", widget: "string", required: false }
                   - { label: "Detalhes (abertura, zoom etc.)", name: "details", widget: "string", required: false }
@@ -254,6 +262,7 @@ collections:
               - label: "Câmera frontal"
                 name: "front"
                 widget: "object"
+                required: false
                 fields:
                   - { label: "Resolução", name: "megapixels", widget: "string", required: false }
                   - { label: "Detalhes (abertura etc.)", name: "details", widget: "string", required: false }
@@ -262,6 +271,7 @@ collections:
           - label: "6. Sistema e conectividade"
             name: "connectivity"
             widget: "object"
+            required: false
             fields:
               - { label: "Sistema operacional", name: "os", widget: "string", required: false }
               - { label: "Conectividade móvel / rede", name: "mobile_network", widget: "string", required: false }
@@ -280,60 +290,74 @@ collections:
           - label: "NFC para pagamentos por aproximação"
             name: "nfc"
             widget: "object"
+            required: false
             fields: &check_item_fields
               - { label: "Situação", name: "status", widget: "select", options: [{label: "Sim", value: "yes"}, {label: "Não", value: "no"}, {label: "Texto personalizado", value: "custom"}], default: "yes" }
               - { label: "Texto personalizado", name: "custom_text", widget: "string", required: false }
           - label: "Carregador incluído na caixa"
             name: "charger_in_box"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Capa protetora incluída"
             name: "case_included"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Proteção contra água e poeira"
             name: "water_resistance"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Suporte a eSIM"
             name: "esim"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Carregamento sem fio"
             name: "wireless_charging"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Som estéreo"
             name: "stereo_speakers"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Entrada para cartão microSD"
             name: "microsd"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Entrada P2 para fone de ouvido"
             name: "headphone_jack"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Película aplicada de fábrica"
             name: "factory_screen_protector"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Leitor de impressão digital"
             name: "fingerprint_reader"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Reconhecimento facial"
             name: "face_recognition"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Caneta stylus incluída ou compatível"
             name: "stylus"
             widget: "object"
+            required: false
             fields: *check_item_fields
           - label: "Teclado incluído ou compatível"
             name: "keyboard"
             widget: "object"
+            required: false
             fields: *check_item_fields
       - label: "Desempenho em jogos (FPS médio)"
         name: "gaming_performance"
@@ -367,10 +391,12 @@ collections:
       - label: "Ofertas das lojas"
         name: "offers"
         widget: "object"
+        required: false
         fields:
           - label: "Amazon"
             name: "amazon"
             widget: "object"
+            required: false
             fields: &offer_fields
               - { label: "Ícone/logo da loja (opcional)", name: "store_icon", widget: "image", required: false }
               - { label: "Disponibilidade", name: "availability", widget: "select", options: [{label: "Disponível", value: "available"}, {label: "Produto indisponível", value: "unavailable"}, {label: "Não verificado", value: "unknown"}], default: "unknown" }
@@ -390,10 +416,12 @@ collections:
           - label: "Mercado Livre"
             name: "mercadolivre"
             widget: "object"
+            required: false
             fields: *offer_fields
           - label: "Shopee"
             name: "shopee"
             widget: "object"
+            required: false
             fields: *offer_fields
       - label: "Tabela comparativa — aparelhos e especificações"
         name: "comparison_table"
@@ -404,6 +432,7 @@ collections:
           - label: "Aparelho em destaque"
             name: "featured_device"
             widget: "object"
+            required: false
             fields:
               - { label: "Nome exibido na tabela (opcional)", name: "name", widget: "string", required: false }
               - { label: "Imagem na tabela (opcional)", name: "image", widget: "image", required: false }
@@ -418,6 +447,7 @@ collections:
           - label: "Modelo anterior (opcional)"
             name: "previous_model"
             widget: "object"
+            required: false
             fields:
               - { label: "Exibir modelo anterior na tabela?", name: "enabled", widget: "boolean", default: false, required: false }
               - { label: "Nome do modelo anterior", name: "name", widget: "string", required: false }
@@ -433,7 +463,7 @@ collections:
           - label: "Concorrentes (até dois)"
             name: "competitors"
             widget: "list"
-            min: 2
+            required: false
             max: 2
             fields:
               - { label: "Nome do concorrente", name: "name", widget: "string" }
