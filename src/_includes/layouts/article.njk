@@ -57,27 +57,157 @@ layout: layouts/base.njk
     </div>
   </section>
   {% if technical_sheet %}
-  {% set technical_groups = [
-    {"title":"Tela", "data":technical_sheet.screen, "fields":[["Tamanho","size"],["Painel","panel"],["Resolução","resolution"],["Taxa de atualização","refresh_rate"],["Brilho máximo","brightness"],["Proteção da tela","protection"]]},
-    {"title":"Processador e GPU", "data":technical_sheet.processor_gpu, "fields":[["Chipset / SoC","chipset"],["CPU","cpu"],["GPU","gpu"]]},
-    {"title":"Memória e armazenamento", "data":technical_sheet.memory_storage, "fields":[["Memória RAM","ram"],["Tipo de RAM","ram_type"],["Armazenamento interno","storage"],["Tipo de armazenamento","storage_type"],["Expansão por microSD","microsd"]]},
-    {"title":"Bateria e carregamento", "data":technical_sheet.battery, "fields":[["Capacidade","capacity"],["Carregamento com fio","wired_charging"],["Carregamento sem fio","wireless_charging"],["Carregamento reverso","reverse_charging"]]},
-    {"title":"Sistema e conectividade", "data":technical_sheet.connectivity, "fields":[["Sistema operacional","os"],["Conectividade móvel / rede","mobile_network"],["Wi-Fi","wifi"],["Bluetooth","bluetooth"],["Portas e conexões","ports"],["Biometria e segurança","security"]]}
-  ] %}
-  {% set has_fixed_specs = technical_sheet.screen.size or technical_sheet.screen.panel or technical_sheet.screen.resolution or technical_sheet.screen.refresh_rate or technical_sheet.screen.brightness or technical_sheet.screen.protection or technical_sheet.processor_gpu.chipset or technical_sheet.processor_gpu.cpu or technical_sheet.processor_gpu.gpu or technical_sheet.memory_storage.ram or technical_sheet.memory_storage.ram_type or technical_sheet.memory_storage.storage or technical_sheet.memory_storage.storage_type or technical_sheet.memory_storage.microsd or technical_sheet.battery.capacity or technical_sheet.battery.wired_charging or technical_sheet.battery.wireless_charging or technical_sheet.battery.reverse_charging or technical_sheet.connectivity.os or technical_sheet.connectivity.mobile_network or technical_sheet.connectivity.wifi or technical_sheet.connectivity.bluetooth or technical_sheet.connectivity.ports or technical_sheet.connectivity.security %}
+  {% set has_fixed_specs = false %}
+  {% if technical_sheet.screen.size %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.screen.panel %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.screen.resolution %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.screen.refresh_rate %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.screen.brightness %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.screen.protection %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.processor_gpu.chipset %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.processor_gpu.cpu %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.processor_gpu.gpu %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.memory_storage.ram %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.memory_storage.ram_type %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.memory_storage.storage %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.memory_storage.storage_type %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.memory_storage.microsd %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.battery.capacity %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.battery.wired_charging %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.battery.wireless_charging %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.battery.reverse_charging %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.os %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.mobile_network %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.wifi %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.bluetooth %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.ports %}{% set has_fixed_specs = true %}{% endif %}
+  {% if technical_sheet.connectivity.security %}{% set has_fixed_specs = true %}{% endif %}
   {% if has_fixed_specs %}
   <section class="spec-section technical-sheet-section review-section-card">
-    <div class="section-heading"><div><span class="eyebrow">ESPECIFICAÇÕES</span><h2>{{ technical_sheet.title or "Ficha técnica e principais características" }}</h2>{% if technical_sheet.intro %}<p>{{ technical_sheet.intro }}</p>{% else %}<p>Confira os detalhes que fazem a diferença na escolha.</p>{% endif %}</div></div>
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">ESPECIFICAÇÕES</span>
+        <h2>{{ technical_sheet.title or "Ficha técnica e principais características" }}</h2>
+        {% if technical_sheet.intro %}<p>{{ technical_sheet.intro }}</p>{% else %}<p>Confira os detalhes que fazem a diferença na escolha.</p>{% endif %}
+      </div>
+    </div>
     <div class="technical-groups-grid">
-      {% for group in technical_groups %}
-        {% set populated = [] %}
-        {% for field in group.fields %}{% if group.data and group.data[field[1]] %}{% set ignored = populated.push(field) %}{% endif %}{% endfor %}
-        {% if populated.length %}<section class="technical-group-card"><header class="technical-group-heading"><h3>{{ group.title }}</h3></header><dl class="technical-spec-list">{% for field in populated %}<div class="technical-spec-row"><dt>{{ field[0] }}</dt><dd>{{ group.data[field[1]] }}</dd></div>{% endfor %}</dl></section>{% endif %}
-      {% endfor %}
+      {% if technical_sheet.screen.size or technical_sheet.screen.panel or technical_sheet.screen.resolution or technical_sheet.screen.refresh_rate or technical_sheet.screen.brightness or technical_sheet.screen.protection %}
+      <section class="technical-group-card">
+        <header class="technical-group-heading"><h3>Tela</h3></header>
+        <dl class="technical-spec-list">
+        {% if technical_sheet.screen.size %}<div class="technical-spec-row"><dt>Tamanho</dt><dd>{{ technical_sheet.screen.size }}</dd></div>{% endif %}
+        {% if technical_sheet.screen.panel %}<div class="technical-spec-row"><dt>Painel</dt><dd>{{ technical_sheet.screen.panel }}</dd></div>{% endif %}
+        {% if technical_sheet.screen.resolution %}<div class="technical-spec-row"><dt>Resolução</dt><dd>{{ technical_sheet.screen.resolution }}</dd></div>{% endif %}
+        {% if technical_sheet.screen.refresh_rate %}<div class="technical-spec-row"><dt>Taxa de atualização</dt><dd>{{ technical_sheet.screen.refresh_rate }}</dd></div>{% endif %}
+        {% if technical_sheet.screen.brightness %}<div class="technical-spec-row"><dt>Brilho máximo</dt><dd>{{ technical_sheet.screen.brightness }}</dd></div>{% endif %}
+        {% if technical_sheet.screen.protection %}<div class="technical-spec-row"><dt>Proteção da tela</dt><dd>{{ technical_sheet.screen.protection }}</dd></div>{% endif %}
+        </dl>
+      </section>
+      {% endif %}
+      {% if technical_sheet.processor_gpu.chipset or technical_sheet.processor_gpu.cpu or technical_sheet.processor_gpu.gpu %}
+      <section class="technical-group-card">
+        <header class="technical-group-heading"><h3>Processador e GPU</h3></header>
+        <dl class="technical-spec-list">
+        {% if technical_sheet.processor_gpu.chipset %}<div class="technical-spec-row"><dt>Chipset / SoC</dt><dd>{{ technical_sheet.processor_gpu.chipset }}</dd></div>{% endif %}
+        {% if technical_sheet.processor_gpu.cpu %}<div class="technical-spec-row"><dt>CPU</dt><dd>{{ technical_sheet.processor_gpu.cpu }}</dd></div>{% endif %}
+        {% if technical_sheet.processor_gpu.gpu %}<div class="technical-spec-row"><dt>GPU</dt><dd>{{ technical_sheet.processor_gpu.gpu }}</dd></div>{% endif %}
+        </dl>
+      </section>
+      {% endif %}
+      {% if technical_sheet.memory_storage.ram or technical_sheet.memory_storage.ram_type or technical_sheet.memory_storage.storage or technical_sheet.memory_storage.storage_type or technical_sheet.memory_storage.microsd %}
+      <section class="technical-group-card">
+        <header class="technical-group-heading"><h3>Memória e armazenamento</h3></header>
+        <dl class="technical-spec-list">
+        {% if technical_sheet.memory_storage.ram %}<div class="technical-spec-row"><dt>Memória RAM</dt><dd>{{ technical_sheet.memory_storage.ram }}</dd></div>{% endif %}
+        {% if technical_sheet.memory_storage.ram_type %}<div class="technical-spec-row"><dt>Tipo de RAM</dt><dd>{{ technical_sheet.memory_storage.ram_type }}</dd></div>{% endif %}
+        {% if technical_sheet.memory_storage.storage %}<div class="technical-spec-row"><dt>Armazenamento interno</dt><dd>{{ technical_sheet.memory_storage.storage }}</dd></div>{% endif %}
+        {% if technical_sheet.memory_storage.storage_type %}<div class="technical-spec-row"><dt>Tipo de armazenamento</dt><dd>{{ technical_sheet.memory_storage.storage_type }}</dd></div>{% endif %}
+        {% if technical_sheet.memory_storage.microsd %}<div class="technical-spec-row"><dt>Expansão por microSD</dt><dd>{{ technical_sheet.memory_storage.microsd }}</dd></div>{% endif %}
+        </dl>
+      </section>
+      {% endif %}
+      {% if technical_sheet.battery.capacity or technical_sheet.battery.wired_charging or technical_sheet.battery.wireless_charging or technical_sheet.battery.reverse_charging %}
+      <section class="technical-group-card">
+        <header class="technical-group-heading"><h3>Bateria e carregamento</h3></header>
+        <dl class="technical-spec-list">
+        {% if technical_sheet.battery.capacity %}<div class="technical-spec-row"><dt>Capacidade</dt><dd>{{ technical_sheet.battery.capacity }}</dd></div>{% endif %}
+        {% if technical_sheet.battery.wired_charging %}<div class="technical-spec-row"><dt>Carregamento com fio</dt><dd>{{ technical_sheet.battery.wired_charging }}</dd></div>{% endif %}
+        {% if technical_sheet.battery.wireless_charging %}<div class="technical-spec-row"><dt>Carregamento sem fio</dt><dd>{{ technical_sheet.battery.wireless_charging }}</dd></div>{% endif %}
+        {% if technical_sheet.battery.reverse_charging %}<div class="technical-spec-row"><dt>Carregamento reverso</dt><dd>{{ technical_sheet.battery.reverse_charging }}</dd></div>{% endif %}
+        </dl>
+      </section>
+      {% endif %}
+      {% if technical_sheet.connectivity.os or technical_sheet.connectivity.mobile_network or technical_sheet.connectivity.wifi or technical_sheet.connectivity.bluetooth or technical_sheet.connectivity.ports or technical_sheet.connectivity.security %}
+      <section class="technical-group-card">
+        <header class="technical-group-heading"><h3>Sistema e conectividade</h3></header>
+        <dl class="technical-spec-list">
+        {% if technical_sheet.connectivity.os %}<div class="technical-spec-row"><dt>Sistema operacional</dt><dd>{{ technical_sheet.connectivity.os }}</dd></div>{% endif %}
+        {% if technical_sheet.connectivity.mobile_network %}<div class="technical-spec-row"><dt>Conectividade móvel / rede</dt><dd>{{ technical_sheet.connectivity.mobile_network }}</dd></div>{% endif %}
+        {% if technical_sheet.connectivity.wifi %}<div class="technical-spec-row"><dt>Wi-Fi</dt><dd>{{ technical_sheet.connectivity.wifi }}</dd></div>{% endif %}
+        {% if technical_sheet.connectivity.bluetooth %}<div class="technical-spec-row"><dt>Bluetooth</dt><dd>{{ technical_sheet.connectivity.bluetooth }}</dd></div>{% endif %}
+        {% if technical_sheet.connectivity.ports %}<div class="technical-spec-row"><dt>Portas e conexões</dt><dd>{{ technical_sheet.connectivity.ports }}</dd></div>{% endif %}
+        {% if technical_sheet.connectivity.security %}<div class="technical-spec-row"><dt>Biometria e segurança</dt><dd>{{ technical_sheet.connectivity.security }}</dd></div>{% endif %}
+        </dl>
+      </section>
+      {% endif %}
       {% if technical_sheet.cameras %}
-      {% set camera_list = [{"title":"Principal","data":technical_sheet.cameras.primary},{"title":"Ultrawide","data":technical_sheet.cameras.ultrawide},{"title":"Telefoto","data":technical_sheet.cameras.telephoto},{"title":"Frontal","data":technical_sheet.cameras.front}] %}
-      {% set has_cameras = technical_sheet.cameras.primary.megapixels or technical_sheet.cameras.primary.details or technical_sheet.cameras.primary.stabilization or technical_sheet.cameras.ultrawide.megapixels or technical_sheet.cameras.ultrawide.details or technical_sheet.cameras.ultrawide.stabilization or technical_sheet.cameras.telephoto.megapixels or technical_sheet.cameras.telephoto.details or technical_sheet.cameras.telephoto.stabilization or technical_sheet.cameras.front.megapixels or technical_sheet.cameras.front.details or technical_sheet.cameras.front.stabilization or technical_sheet.cameras.video_recording %}
-      {% if has_cameras %}<section class="technical-group-card technical-group-wide technical-cameras-card"><header class="technical-group-heading"><h3>Câmeras</h3></header><div class="technical-camera-grid">{% for camera in camera_list %}{% if camera.data.megapixels or camera.data.details or camera.data.stabilization %}<article class="technical-camera-item"><span class="technical-camera-type">{{ camera.title }}</span>{% if camera.data.megapixels %}<strong class="technical-camera-mp">{{ camera.data.megapixels }}</strong>{% endif %}{% if camera.data.details %}<p>{{ camera.data.details }}</p>{% endif %}{% if camera.data.stabilization %}<p class="technical-camera-stabilization">{{ camera.data.stabilization }}</p>{% endif %}</article>{% endif %}{% endfor %}</div>{% if technical_sheet.cameras.video_recording %}<div class="technical-video-row"><span>Gravação de vídeo</span><strong>{{ technical_sheet.cameras.video_recording }}</strong></div>{% endif %}</section>{% endif %}
+      {% set has_fixed_cameras = false %}
+      {% if technical_sheet.cameras.primary.megapixels %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.primary.details %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.primary.stabilization %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.ultrawide.megapixels %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.ultrawide.details %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.ultrawide.stabilization %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.telephoto.megapixels %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.telephoto.details %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.telephoto.stabilization %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.front.megapixels %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.front.details %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.front.stabilization %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if technical_sheet.cameras.video_recording %}{% set has_fixed_cameras = true %}{% endif %}
+      {% if has_fixed_cameras %}
+      <section class="technical-group-card technical-group-wide technical-cameras-card">
+        <header class="technical-group-heading"><h3>Câmeras</h3></header>
+        <div class="technical-camera-grid">
+        {% if technical_sheet.cameras.primary.megapixels or technical_sheet.cameras.primary.details or technical_sheet.cameras.primary.stabilization %}
+        <article class="technical-camera-item">
+          <span class="technical-camera-type">Principal</span>
+          {% if technical_sheet.cameras.primary.megapixels %}<strong class="technical-camera-mp">{{ technical_sheet.cameras.primary.megapixels }}</strong>{% endif %}
+          {% if technical_sheet.cameras.primary.details %}<p>{{ technical_sheet.cameras.primary.details }}</p>{% endif %}
+          {% if technical_sheet.cameras.primary.stabilization %}<p class="technical-camera-stabilization">{{ technical_sheet.cameras.primary.stabilization }}</p>{% endif %}
+        </article>
+        {% endif %}
+        {% if technical_sheet.cameras.ultrawide.megapixels or technical_sheet.cameras.ultrawide.details or technical_sheet.cameras.ultrawide.stabilization %}
+        <article class="technical-camera-item">
+          <span class="technical-camera-type">Ultrawide</span>
+          {% if technical_sheet.cameras.ultrawide.megapixels %}<strong class="technical-camera-mp">{{ technical_sheet.cameras.ultrawide.megapixels }}</strong>{% endif %}
+          {% if technical_sheet.cameras.ultrawide.details %}<p>{{ technical_sheet.cameras.ultrawide.details }}</p>{% endif %}
+          {% if technical_sheet.cameras.ultrawide.stabilization %}<p class="technical-camera-stabilization">{{ technical_sheet.cameras.ultrawide.stabilization }}</p>{% endif %}
+        </article>
+        {% endif %}
+        {% if technical_sheet.cameras.telephoto.megapixels or technical_sheet.cameras.telephoto.details or technical_sheet.cameras.telephoto.stabilization %}
+        <article class="technical-camera-item">
+          <span class="technical-camera-type">Telefoto</span>
+          {% if technical_sheet.cameras.telephoto.megapixels %}<strong class="technical-camera-mp">{{ technical_sheet.cameras.telephoto.megapixels }}</strong>{% endif %}
+          {% if technical_sheet.cameras.telephoto.details %}<p>{{ technical_sheet.cameras.telephoto.details }}</p>{% endif %}
+          {% if technical_sheet.cameras.telephoto.stabilization %}<p class="technical-camera-stabilization">{{ technical_sheet.cameras.telephoto.stabilization }}</p>{% endif %}
+        </article>
+        {% endif %}
+        {% if technical_sheet.cameras.front.megapixels or technical_sheet.cameras.front.details or technical_sheet.cameras.front.stabilization %}
+        <article class="technical-camera-item">
+          <span class="technical-camera-type">Frontal</span>
+          {% if technical_sheet.cameras.front.megapixels %}<strong class="technical-camera-mp">{{ technical_sheet.cameras.front.megapixels }}</strong>{% endif %}
+          {% if technical_sheet.cameras.front.details %}<p>{{ technical_sheet.cameras.front.details }}</p>{% endif %}
+          {% if technical_sheet.cameras.front.stabilization %}<p class="technical-camera-stabilization">{{ technical_sheet.cameras.front.stabilization }}</p>{% endif %}
+        </article>
+        {% endif %}
+        </div>
+        {% if technical_sheet.cameras.video_recording %}
+        <div class="technical-video-row"><span>Gravação de vídeo</span><strong>{{ technical_sheet.cameras.video_recording }}</strong></div>
+        {% endif %}
+      </section>
+      {% endif %}
       {% endif %}
     </div>
   </section>
