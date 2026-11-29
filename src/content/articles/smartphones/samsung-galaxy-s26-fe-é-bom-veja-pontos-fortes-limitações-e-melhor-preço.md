@@ -8,7 +8,7 @@ gaming_performance:
       channel_name: Infofull
       video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
     - game_name: Minecraft
-      fps: 60
+      fps: 110
       graphics: Gráficos bonitos
       channel_name: Roda Liso
       video_url: https://www.youtube.com/watch?v=OIJfzOJDKY0
