@@ -169,7 +169,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/amazon_icon.png
-    price: R$3.554,00
+    price: R$3.198,00
     url: https://link.amazon/B0bcU8BxG
     rating: 5
     detail: Valor referente à versão de 128 GB.
@@ -177,7 +177,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/mercadolivre.webp
-    price: R$ 3.506,70
+    price: R$4.165,00
     url: https://meli.la/2x3UDop
     rating: 5
     detail: Valor referente à versão de 128 GB.
@@ -186,7 +186,7 @@ offers:
     rating_status: no_reviews
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
     url: https://s.shopee.com.br/2La6ASkSiZ
-    price: R$3.587,08
+    price: R$3.740,32
     detail: Valor referente à versão de 128 GB.
 specs:
   screen: ""
