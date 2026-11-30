@@ -27,7 +27,7 @@ eleventyExcludeFromCollections: true
   <url>
     <loc>{{ ("https://guiarapidotech.com.br" + (guide.url | canonicalPath)) | escape }}</loc>
     {% if guide.data.updated %}
-    <lastmod>{{ article.data.updated | dateISO }}</lastmod>
+    <lastmod>{{ guide.data.updated | dateISO }}</lastmod>
     {% endif %}
   </url>
   {% endif %}
@@ -38,7 +38,7 @@ eleventyExcludeFromCollections: true
   <url>
     <loc>{{ ("https://guiarapidotech.com.br" + (editorial.url | canonicalPath)) | escape }}</loc>
     {% if editorial.data.updated %}
-    <lastmod>{{ article.data.updated | dateISO }}</lastmod>
+    <lastmod>{{ editorial.data.updated | dateISO }}</lastmod>
     {% endif %}
   </url>
   {% endif %}
