@@ -7,6 +7,16 @@ gaming_performance:
       graphics: Gráfico no mais alto
       channel_name: Infofull
       video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
+    - game_name: COD Mobile (Multiplayer)
+      fps: 60
+      graphics: Baixa
+      channel_name: Roda Liso
+      video_url: https://www.youtube.com/watch?v=OIJfzOJDKY0
+    - game_name: Free Fire
+      fps: 58
+      graphics: Max
+      channel_name: Infofull
+      video_url: https://www.youtube.com/watch?v=MPqT3G1Wad8
 title: Samsung Galaxy S26 FE é Bom? Veja Pontos Fortes, Limitações e Melhor Preço
 slug: samsung-galaxy-s26-fe-analise
 status: published
@@ -28,45 +38,6 @@ image_caption: Imagem ilustrativa gerada por inteligência artificial. A
 gallery: []
 badge: 7 anos de Android, Galaxy AI completo e zoom óptico 3x
 estimated_price: R$ 3.290 – R$ 3.799 (128 GB)  |  R$ 4.040 – R$ 4.799 (256 GB)
-feature_checklist:
-  water_resistance:
-    status: custom
-    custom_text: IP68
-  case_included:
-    status: no
-  nfc:
-    status: yes
-  headphone_jack:
-    status: no
-  wireless_charging:
-    status: yes
-    custom_text: 15 W
-  esim:
-    status: yes
-    custom_text: Aceita dual eSIM
-  stylus:
-    status: no
-  charger_in_box:
-    status: yes
-    custom_text: 25 W
-  microsd:
-    status: no
-  face_recognition:
-    status: yes
-    custom_text: 2D
-  title: Confira o essencial do Galaxy S26 FE
-  stereo_speakers:
-    status: yes
-    custom_text: Dolby Atmos
-  fingerprint_reader:
-    status: yes
-pros:
-  - Sai de fábrica já com Android 17 (One UI 9) e recebe 7 anos de atualizações
-    de sistema e segurança.
-  - O chip Exynos 2500 entrega potência de sobra para jogos pesados e
-    multitarefas, mantendo temperaturas controladas.
-  - Acabamento premium e resistência IP68.
-  - Carregador incluso na caixa no Brasil.
 technical_sheet:
   title: Ficha técnica do Galaxy S26 FE
   screen:
@@ -112,6 +83,45 @@ technical_sheet:
     bluetooth: "5.4"
     ports: USB-C 2.0 | NFC | GPS, GLONASS, BeiDou, Galileo
     security: Leitor de digital óptico sob a tela
+feature_checklist:
+  water_resistance:
+    status: custom
+    custom_text: IP68
+  case_included:
+    status: no
+  nfc:
+    status: yes
+  headphone_jack:
+    status: no
+  wireless_charging:
+    status: yes
+    custom_text: 15 W
+  esim:
+    status: yes
+    custom_text: Aceita dual eSIM
+  stylus:
+    status: no
+  charger_in_box:
+    status: yes
+    custom_text: 25 W
+  microsd:
+    status: no
+  face_recognition:
+    status: yes
+    custom_text: 2D
+  title: Confira o essencial do Galaxy S26 FE
+  stereo_speakers:
+    status: yes
+    custom_text: Dolby Atmos
+  fingerprint_reader:
+    status: yes
+pros:
+  - Sai de fábrica já com Android 17 (One UI 9) e recebe 7 anos de atualizações
+    de sistema e segurança.
+  - O chip Exynos 2500 entrega potência de sobra para jogos pesados e
+    multitarefas, mantendo temperaturas controladas.
+  - Acabamento premium e resistência IP68.
+  - Carregador incluso na caixa no Brasil.
 cons:
   - Porta USB-C limitada ao padrão USB 2.0.
   - Suporta carregamento de até 45 W, mas na caixa vem um de apenas 25 W.
@@ -122,7 +132,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/amazon_icon.png
-    price: R$3.554,00
+    price: R$3.198,00
     url: https://link.amazon/B0bcU8BxG
     rating: 5
     detail: Valor referente à versão de 128 GB.
@@ -130,7 +140,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/mercadolivre.webp
-    price: R$ 3.506,70
+    price: R$4.165,00
     url: https://meli.la/2x3UDop
     rating: 5
     detail: Valor referente à versão de 128 GB.
@@ -139,7 +149,7 @@ offers:
     rating_status: no_reviews
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
     url: https://s.shopee.com.br/2La6ASkSiZ
-    price: R$3.587,08
+    price: R$3.740,32
     detail: Valor referente à versão de 128 GB.
 specs:
   screen: ""
@@ -148,6 +158,45 @@ specs:
   battery: ""
   camera_graphics: ""
   os: ""
+comparison_table:
+  featured_device:
+    name: Samsung Galaxy S26 FE
+    highlight: 7 anos de Android, Galaxy AI completo e zoom óptico 3x
+    screen: 6,7" Dynamic AMOLED 2X Full HD+, 120 Hz, 1.900 nits
+    processor: Samsung Exynos 2500 (3 nm)
+    memory: 8 GB RAM + 128 GB ou 256 GB
+    battery: 4.900 mAh | Suporte 45 W (25 W na caixa) + sem fio
+    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP | GPU Xclipse 950
+    price: R$ 3.290 – R$ 3.799 (128 GB)  ou  R$ 4.040 – R$ 4.799 (256 GB)
+  previous_model:
+    memory: 8 GB RAM + 128 GB ou 256 GB
+    enabled: true
+    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP | GPU Xclipse 940
+    price: R$ 2.550 – R$ 2.999 (128 GB)  ou  R$ 3.400 – R$ 3.750 (256 GB)
+    name: Samsung Galaxy S25 FE
+    screen: 6,7" Dynamic AMOLED 2X Full HD+, 120 Hz, 1.900 nits, Gorilla Glass Victus+
+    battery: 4.900 mAh | Suporte 45 W (25 W na caixa) + sem fio
+    processor: Samsung Exynos 2400 (Deca-Core até 3,2 GHz, 4 nm)
+    highlight: Ótimo custo-benefício atual, chip Exynos 2400 (4 nm) e 7 anos de
+      suporte (desde Android 16)
+  competitors:
+    - memory: 12 GB RAM + 256 GB ou 512 GB
+      camera_graphics: Traseira tripla de 50 MP (zoom 3,5x) | Frontal 50 MP | GPU Mali-G720 MC8
+      price: R$ 3.149 – R$ 3.649 (256 GB)  ou  R$ 4.499 – R$ 5.549 (512 GB)
+      name: Motorola Edge 70 Pro
+      screen: 6,8" Extreme AMOLED 1.5K, 144 Hz, 5.200 nits
+      battery: 6.500 mAh (Si/C) | TurboPower 90 W + sem fio 15 W
+      processor: MediaTek Dimensity 8500 Extreme (4 nm)
+      article_slug: motorola-edge-70-pro-5g-analise
+      highlight: Tela 144 Hz ultrabrilhante, 4 câmeras de 50 MP e bateria de 6.500 mAh
+    - name: POCO F8 Pro
+      highlight: Chip Snapdragon 8 Elite, som Bose e recarga de 100 W
+      screen: 6,59" OLED 1.5K, 120 Hz, HDR10+ / Dolby Vision
+      processor: Qualcomm Snapdragon 8 Elite (3 nm)
+      memory: 12 GB RAM + 256 GB ou 512 GB
+      battery: 6.210 mAh | HyperCharge 100 W
+      camera_graphics: Traseira 50 MP + 50 MP (zoom 2,5x) + 8 MP | Frontal 20 MP | GPU Adreno
+      price: R$ 3.360 – R$ 4.086 (256 GB / 512 GB)
 ---
 
 
