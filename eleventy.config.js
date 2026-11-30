@@ -44,7 +44,7 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addFilter("canonicalPath", value => {
     const original = String(value || "/");
-    if (/^https?:\\/\\//i.test(original)) {
+    if (original.startsWith("https://") || original.startsWith("http://")) {
       try {
         const parsed = new URL(original);
         if (parsed.hostname !== "guiarapidotech.com.br") return original;
