@@ -3,32 +3,102 @@ title: Motorola Signature 27 Vale Tudo Isso na Pré-Venda?
 slug: motorola-signature-27
 status: published
 date: 2026-11-11T14:03:00-03:00
+updated: 2026-11-30T11:09:00-03:00
 brand: Motorola
 model: Motorola Signature 27
 seo_title: "Motorola Signature 27 (512 GB): Vale a Pena? Análise Completa"
 seo_description: Análise do Motorola Signature 27 de 512 GB. Veja o desempenho
   do Snapdragon 8 Elite Extreme Gen 6, bateria de 7.000 mAh e o sistema de
   câmeras com zoom de 200 MP.
+quick_summary: Quer saber se o Motorola Signature 27 vale a pena? Confira nossa
+  análise com prós, contras, comparativo de rivais e onde comprar com desconto
+  no Brasil.
 keywords: motorola signature 27, motorola signature 27 512gb, motorola signature
   27 review, motorola signature 27 vale a pena, motorola signature 27 ficha
   tecnica
-image: https://brmotorolanew.vtexassets.com/assets/vtex.file-manager-graphql/images/6589c053-4c07-4edc-bbc1-ecfa8faa1cef___b17a5466ce7c08aa3d7bd26f57eebee1.png
+image: https://ik.imagekit.io/aeofmnypd/Imagens%20site/signature27.png?updatedAt=1796047895318
 image_alt: Smartphone Motorola Signature 27 na cor Verde Floresta com acabamento
   premium e módulo triplo de câmeras.
+image_caption: Imagem ilustrativa gerada por inteligência artificial. A
+  aparência pode diferir do produto real.
 gallery: []
-badge: ANÁLISE
-estimated_price: Consulte as ofertas
-specs:
-  screen: 6,8" 1.5K Extreme AMOLED Duo, 120 Hz, Super HD
-  processor: Qualcomm Snapdragon 8 Elite Extreme Gen 6 (até 4,0 GHz)
-  memory: 12 GB RAM (+ 12 GB RAM Boost) | 512 GB de armazenamento (versão de 256
-    GB também disponível)
-  battery: 7.000 mAh (Silício-Carbono) com carregamento rápido TurboPower e
-    suporte a carregamento sem fio
-  camera_graphics: Traseira 50 MP (Sony LYTIA L910) + Ultrawide 50 MP +
-    Teleobjetiva Periscópica 200 MP (Zoom Óptico 3x / Digital 100x) | Frontal 50
-    MP com Flash
-  os: Android 17 com Hello UX
+badge: Potência máxima com Snapdragon Extreme Gen 6 e autonomia de até 2,5 dias
+estimated_price: Pré-venda
+technical_sheet:
+  title: Principais características
+  screen:
+    size: 6,8"
+    panel: Extreme AMOLED Duo (Tandem)
+    resolution: 1.5K Super HD (2772 x 1272 pixels)
+    refresh_rate: 120 Hz (LTPO)
+    brightness: 12.000 nits
+    protection: Corning Gorilla Glass Ceramic 3
+  processor_gpu:
+    chipset: Qualcomm Snapdragon 8 Elite Extreme Gen 6
+    cpu: Octa-core (2x 5,01 GHz Prime + 6x 4,0 GHz Performance)
+    gpu: Qualcomm Adreno 850
+  memory_storage:
+    ram: 12 GB (+ 12 GB RAM Boost)
+    ram_type: LPDDR5X
+    storage: 512 GB (também disponível em 256 GB)
+    storage_type: UFS 4.1
+    microsd: "-"
+  battery:
+    capacity: 7.000 mAh (Silício-Carbono)
+    wired_charging: 90 W TurboPower (carregador incluso na caixa)
+    wireless_charging: 50 W TurboPower
+    reverse_charging: 4,5 W com fio / 5 W sem fio
+  cameras:
+    primary:
+      megapixels: 50 MP
+      details: Sony LYTIA L910; f/1.6, OIS 3,5°
+    ultrawide:
+      megapixels: 50 MP
+      details: f/2.0, 122°, macro, PDAF
+    telephoto:
+      megapixels: 200 MP periscópica
+      details: f/2.6, OIS, zoom óptico 3x, Super Zoom Pro 100x
+    front:
+      megapixels: 50 MP
+      details: f/1.9, flash na tela, vídeo 8K 30fps
+    video_recording: vídeo 8K 30fps
+  connectivity:
+    os: Android 17 (Hello UX, 7 anos de atualizações)
+    mobile_network: "5G (Dual SIM: Nano SIM + eSIM)"
+    wifi: Wi-Fi 8 (tri-band)
+    bluetooth: Bluetooth 7.0
+    ports: USB-C 3.1
+    security: Leitor de impressão digital ultrassônico na tela e reconhecimento facial
+feature_checklist:
+  water_resistance:
+    status: custom
+    custom_text: IP68, IP69, IP69K e padrão militar MIL-STD-810H
+  case_included:
+    status: no
+  nfc:
+    status: yes
+  headphone_jack:
+    status: no
+  wireless_charging:
+    status: yes
+  esim:
+    status: yes
+  stylus:
+    status: no
+  charger_in_box:
+    status: yes
+    custom_text: TurboPower 90 W
+  microsd:
+    status: no
+  face_recognition:
+    status: yes
+  title: Confira o essencial do Moto Signature 27
+  stereo_speakers:
+    status: yes
+    custom_text: Assinado pela Bang & Olufsen com Dolby Atmos
+  fingerprint_reader:
+    status: yes
+    custom_text: Sob a tela
 pros:
   - Enorme espaço interno de 512 GB (com opção de 256 GB no mercado).
   - Bateria gigante de 7.000 mAh sem perder a espessura fina (7,99 mm).
@@ -65,6 +135,27 @@ summary_analysis: O Motorola Signature 27 estabelece um novo patamar no segmento
   ultra-premium. Combinando 512 GB de espaço interno, bateria revolucionária de
   7.000 mAh e o potente Snapdragon 8 Elite Extreme em um corpo de apenas 7,99
   mm, o modelo é feito para quem não aceita limitações.
+specs:
+  screen: 6,8" 1.5K Extreme AMOLED Duo, 120 Hz, Super HD
+  processor: Qualcomm Snapdragon 8 Elite Extreme Gen 6 (até 4,0 GHz)
+  memory: 12 GB RAM (+ 12 GB RAM Boost) | 512 GB de armazenamento (versão de 256
+    GB também disponível)
+  battery: 7.000 mAh (Silício-Carbono) com carregamento rápido TurboPower e
+    suporte a carregamento sem fio
+  camera_graphics: Traseira 50 MP (Sony LYTIA L910) + Ultrawide 50 MP +
+    Teleobjetiva Periscópica 200 MP (Zoom Óptico 3x / Digital 100x) | Frontal 50
+    MP com Flash
+  os: Android 17 com Hello UX
+comparison_table:
+  featured_device:
+    name: Motorola Signature 27
+    highlight: Tela Tandem de 12.000 nits, Snapdragon Extreme Gen 6 e bateria de 7.000 mAh
+    screen: 6,8" Extreme AMOLED Duo 1.5K (2772 x 1272), 120 Hz, 12.000 nits
+    processor: Qualcomm Snapdragon 8 Elite Extreme Gen 6
+    memory: 12 GB RAM + 256 GB ou 512 GB
+    battery: 7.000 mAh (Si/C) | TurboPower 90 W + sem fio 50 W
+    camera_graphics: Traseira 50 MP + 50 MP + 200 MP (zoom 3x) | Frontal 50 MP | GPU Adreno 850
+    price: R$ 9.899 – R$ 10.999 (256 GB) | R$ 10.799 – R$ 11.999 (512 GB)
 ---
 ## Visão geral
 
