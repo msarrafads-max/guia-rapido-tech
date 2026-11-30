@@ -15,7 +15,6 @@ keywords: motorola signature 27, motorola signature 27 512gb, motorola signature
 image: https://brmotorolanew.vtexassets.com/assets/vtex.file-manager-graphql/images/6589c053-4c07-4edc-bbc1-ecfa8faa1cef___b17a5466ce7c08aa3d7bd26f57eebee1.png
 image_alt: Smartphone Motorola Signature 27 na cor Verde Floresta com acabamento
   premium e módulo triplo de câmeras.
-comparison_image: https://brmotorolanew.vtexassets.com/arquivos/ids/184058-1200-auto?v=639288929735830000&width=1200&height=auto&aspect=true
 gallery: []
 badge: ANÁLISE
 estimated_price: Consulte as ofertas
@@ -61,29 +60,6 @@ offers:
     url: ""
     rating_status: prelaunch
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-comparisons:
-  - memory: 12 GB RAM | 512 GB
-    camera_graphics: Quad 200 MP + 50 MP + 10 MP + 12 MP
-    price: R$ 11.499,00
-    name: Samsung Galaxy S26 Ultra (512 GB)
-    screen: Dynamic AMOLED 2X de 6,8" 120 Hz
-    battery: 5.000 mAh (Carregamento 45W)
-    processor: Snapdragon 8 Gen 5 for Galaxy
-    article_slug: ""
-    highlight: Caneta S-Pen integrada e ecossistema de produtividade
-    image: https://http2.mlstatic.com/D_NQ_NP_2X_858653-MLA109137546558_042026-F.webp
-    external_url: https://guiarapidotech.com.br/smartphones/galaxy-s26-ultra-analise-completa
-  - memory: 8 GB RAM | 512 GB
-    camera_graphics: Tripla 48 MP + 48 MP + 48 MP
-    price: R$ 13.499,00
-    name: Apple iPhone 17 Pro Max (512 GB)
-    screen: Super Retina XDR OLED 6,9" 120 Hz
-    battery: 4.850 mAh (Carregamento 30W)
-    processor: Apple A19 Pro
-    article_slug: ""
-    highlight: Gravação de vídeo profissional 8K e ecossistema iOS
-    image: https://www.pngall.com/wp-content/uploads/20/iPhone-17-Pro-Max-Artwork-PNG.png
-    external_url: https://guiarapidotech.com.br/smartphones/iphone-17-pro-max-analise-completa
 youtube_url: ""
 summary_analysis: O Motorola Signature 27 estabelece um novo patamar no segmento
   ultra-premium. Combinando 512 GB de espaço interno, bateria revolucionária de

@@ -9,16 +9,15 @@ eleventyExcludeFromCollections: true
   <url><loc>https://guiarapidotech.com.br/tablets/</loc></url>
   <url><loc>https://guiarapidotech.com.br/notebooks/</loc></url>
   <url><loc>https://guiarapidotech.com.br/guias/</loc></url>
+  <url><loc>https://guiarapidotech.com.br/guias/editoriais/</loc></url>
   <url><loc>https://guiarapidotech.com.br/sobre/</loc></url>
-  <url><loc>https://guiarapidotech.com.br/privacidade/</loc></url>
+  <url><loc>https://guiarapidotech.com.br/privacidade</loc></url>
   {% for article in collections.articles %}
   {% if article.url %}
   <url>
-    <loc>{{ ("https://guiarapidotech.com.br" + article.url) | escape }}</loc>
+    <loc>{{ ("https://guiarapidotech.com.br" + (article.url | canonicalPath)) | escape }}</loc>
     {% if article.data.updated %}
     <lastmod>{{ article.data.updated | dateISO }}</lastmod>
-    {% elif article.date %}
-    <lastmod>{{ article.date | dateISO }}</lastmod>
     {% endif %}
   </url>
   {% endif %}
@@ -26,11 +25,9 @@ eleventyExcludeFromCollections: true
   {% for guide in collections.editorialGuides %}
   {% if guide.url %}
   <url>
-    <loc>{{ ("https://guiarapidotech.com.br" + guide.url) | escape }}</loc>
+    <loc>{{ ("https://guiarapidotech.com.br" + (guide.url | canonicalPath)) | escape }}</loc>
     {% if guide.data.updated %}
     <lastmod>{{ guide.data.updated | dateISO }}</lastmod>
-    {% elif guide.date %}
-    <lastmod>{{ guide.date | dateISO }}</lastmod>
     {% endif %}
   </url>
   {% endif %}
@@ -39,11 +36,9 @@ eleventyExcludeFromCollections: true
   {% for editorial in collections.freeEditorials %}
   {% if editorial.url %}
   <url>
-    <loc>{{ ("https://guiarapidotech.com.br" + editorial.url) | escape }}</loc>
+    <loc>{{ ("https://guiarapidotech.com.br" + (editorial.url | canonicalPath)) | escape }}</loc>
     {% if editorial.data.updated %}
     <lastmod>{{ editorial.data.updated | dateISO }}</lastmod>
-    {% elif editorial.date %}
-    <lastmod>{{ editorial.date | dateISO }}</lastmod>
     {% endif %}
   </url>
   {% endif %}

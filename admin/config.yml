@@ -165,10 +165,12 @@ collections:
       - { label: "Slug da URL (sem espaços)", name: "slug", widget: "string" }
       - { label: "Status", name: "status", widget: "select", options: ["published", "draft"], default: "published" }
       - { label: "Data e hora da publicação", name: "date", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Data da última atualização editorial", name: "updated", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ", hint: "Atualize apenas quando houver uma mudança editorial relevante; isso alimenta a data de atualização da página e do sitemap." }
       - { label: "Marca", name: "brand", widget: "string" }
       - { label: "Modelo", name: "model", widget: "string" }
       - { label: "Título SEO", name: "seo_title", widget: "string" }
       - { label: "Descrição SEO", name: "seo_description", widget: "text" }
+      - { label: "Resumo rápido da análise", name: "quick_summary", widget: "text", required: false, hint: "1 a 3 frases originais logo abaixo do título. Explique para quem o aparelho vale a pena e sua principal limitação; não precisa repetir a descrição SEO." }
       - { label: "Palavras-chave", name: "keywords", widget: "string", required: false }
       - { label: "Imagem do produto", name: "image", widget: "image", required: false }
       - { label: "Texto alternativo da imagem", name: "image_alt", widget: "string", required: false }
@@ -334,11 +336,6 @@ collections:
             widget: "object"
             required: false
             fields: *check_item_fields
-          - label: "Película aplicada de fábrica"
-            name: "factory_screen_protector"
-            widget: "object"
-            required: false
-            fields: *check_item_fields
           - label: "Leitor de impressão digital"
             name: "fingerprint_reader"
             widget: "object"
@@ -349,13 +346,8 @@ collections:
             widget: "object"
             required: false
             fields: *check_item_fields
-          - label: "Caneta stylus incluída ou compatível"
+          - label: "Caneta incluída na caixa"
             name: "stylus"
-            widget: "object"
-            required: false
-            fields: *check_item_fields
-          - label: "Teclado incluído ou compatível"
-            name: "keyboard"
             widget: "object"
             required: false
             fields: *check_item_fields
@@ -374,7 +366,7 @@ collections:
             summary: "{{fields.game_name}} — {{fields.fps}} FPS"
             fields:
               - { label: "Nome do jogo", name: "game_name", widget: "string" }
-              - { label: "FPS médio (0 a 60)", name: "fps", widget: "number", value_type: "int", min: 0, max: 60 }
+              - { label: "FPS médio (permite acima de 60)", name: "fps", widget: "number", value_type: "int", min: 0, max: 500 }
               - { label: "Configuração gráfica (opcional)", name: "graphics", widget: "string", required: false, hint: "Ex.: Gráfico Ultra, Médio / Alto" }
               - { label: "Nome do canal", name: "channel_name", widget: "string" }
               - { label: "Link do vídeo no YouTube", name: "video_url", widget: "string", pattern: ["^https?://.+", "Informe uma URL iniciada por http:// ou https://"] }
@@ -511,6 +503,7 @@ collections:
       - { label: "Slug da URL (sem espaços)", name: "slug", widget: "string" }
       - { label: "Status", name: "status", widget: "select", options: ["published", "draft"], default: "published" }
       - { label: "Data de publicação", name: "date", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Data da última atualização editorial (opcional)", name: "updated", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ", hint: "Preencha quando o conteúdo receber uma atualização editorial significativa." }
       - { label: "Categoria", name: "category", widget: "select", options: [{label: "Smartphones", value: "smartphones"}, {label: "Tablets", value: "tablets"}, {label: "Notebooks", value: "notebooks"}], default: "smartphones" }
       - { label: "Descrição curta / SEO", name: "description", widget: "text" }
       - { label: "Título SEO (opcional)", name: "seo_title", widget: "string", required: false }
@@ -554,6 +547,7 @@ collections:
       - { label: "Slug da URL (sem espaços)", name: "slug", widget: "string" }
       - { label: "Status", name: "status", widget: "select", options: ["published", "draft"], default: "published" }
       - { label: "Data de publicação", name: "date", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Data da última atualização editorial (opcional)", name: "updated", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ", hint: "Preencha quando o conteúdo receber uma atualização editorial significativa." }
       - { label: "Descrição curta / SEO", name: "description", widget: "text" }
       - { label: "Selo superior", name: "editorial_label", widget: "string", required: false, default: "GUIA DE COMPRA • COMPARATIVO" }
       - { label: "Autor (opcional)", name: "author", widget: "string", required: false }
@@ -623,6 +617,7 @@ collections:
       - { label: "Slug da URL (sem espaços)", name: "slug", widget: "string" }
       - { label: "Status", name: "status", widget: "select", options: ["published", "draft"], default: "published" }
       - { label: "Data de publicação", name: "date", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Data da última atualização editorial (opcional)", name: "updated", widget: "datetime", required: false, date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ", hint: "Preencha quando o conteúdo receber uma atualização editorial significativa." }
       - { label: "Resumo / descrição", name: "description", widget: "text" }
       - { label: "Selo superior (opcional)", name: "editorial_label", widget: "string", required: false, default: "GUIA RÁPIDO TECH" }
       - { label: "Autor (opcional)", name: "author", widget: "string", required: false }
@@ -702,7 +697,7 @@ collections:
             widget: "object"
             fields:
               - { label: "Texto do botão", name: "text", widget: "string", default: "VER ANÁLISE COMPLETA" }
-              - { label: "Destino (URL completa ou caminho)", name: "url", widget: "string", hint: "Ex.: /smartphones/motorola-signature-27.html" }
+              - { label: "Destino (URL completa ou caminho)", name: "url", widget: "string", hint: "Ex.: /smartphones/motorola-signature-27 (use a URL sem .html)" }
               - { label: "Cor de fundo (hex)", name: "background", widget: "string", default: "#2563eb" }
               - { label: "Cor do texto (hex)", name: "color", widget: "string", default: "#ffffff" }
               - { label: "Tamanho", name: "size", widget: "select", options: [{label: "Compacto", value: "small"}, {label: "Normal", value: "normal"}, {label: "Grande", value: "large"}], default: "normal" }

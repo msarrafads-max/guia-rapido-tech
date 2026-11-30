@@ -14,7 +14,6 @@ keywords: positivo vision tab 7, tablet positivo vision tab 7, positivo vision
   64gb, positivo vision tab 7 preco, positivo vision tab 7 vale a pena, tablet
   positivo vision tab 7 infantil, positivo t30764f, tablet barato para criancas
 image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6129bZpDSnL._AC_SL1500_.jpg
-comparison_image: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6129bZpDSnL._AC_SL1500_.jpg
 gallery: []
 badge: Tela IPS de 7" e 3 GB de RAM física por preço baixo
 estimated_price: R$ 399,00 – R$ 469,90
@@ -68,26 +67,6 @@ offers:
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
     price: R$445,55
     rating: 4.9
-comparisons:
-  - memory: Versões de 3 e 4 GB RAM + 3 GB virtual | 64 GB (expansível)
-    image_alt: ""
-    camera_graphics: Frontal básica
-    price: R$ 373,00 – R$ 435,00
-    name: Multi M7
-    screen: 7" LCD TN Touch, 60 Hz
-    battery: 3.100 mAh | Carregamento padrão
-    processor: Penta-Core otimizado
-    highlight: Android 16 de fábrica e corpo ultrafino (0,96 cm)
-    image: https://http2.mlstatic.com/D_NQ_NP_736543-MLB96724949521_102025-OO-tablet-multi-m7-com-tela-de-7-polegadas-64gb-android-13.jpg
-  - memory: 2 GB RAM física + 2 GB virtual | 64 GB (microSD até 128 GB)
-    camera_graphics: Apenas frontal de 2 MP
-    price: R$ 389,00 – R$ 450,10
-    name: Tablet Mirage 7" (2022TK)
-    screen: 7" LCD (1024 x 600 px), 60 Hz
-    battery: 2.800 mAh | Carregador incluso (USB-C)
-    processor: Quad-Core de 1,6 GHz
-    highlight: Preço baixíssimo e foco total no uso infantil básico
-    image: https://http2.mlstatic.com/D_NQ_NP_2X_965020-MLA106658026869_022026-F.webp
 ---
 
 

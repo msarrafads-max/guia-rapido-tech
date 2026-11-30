@@ -4,7 +4,7 @@ permalink: /index.html
 ---
 <section class="home-hero container">
   <div class="hero-copy"><span class="eyebrow">GUIA RÁPIDO TECH</span><h1>{{ home.hero_title }}</h1><p>{{ home.hero_description }}</p>
-    {% if home.hero_article_slug %}<a class="button" href="/smartphones/{{ home.hero_article_slug }}.html">{{ home.hero_button_text or "Ver análise" }} ↗</a>{% else %}<a class="button" href="/smartphones/">{{ home.hero_button_text or "Explorar reviews" }} ↗</a>{% endif %}
+    {% if home.hero_article_slug %}<a class="button" href="/smartphones/{{ home.hero_article_slug }}">{{ home.hero_button_text or "Ver análise" }} ↗</a>{% else %}<a class="button" href="/smartphones/">{{ home.hero_button_text or "Explorar reviews" }} ↗</a>{% endif %}
   </div>
   {% if home.hero_image %}
   <div class="hero-art hero-art-image"><img class="home-hero-image" src="{{ home.hero_image }}" alt="{{ home.hero_image_alt or '' }}" fetchpriority="high"></div>
@@ -26,7 +26,7 @@ permalink: /index.html
   <div class="feature-grid">
   {% for card in home.featured_cards %}
     {% set destination = "/" + (card.article_category or "smartphones") + "/" %}
-    {% if card.article_slug %}{% set destination = "/" + (card.article_category or "smartphones") + "/" + card.article_slug + ".html" %}{% endif %}
+    {% if card.article_slug %}{% set destination = "/" + (card.article_category or "smartphones") + "/" + card.article_slug %}{% endif %}
     {% include "partials/featured-card.njk" %}
   {% endfor %}
   </div>

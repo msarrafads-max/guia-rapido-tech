@@ -1,5 +1,5 @@
 <article class="article-card">
-  <a class="article-card-link" href="{{ article.url }}">
+  <a class="article-card-link" href="{{ article.url | canonicalPath }}">
     <div class="article-card-image">
       {% if article.data.image %}<img src="{{ article.data.image }}" alt="{{ article.data.image_alt or article.data.title }}" loading="lazy">{% else %}<div class="image-placeholder"><span>{{ article.data.category | default("Review") | title }}</span></div>{% endif %}
     </div>

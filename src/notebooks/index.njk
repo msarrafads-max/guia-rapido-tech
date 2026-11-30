@@ -6,27 +6,43 @@ permalink: /notebooks/index.html
 <section class="category-hero container">
   <div><span class="eyebrow">CATÁLOGO DE NOTEBOOKS</span><h1>{{ categoryConfig.title }}</h1><p>{{ categoryConfig.description }}</p></div>
 </section>
+{% set mainConfigured = (categoryConfig.main_card.article_slugs and categoryConfig.main_card.article_slugs.length) or categoryConfig.main_card.guide_slug %}
+{% set sideConfigured = (categoryConfig.left_card.article_slugs and categoryConfig.left_card.article_slugs.length) or categoryConfig.left_card.guide_slug or (categoryConfig.right_card.article_slugs and categoryConfig.right_card.article_slugs.length) or categoryConfig.right_card.guide_slug %}
+{% if mainConfigured or sideConfigured %}
 <section class="container category-feature-section">
+  {% if mainConfigured %}
   <div class="showcase-card showcase-main">
     <div class="showcase-copy"><span class="eyebrow">{{ categoryConfig.main_card.badge }}</span><h2>{{ categoryConfig.main_card.title }}</h2><p>{{ categoryConfig.main_card.description }}</p>
       {% if categoryConfig.main_card.guide_slug %}<a class="button button-small showcase-guide-link" href="/guias/{{ categoryConfig.main_card.guide_type or 'listas' }}/{{ categoryConfig.main_card.guide_slug }}/">Ver guia completo ↗</a>{% endif %}
-      <div class="showcase-controls"><button type="button" class="slide-prev" aria-label="Slide anterior">←</button><span class="slide-status">Seleção editorial</span><button type="button" class="slide-next" aria-label="Próximo slide">→</button></div></div>
+      {% if categoryConfig.main_card.article_slugs and categoryConfig.main_card.article_slugs.length %}
+      <div class="showcase-controls"><button type="button" class="slide-prev" aria-label="Slide anterior">←</button><span class="slide-status">Seleção editorial</span><button type="button" class="slide-next" aria-label="Próximo slide">→</button></div>
+      {% endif %}
+    </div>
+    {% if categoryConfig.main_card.article_slugs and categoryConfig.main_card.article_slugs.length %}
     <div class="showcase-visual"><div class="showcase-device"><span>GRT</span><b>Review</b></div></div>
     <div class="showcase-slides" data-slugs="{{ (categoryConfig.main_card.article_slugs or []) | join(',') }}" data-category="notebooks"></div>
+    {% endif %}
   </div>
-  <div class="showcase-pair">
+  {% endif %}
+  {% if sideConfigured %}<div class="showcase-pair">
     {% for cardKey in ["left_card", "right_card"] %}
       {% set card = categoryConfig[cardKey] %}
+      {% if (card.article_slugs and card.article_slugs.length) or card.guide_slug %}
       <article class="showcase-card small-showcase" data-slides="{{ (card.article_slugs or []) | join(',') }}">
-        <div class="small-showcase-top"><span class="eyebrow">{{ card.badge }}</span><span class="slide-count">{{ (card.article_slugs or []) | length }} reviews</span></div>
+        <div class="small-showcase-top"><span class="eyebrow">{{ card.badge }}</span>{% if card.article_slugs and card.article_slugs.length %}<span class="slide-count">{{ card.article_slugs | length }} reviews</span>{% endif %}</div>
         <h2>{{ card.title }}</h2><p>{{ card.description }}</p>
         {% if card.guide_slug %}<a class="guide-card-link" href="/guias/{{ card.guide_type or 'listas' }}/{{ card.guide_slug }}/">Ver guia completo ↗</a>{% endif %}
+        {% if card.article_slugs and card.article_slugs.length %}
         <div class="small-slide-content" data-slugs="{{ (card.article_slugs or []) | join(',') }}" data-category="notebooks"></div>
         <div class="small-showcase-controls"><button type="button" class="slide-prev" aria-label="Slide anterior">←</button><button type="button" class="slide-next" aria-label="Próximo slide">→</button></div>
+        {% endif %}
       </article>
+      {% endif %}
     {% endfor %}
   </div>
+  {% endif %}
 </section>
+{% endif %}
 <section class="container catalog-section">
   <div class="section-heading section-heading-row"><div><span class="eyebrow">CATÁLOGO COMPLETO</span><h2>Encontre por marca</h2><p>Os reviews publicados entram automaticamente no catálogo.</p></div><label class="search-box"><span class="sr-only">Pesquisar produto</span><input type="search" id="catalog-search" placeholder="Pesquisar modelo..." autocomplete="off"></label></div>
   <div class="brand-filters" role="group" aria-label="Filtrar por marca">

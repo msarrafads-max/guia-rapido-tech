@@ -12,6 +12,7 @@ const slugify = value => String(value || "")
 export default {
   layout: "layouts/free-editorial.njk",
   tags: ["freeEditorials"],
+  editorial_type: "artigo",
   eleventyComputed: {
     permalink: data => {
       if (String(data.status || "published").toLowerCase() === "draft") return false;

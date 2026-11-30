@@ -7,10 +7,12 @@
   {% set pageDescription = seo_description or description or site.seo_description or site.description %}
   {% set canonicalUrl = canonical %}
   {% if not canonicalUrl %}
-    {% if page.url == "/index.html" or page.url == "/" %}
-      {% set canonicalUrl = "https://guiarapidotech.com.br/" %}
-    {% else %}
-      {% set canonicalUrl = page.url | absoluteUrl("https://guiarapidotech.com.br") %}
+    {% set canonicalPath = page.url | canonicalPath %}
+    {% set canonicalUrl = canonicalPath | absoluteUrl("https://guiarapidotech.com.br") %}
+  {% else %}
+    {% set canonicalUrl = canonicalUrl | canonicalPath %}
+    {% if not canonicalUrl.startsWith("http") %}
+      {% set canonicalUrl = canonicalUrl | absoluteUrl("https://guiarapidotech.com.br") %}
     {% endif %}
   {% endif %}
   <title>{{ pageTitle | striptags | trim | escape }}</title>
@@ -29,14 +31,10 @@
   <meta name="twitter:title" content="{{ pageTitle | striptags | trim | escape }}">
   <meta name="twitter:description" content="{{ pageDescription | striptags | trim | escape }}">
   {% if image %}<meta name="twitter:image" content="{{ image | absoluteUrl('https://guiarapidotech.com.br') | escape }}">{% endif %}
-  {% if site.favicon %}
-  <link rel="icon" href="{{ site.favicon | absoluteUrl('https://guiarapidotech.com.br') }}">
-  <link rel="shortcut icon" href="{{ site.favicon | absoluteUrl('https://guiarapidotech.com.br') }}">
-  {% else %}
-  <link rel="icon" href="/assets/images/favicon.png" type="image/png">
-  <link rel="shortcut icon" href="/assets/images/favicon.png" type="image/png">
-  {% endif %}
-  <link rel="apple-touch-icon" href="/assets/images/favicon.png">
+  {% set faviconUrl = site.favicon or "/assets/images/favicon.png" %}
+  <link rel="icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
+  <link rel="shortcut icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
+  <link rel="apple-touch-icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,7 +44,18 @@
     "logo": {{ (site.logo or '/assets/images/favicon.svg') | absoluteUrl('https://guiarapidotech.com.br') | jsonSafe | safe }}
   }
   </script>
-  {% if category and date %}
+  {% if page.url == "/index.html" or page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.site_name | jsonSafe | safe }},
+    "alternateName": "GRT",
+    "url": "https://guiarapidotech.com.br/"
+  }
+  </script>
+  {% endif %}
+  {% if date and (category or editorial_type) %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -81,7 +90,7 @@
   {% include "partials/header.njk" %}
   <main id="main-content">{{ content | safe }}</main>
   {% include "partials/footer.njk" %}
-  <div class="cookie-notice" id="cookie-notice" role="region" aria-label="Aviso de cookies" hidden><p>Usamos armazenamento local para lembrar suas preferências de tema e este aviso. <a href="/privacidade.html">Saiba mais na Política de Privacidade</a>.</p><button type="button" class="cookie-accept" id="cookie-accept">Entendi</button></div>
+  <div class="cookie-notice" id="cookie-notice" role="region" aria-label="Aviso de cookies" hidden><p>Usamos armazenamento local para lembrar suas preferências de tema e este aviso. <a href="/privacidade">Saiba mais na Política de Privacidade</a>.</p><button type="button" class="cookie-accept" id="cookie-accept">Entendi</button></div>
   {% include "partials/article-index.njk" %}
   <script src="/assets/js/comparison-table-images.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
