@@ -154,8 +154,39 @@ comparison_table:
     processor: Qualcomm Snapdragon 8 Elite Extreme Gen 6
     memory: 12 GB RAM + 256 GB ou 512 GB
     battery: 7.000 mAh (Si/C) | TurboPower 90 W + sem fio 50 W
-    camera_graphics: Traseira 50 MP + 50 MP + 200 MP (zoom 3x) | Frontal 50 MP | GPU Adreno 850
+    camera_graphics: Traseira 50 MP + 50 MP + 200 MP (zoom 3x) | Frontal 50 MP
     price: R$ 9.899 – R$ 10.999 (256 GB) | R$ 10.799 – R$ 11.999 (512 GB)
+  previous_model:
+    memory: 12 GB RAM + 256 GB ou 512 GB
+    enabled: true
+    camera_graphics: "Traseira tripla de 50 MP (zoom 3x) | Frontal 50 MP "
+    price: R$ 6.029 – R$ 7.399 (256 GB) | R$ 7.299 – R$ 9.499 (512 GB)
+    name: Motorola Signature
+    screen: 6,8" Extreme AMOLED 1.5K (2780 x 1264), 165 Hz, 6.200 nits
+    battery: 5.200 mAh | TurboPower 125 W + sem fio 50 W
+    processor: Qualcomm Snapdragon 8 Gen 5 (até 3,8 GHz)
+    highlight: Perfil ultrafino, tela de 165 Hz e excelente custo-benefício atual
+  competitors:
+    - memory: 12 GB ou 16 GB RAM + 256 GB, 512 GB ou 1 TB
+      camera_graphics: Traseira 200 MP + 50 MP + 50 MP (zoom 5x) + 10 MP (zoom 3x) |
+        Frontal 12 MP
+      price: R$ 6.029 – R$ 7.399 (256 GB) | R$ 7.299 – R$ 9.499 (512 GB)
+      name: Samsung Galaxy S26 Ultra
+      screen: 6,9" Dynamic LTPO AMOLED 2X QHD+ (3120 x 1440), 120 Hz, 2.600 nits
+      battery: 5.000 mAh | 60 W com fio + sem fio 25 W
+      processor: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy (3 nm)
+      article_slug: galaxy-s26-ultra-analise-completa
+      highlight: S Pen integrada, Tela de Privacidade e 4 câmeras traseiras versáteis
+    - memory: 12 GB RAM + 256 GB, 512 GB, 1 TB ou 2 TB
+      camera_graphics: Traseira tripla de 48 MP (zoom óptico 4x) | Frontal 18 MP
+      price: R$ 8.536 – R$ 11.299 (256 GB) | R$ 9.799 – R$ 13.899 (512 GB)
+      name: Apple iPhone 17 Pro Max
+      screen: 6,9" Super Retina XDR LTPO OLED (2868 x 1320), ProMotion 120 Hz, 3.000
+        nits
+      battery: 4.823 mAh | 40 W com fio + MagSafe/Qi2 25 W
+      processor: Apple A19 Pro (3 nm, CPU 6 núcleos)
+      article_slug: iphone-17-pro-max-analise-completa
+      highlight: Chip A19 Pro (3 nm), gravação ProRes RAW e frontal Center Stage de 18 MP
 ---
 ## Visão geral
 
