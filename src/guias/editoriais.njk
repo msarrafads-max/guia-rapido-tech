@@ -14,11 +14,11 @@ permalink: "/guias/editoriais/index.html"
     {% for item in collections.freeEditorials %}
       {% if item.data.status != "draft" %}
       <article class="article-card">
-        {% if item.data.cover_image %}<a href="{{ item.url }}"><img src="{{ item.data.cover_image }}" alt="{{ item.data.cover_alt or item.data.title }}" loading="lazy"></a>{% endif %}
+        {% if item.data.cover_image %}<a href="{{ item.url | canonicalPath }}"><img src="{{ item.data.cover_image }}" alt="{{ item.data.cover_alt or item.data.title }}" loading="lazy"></a>{% endif %}
         <div class="article-card__content">
-          <h2><a href="{{ item.url }}">{{ item.data.title }}</a></h2>
+          <h2><a href="{{ item.url | canonicalPath }}">{{ item.data.title }}</a></h2>
           {% if item.data.description %}<p>{{ item.data.description }}</p>{% endif %}
-          <a href="{{ item.url }}">Ler artigo →</a>
+          <a href="{{ item.url | canonicalPath }}">Ler artigo →</a>
         </div>
       </article>
       {% endif %}

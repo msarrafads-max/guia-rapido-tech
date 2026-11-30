@@ -4,6 +4,13 @@ layout: layouts/base.njk
 <article class="editorial-page container listicle-page">
   <nav class="breadcrumbs" aria-label="Você está aqui"><a href="/">Início</a><span>›</span><a href="/{{ category or 'smartphones' }}/">{{ category_label or (category or 'Smartphones') | title }}</a><span>›</span><span>{{ title }}</span></nav>
   <header class="editorial-hero"><span class="eyebrow">GUIA DE COMPRA{% if category_label %} · {{ category_label | upper }}{% endif %}</span><h1>{{ title }}</h1>{% if description %}<p class="editorial-lead">{{ description }}</p>{% endif %}{% if intro %}<div class="prose editorial-intro">{{ intro | safe }}</div>{% endif %}</header>
+  {% if date or updated or author %}
+  <div class="comparison-meta">
+    {% if date %}<span>Publicado em {{ date | dateBR }}</span>{% endif %}
+    {% if updated %}<span>Atualizado em {{ updated | dateBR }}</span>{% endif %}
+    {% if author %}<span>Por {{ author }}</span>{% endif %}
+  </div>
+  {% endif %}
   {% if cover_image %}<figure class="editorial-cover"><img src="{{ cover_image }}" alt="{{ cover_alt or title }}"><figcaption>{{ cover_caption }}</figcaption></figure>{% endif %}
   {% if products and products.length %}<section class="editorial-products" aria-label="Produtos do guia">
     {% for product in products %}<article class="editorial-product" id="{{ product.anchor or ('produto-' + loop.index) }}">
@@ -12,7 +19,7 @@ layout: layouts/base.njk
         {% if product.highlight_label or product.highlight_value %}<div class="editorial-highlight"><span>{{ product.highlight_label or 'Destaque' }}</span><strong>{{ product.highlight_value }}</strong></div>{% endif %}
         {% if product.secondary_label or product.secondary_value %}<p class="editorial-secondary"><span>{{ product.secondary_label }}</span> <strong>{{ product.secondary_value }}</strong></p>{% endif %}
         {% if product.analysis %}<p class="editorial-analysis">{{ product.analysis }}</p>{% endif %}
-        {% if product.review_slug %}<a class="button button-small" href="/{{ product.review_category or category or 'smartphones' }}/{{ product.review_slug }}.html">{{ product.button_text or 'Ver análise completa' }} ↗</a>{% elif product.review_url %}<a class="button button-small" href="{{ product.review_url }}">{{ product.button_text or 'Ver análise completa' }} ↗</a>{% endif %}
+        {% if product.review_slug %}<a class="button button-small" href="/{{ product.review_category or category or 'smartphones' }}/{{ product.review_slug }}">{{ product.button_text or 'Ver análise completa' }} ↗</a>{% elif product.review_url %}<a class="button button-small" href="{{ product.review_url | canonicalPath }}">{{ product.button_text or 'Ver análise completa' }} ↗</a>{% endif %}
       </div>
     </article>{% endfor %}
   </section>{% endif %}

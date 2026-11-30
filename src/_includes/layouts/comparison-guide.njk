@@ -11,7 +11,8 @@ layout: layouts/base.njk
     {% if description %}<p class="comparison-deck">{{ description }}</p>{% endif %}
     <div class="comparison-meta">
       {% if reading_time %}<span><span aria-hidden="true">⏱</span> {{ reading_time }} de leitura</span>{% endif %}
-      {% if date %}<span>Atualizado em {{ date | dateBR }}</span>{% endif %}
+      {% if date %}<span>Publicado em {{ date | dateBR }}</span>{% endif %}
+      {% if updated %}<span>Atualizado em {{ updated | dateBR }}</span>{% endif %}
       {% if author %}<span>Por {{ author }}</span>{% endif %}
     </div>
     {% if cover_image %}<figure class="comparison-cover"><img src="{{ cover_image }}" alt="{{ cover_alt or title }}" loading="eager">{% if cover_caption %}<figcaption>{{ cover_caption }}</figcaption>{% endif %}</figure>{% endif %}
@@ -43,7 +44,7 @@ layout: layouts/base.njk
             {% if product.highlight_value %}<p class="comparison-product-highlight">{{ product.highlight_value }}</p>{% endif %}
             {% if product.description %}<p class="comparison-product-description">{{ product.description }}</p>{% endif %}
             {% if product.strengths and product.strengths.length %}<ul class="comparison-strengths">{% for strength in product.strengths %}{% if strength and loop.index <= 4 %}<li>{{ strength }}</li>{% endif %}{% endfor %}</ul>{% endif %}
-            {% if product.review_slug or product.review_url %}<a class="comparison-review-link" href="{% if product.review_url %}{{ product.review_url }}{% else %}/{{ product.category or 'smartphones' }}/{{ product.review_slug }}.html{% endif %}">{{ product.button_text or 'Ver análise completa' }} <span aria-hidden="true">→</span></a>{% endif %}
+            {% if product.review_slug or product.review_url %}<a class="comparison-review-link" href="{% if product.review_url %}{{ product.review_url | canonicalPath }}{% else %}/{{ product.category or 'smartphones' }}/{{ product.review_slug }}{% endif %}">{{ product.button_text or 'Ver análise completa' }} <span aria-hidden="true">→</span></a>{% endif %}
           </div>
         </div>
       </article>

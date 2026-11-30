@@ -42,6 +42,24 @@ export default function (eleventyConfig) {
     const match = text.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([A-Za-z0-9_-]{6,})/);
     return match ? match[1] : "";
   });
+  eleventyConfig.addFilter("canonicalPath", value => {
+    const original = String(value || "/");
+    if (/^https?:\\/\\//i.test(original)) {
+      try {
+        const parsed = new URL(original);
+        if (parsed.hostname !== "guiarapidotech.com.br") return original;
+        let pathname = parsed.pathname;
+        if (pathname === "/index.html") pathname = "/";
+        else if (pathname.endsWith("/index.html")) pathname = pathname.slice(0, -10);
+        else if (pathname.endsWith(".html")) pathname = pathname.slice(0, -5);
+        return parsed.origin + pathname + parsed.search + parsed.hash;
+      } catch { return original; }
+    }
+    if (original === "/index.html") return "/";
+    if (original.endsWith("/index.html")) return original.slice(0, -10);
+    if (original.endsWith(".html")) return original.slice(0, -5);
+    return original;
+  });
   eleventyConfig.addFilter("absoluteUrl", (path, base) => {
     try { return new URL(path, base || "https://guiarapidotech.com.br").href; }
     catch { return path; }

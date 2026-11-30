@@ -12,7 +12,8 @@ layout: layouts/base.njk
     <div class="free-editorial__meta">
       {% if author %}<span>Por {{ author }}</span>{% endif %}
       {% if reading_time %}<span>{{ reading_time }} de leitura</span>{% endif %}
-      {% if date %}<time datetime="{{ date | dateISO }}">{{ date | dateBR }}</time>{% endif %}
+      {% if date %}<span>Publicado em <time datetime="{{ date | dateISO }}">{{ date | dateBR }}</time></span>{% endif %}
+      {% if updated %}<span>Atualizado em <time datetime="{{ updated | dateISO }}">{{ updated | dateBR }}</time></span>{% endif %}
     </div>
     {% if cover_image %}
     <figure class="free-editorial__cover">
@@ -55,7 +56,7 @@ layout: layouts/base.njk
       <section class="free-editorial__proscons">{% if block.title %}<h3>{{ block.title }}</h3>{% endif %}<div class="free-editorial__pros"><h4>Pontos positivos</h4><ul>{% for item in (block.pros or '').split('\n') %}{% if item | trim %}<li>{{ item | trim }}</li>{% endif %}{% endfor %}</ul></div><div class="free-editorial__cons"><h4>Pontos negativos</h4><ul>{% for item in (block.cons or '').split('\n') %}{% if item | trim %}<li>{{ item | trim }}</li>{% endif %}{% endfor %}</ul></div></section>
     {% elif block.type == "button" and block.url and block.text %}
       <div class="free-editorial__button-row align-{{ block.align or 'left' }} space-top-{{ block.space_top or 'normal' }} space-bottom-{{ block.space_bottom or 'normal' }}">
-        <a class="free-editorial__button size-{{ block.size or 'normal' }} style-{{ block.style or 'solid' }}" href="{{ block.url }}" style="--cta-bg: {{ block.background or '#2563eb' }}; --cta-color: {{ block.color or '#ffffff' }};"{% if block.url.startsWith('http') %} rel="noopener noreferrer"{% endif %}>{{ block.text }} <span aria-hidden="true">→</span></a>
+        <a class="free-editorial__button size-{{ block.size or 'normal' }} style-{{ block.style or 'solid' }}" href="{{ block.url | canonicalPath }}" style="--cta-bg: {{ block.background or '#2563eb' }}; --cta-color: {{ block.color or '#ffffff' }};"{% if block.url.startsWith('http') %} rel="noopener noreferrer"{% endif %}>{{ block.text }} <span aria-hidden="true">→</span></a>
       </div>
     {% endif %}
   {% endfor %}
