@@ -1,12 +1,12 @@
 ---
-title: Motorola Signature 27 Vale Tudo Isso na Pré-Venda?
+title: "Motorola Signature 27 (512 GB): Análise Completa"
 slug: motorola-signature-27
 status: published
 date: 2026-11-11T14:03:00-03:00
 updated: 2026-11-30T11:09:00-03:00
 brand: Motorola
 model: Motorola Signature 27
-seo_title: "Motorola Signature 27 (512 GB): Vale a Pena? Análise Completa"
+seo_title: Motorola Signature 27 Vale Tudo Isso na Pré-Venda?
 seo_description: Análise do Motorola Signature 27 de 512 GB. Veja o desempenho
   do Snapdragon 8 Elite Extreme Gen 6, bateria de 7.000 mAh e o sistema de
   câmeras com zoom de 200 MP.
