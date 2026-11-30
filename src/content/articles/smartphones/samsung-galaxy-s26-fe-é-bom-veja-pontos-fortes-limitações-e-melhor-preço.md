@@ -170,12 +170,12 @@ comparison_table:
     processor: Samsung Exynos 2500 (3 nm)
     memory: 8 GB RAM + 128 GB ou 256 GB
     battery: 4.900 mAh | Suporte 45 W (25 W na caixa) + sem fio
-    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP | GPU Xclipse 950
+    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP
     price: R$ 3.290 – R$ 3.799 (128 GB)  ou  R$ 4.040 – R$ 4.799 (256 GB)
   previous_model:
     memory: 8 GB RAM + 128 GB ou 256 GB
     enabled: true
-    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP | GPU Xclipse 940
+    camera_graphics: Traseira 50 MP + 12 MP + 8 MP (zoom 3x) | Frontal 12 MP
     price: R$ 2.550 – R$ 2.999 (128 GB)  ou  R$ 3.400 – R$ 3.750 (256 GB)
     name: Samsung Galaxy S25 FE
     screen: 6,7" Dynamic AMOLED 2X Full HD+, 120 Hz, 1.900 nits, Gorilla Glass Victus+
@@ -185,7 +185,7 @@ comparison_table:
       suporte (desde Android 16)
   competitors:
     - memory: 12 GB RAM + 256 GB ou 512 GB
-      camera_graphics: Traseira tripla de 50 MP (zoom 3,5x) | Frontal 50 MP | GPU Mali-G720 MC8
+      camera_graphics: Traseira tripla de 50 MP (zoom 3,5x) | Frontal 50 MP
       price: R$ 3.149 – R$ 3.649 (256 GB)  ou  R$ 4.499 – R$ 5.549 (512 GB)
       name: Motorola Edge 70 Pro
       screen: 6,8" Extreme AMOLED 1.5K, 144 Hz, 5.200 nits
@@ -199,7 +199,7 @@ comparison_table:
       processor: Qualcomm Snapdragon 8 Elite (3 nm)
       memory: 12 GB RAM + 256 GB ou 512 GB
       battery: 6.210 mAh | HyperCharge 100 W
-      camera_graphics: Traseira 50 MP + 50 MP (zoom 2,5x) + 8 MP | Frontal 20 MP | GPU Adreno
+      camera_graphics: Traseira 50 MP + 50 MP (zoom 2,5x) + 8 MP | Frontal 20 MP
       price: R$ 3.360 – R$ 4.086 (256 GB / 512 GB)
 ---
 
