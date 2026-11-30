@@ -1,30 +1,16 @@
 ---
-gaming_performance:
-  enabled: true
-  games:
-    - game_name: Genshin Impact
-      fps: 53
-      graphics: Gráfico no mais alto
-      channel_name: Infofull
-      video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
-    - game_name: COD Mobile (Multiplayer)
-      fps: 60
-      graphics: Baixa
-      channel_name: Roda Liso
-      video_url: https://www.youtube.com/watch?v=OIJfzOJDKY0
-    - game_name: Free Fire
-      fps: 58
-      graphics: Max
-      channel_name: Infofull
-      video_url: https://www.youtube.com/watch?v=MPqT3G1Wad8
 title: Samsung Galaxy S26 FE é Bom? Veja Pontos Fortes, Limitações e Melhor Preço
 slug: samsung-galaxy-s26-fe-analise
 status: published
 date: 2026-11-29T18:39:00-03:00
+updated: 2026-11-30T11:02:00-03:00
 brand: Samsung
 model: Galaxy S26 FE (SM-S741B)
 seo_title: Galaxy S26 FE Vale a Pena? Veja Prós, Contras e Menor Preço
 seo_description: "Análise completa do Samsung Galaxy S26 FE: veja os pontos
+  positivos, negativos, ficha técnica, concorrentes de 2026 e onde encontrar o
+  menor preço no Brasil."
+quick_summary: "Análise completa do Samsung Galaxy S26 FE: veja os pontos
   positivos, negativos, ficha técnica, concorrentes de 2026 e onde encontrar o
   menor preço no Brasil."
 keywords: galaxy s26 fe, samsung galaxy s26 fe, galaxy s26 fe vale a pena,
@@ -115,6 +101,24 @@ feature_checklist:
     custom_text: Dolby Atmos
   fingerprint_reader:
     status: yes
+gaming_performance:
+  enabled: true
+  games:
+    - game_name: Genshin Impact
+      fps: 53
+      graphics: Gráfico no mais alto
+      channel_name: Infofull
+      video_url: https://www.youtube.com/watch?v=mGzUgB2f_qw
+    - game_name: COD Mobile (Multiplayer)
+      fps: 60
+      graphics: Baixa
+      channel_name: Roda Liso
+      video_url: https://www.youtube.com/watch?v=OIJfzOJDKY0
+    - game_name: Free Fire
+      fps: 58
+      graphics: Max
+      channel_name: Infofull
+      video_url: https://www.youtube.com/watch?v=MPqT3G1Wad8
 pros:
   - Sai de fábrica já com Android 17 (One UI 9) e recebe 7 anos de atualizações
     de sistema e segurança.
