@@ -133,7 +133,7 @@ offers:
     rating_status: rated
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
     url: https://link.amazon/B05uuytOx
-    price: "R$8.217,50 "
+    price: "R$7.299,00 "
     detail: Consulte a disponibilidade na loja.
     rating: 4.8
   mercadolivre:
@@ -142,15 +142,15 @@ offers:
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
     url: https://meli.la/23PqTzi
     detail: Consulte a disponibilidade na loja.
-    price: R$ 8.099,10
+    price: "R$7.299,00 "
     rating: 4.9
   shopee:
     availability: available
     rating_status: rated
     detail: "ATENÇÃO: Versão de 256 Gb"
-    url: https://s.shopee.com.br/5VWsO0CllL
+    url: https://s.shopee.com.br/LpDfRQc4b
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-    price: R$8.708,32
+    price: R$7.010,40
     rating: 4.9
 specs:
   screen: 6,9 polegadas Dynamic LTPO AMOLED 2X, resolução Quad HD+ (1440 x 3120
