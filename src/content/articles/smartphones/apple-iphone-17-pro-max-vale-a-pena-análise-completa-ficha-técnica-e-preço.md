@@ -1,44 +1,102 @@
 ---
-title: Apple iPhone 17 Pro Max Vale a Pena? Análise Completa, Ficha Técnica e Preço
+title: "iPhone 17 Pro Max análise: desempenho, câmeras e bateria"
 slug: iphone-17-pro-max-analise-completa
 status: published
 date: 2026-11-16T13:59:00-03:00
+updated: 2026-12-01T15:41:00-03:00
 brand: Apple
 model: iPhone 17 Pro Max
-seo_title: "iPhone 17 Pro Max: Vale a Pena Comprar? Preço e Comparativo"
+seo_title: iPhone 17 Pro Max Ainda Vale a Pena Após o iPhone 18?
 seo_description: 'Análise detalhada do iPhone 17 Pro Max: tela de 6,9", gravação
   ProRes e comparativo com rivais Android. Confira os melhores preços antes de
   comprar.'
+quick_summary: Descubra se o iPhone 17 Pro Max vale o preço. Ficha técnica
+  completa, pontos positivos e negativos e ofertas nas principais lojas.
 keywords: iphone 17 pro max  apple iphone 17 pro max  iphone 17 pro max ficha
   tecnica  iphone 17 pro max preco  iphone 17 pro max vale a pena  iphone 17 pro
   max analise  iphone 17 pro max review  iphone 17 pro max 512gb  iphone 17 pro
   max vs galaxy s26 ultra  melhor iphone para fotos e videos
-image: https://http2.mlstatic.com/D_Q_NP_646159-MLA94808505684_102025-F.webp
+image: https://ik.imagekit.io/aeofmnypd/Imagens%20site/iphone17promax.png?updatedAt=1796150566919
+image_caption: Imagem ilustrativa gerada por inteligência artificial. A
+  aparência pode diferir do produto real.
 badge: Referência em vídeo profissional e desempenho
-estimated_price: R$ 8.700 a R$ 12.600
-specs:
-  screen: 6,9 polegadas Super Retina XDR OLED (LTPO), resolução de 2868 x 1320
-    pixels (460 ppp), tecnologia ProMotion adaptativa de 1 a 120 Hz, brilho de
-    pico de até 3.000 nits em ambientes externos, Dynamic Island e revestimento
-    antirreflexo.
-  processor: Apple A19 Pro (litografia de 3 nm) com CPU de 6 núcleos (2 de
-    desempenho + 4 de eficiência), GPU de 6 núcleos com aceleradores neurais e
-    Neural Engine de 16 núcleos.
-  memory: 12 GB de RAM, com opções de 256 GB, 512 GB, 1 TB ou 2 TB de
-    armazenamento interno (sem entrada para cartão microSD).
-  battery: Capacidade típica de 4.823 mAh com autonomia oficial de até 33 horas de
-    reprodução de vídeo em streaming; recarga rápida via USB-C (até 50% em 20
-    minutos com adaptador de 40 W ou superior) e carregamento sem fio MagSafe /
-    Qi2 de até 25 W.
-  camera_graphics: Sistema traseiro triplo Fusion de 48 MP (Principal f/1.78 com
-    OIS de 2ª geração + Ultrawide de 48 MP f/2.2 + Teleobjetiva de 48 MP com
-    zoom óptico estendido de até 8x / alcance óptico total de 16x e digital até
-    40x); gravação em 4K Dolby Vision até 120 fps, ProRes RAW e Apple Log 2.
-    Frontal Center Stage de 18 MP (f/1.9) com foco automático e vídeo 4K a 60
-    fps.
-  os: iOS 26 de fábrica com integração nativa à Apple Intelligence, suporte ao
-    chip sem fio Apple N1 (Wi-Fi 7 e Bluetooth 6) e longo ciclo oficial de
-    atualizações da Apple.
+estimated_price: R$ 8.500 | R$ 10.300 (256 GB | 512 GB)
+technical_sheet:
+  title: Especificações do iPhone 17 Pro Max
+  screen:
+    size: 6,9"
+    panel: Super Retina XDR OLED (LTPO) com Dynamic Island e Tela Sempre Ativa
+    resolution: 2868 x 1320 pixels (460 ppp)
+    refresh_rate: 1 a 120 Hz adaptativa (ProMotion)
+    brightness: 1000 nits (típico) | 1600 nits (HDR) | 3000 nits (pico externo)
+    protection: Ceramic Shield 2 com revestimento antirreflexo
+  processor_gpu:
+    chipset: Apple A19 Pro (3 nm) com Neural Engine de 16 núcleos
+    cpu: Hexa-core (2 núcleos de desempenho + 4 núcleos de eficiência)
+    gpu: Apple GPU de 6 núcleos com Neural Accelerators e Ray Tracing por hardware
+  memory_storage:
+    ram: 12 GB
+    ram_type: LPDDR5X
+    storage: 256 GB | 512 GB | 1 TB | 2 TB
+    storage_type: NVMe
+    microsd: "-"
+  battery:
+    capacity: ~5.088 mAh
+    wired_charging: Até 40 W
+    wireless_charging: Até 25 W
+    reverse_charging: Com fio via USB-C (até 4,5 W para acessórios)
+  cameras:
+    primary:
+      megapixels: 48 MP Fusion
+      details: f/1.78, 24 mm, OIS por deslocamento de sensor de 2ª geração, zoom de
+        qualidade óptica 2x (12 MP)
+    ultrawide:
+      megapixels: 48 MP Fusion
+      details: f/2.2, 13 mm, ângulo de 120°, macro de 48 MP
+    telephoto:
+      megapixels: 48 MP Fusion tetraprisma
+      details: f/2.8, 100 mm, zoom óptico 4x e zoom de qualidade óptica 8x (12 MP, 200
+        mm), zoom digital até 40x
+    front:
+      megapixels: 18 MP Center Stage
+      details: f/1.9, foco automático com Focus Pixels
+    video_recording: 4K Dolby Vision até 120 qps (ProRes até 4K a 120 qps com
+      gravação externa, ProRes RAW e Apple Log 2)
+  connectivity:
+    os: iOS 26 (de fábrica)
+    mobile_network: 5G, 4G, Dual SIM (nano SIM + eSIM ou dual eSIM)
+    wifi: Wi-Fi 7 (802.11be)
+    bluetooth: "6"
+    ports: USB-C (USB 3 de até 10 Gb/s,
+    security: Face ID, SOS de Emergência, Detecção de Acidente
+feature_checklist:
+  water_resistance:
+    status: custom
+    custom_text: IP68 (até 6 m por 30 min)
+  case_included:
+    status: no
+  nfc:
+    status: yes
+  headphone_jack:
+    status: no
+  wireless_charging:
+    status: yes
+  esim:
+    status: yes
+  stylus:
+    status: no
+  charger_in_box:
+    status: no
+    custom_text: Apenas cabo USB-C
+  microsd:
+    status: no
+  face_recognition:
+    status: yes
+  title: Recursos e extras
+  stereo_speakers:
+    status: yes
+  fingerprint_reader:
+    status: no
 pros:
   - Suporte nativo a ProRes RAW, Apple Log 2, Genlock e 4K Dolby Vision a 120
     fps colocam o aparelho no topo para criadores de conteúdo e produtores.
@@ -79,6 +137,29 @@ offers:
     detail: Confira condições no site
     url: https://s.shopee.com.br/2BGV2Dyuuf
     rating: 5
+specs:
+  screen: 6,9 polegadas Super Retina XDR OLED (LTPO), resolução de 2868 x 1320
+    pixels (460 ppp), tecnologia ProMotion adaptativa de 1 a 120 Hz, brilho de
+    pico de até 3.000 nits em ambientes externos, Dynamic Island e revestimento
+    antirreflexo.
+  processor: Apple A19 Pro (litografia de 3 nm) com CPU de 6 núcleos (2 de
+    desempenho + 4 de eficiência), GPU de 6 núcleos com aceleradores neurais e
+    Neural Engine de 16 núcleos.
+  memory: 12 GB de RAM, com opções de 256 GB, 512 GB, 1 TB ou 2 TB de
+    armazenamento interno (sem entrada para cartão microSD).
+  battery: Capacidade típica de 4.823 mAh com autonomia oficial de até 33 horas de
+    reprodução de vídeo em streaming; recarga rápida via USB-C (até 50% em 20
+    minutos com adaptador de 40 W ou superior) e carregamento sem fio MagSafe /
+    Qi2 de até 25 W.
+  camera_graphics: Sistema traseiro triplo Fusion de 48 MP (Principal f/1.78 com
+    OIS de 2ª geração + Ultrawide de 48 MP f/2.2 + Teleobjetiva de 48 MP com
+    zoom óptico estendido de até 8x / alcance óptico total de 16x e digital até
+    40x); gravação em 4K Dolby Vision até 120 fps, ProRes RAW e Apple Log 2.
+    Frontal Center Stage de 18 MP (f/1.9) com foco automático e vídeo 4K a 60
+    fps.
+  os: iOS 26 de fábrica com integração nativa à Apple Intelligence, suporte ao
+    chip sem fio Apple N1 (Wi-Fi 7 e Bluetooth 6) e longo ciclo oficial de
+    atualizações da Apple.
 ---
 .
 
