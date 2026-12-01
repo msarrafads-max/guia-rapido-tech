@@ -428,6 +428,7 @@ collections:
             fields:
               - { label: "Nome exibido na tabela (opcional)", name: "name", widget: "string", required: false }
               - { label: "Imagem na tabela (opcional)", name: "image", widget: "image", required: false }
+              - { label: "Exibir imagem deste aparelho na tabela?", name: "show_image", widget: "boolean", default: true, required: false, hint: "Desative para ocultar a imagem. Se não houver arquivo, nada será exibido." }
               - { label: "Texto alternativo da imagem", name: "image_alt", widget: "string", required: false }
               - { label: "Destaque principal", name: "highlight", widget: "string", required: false }
               - { label: "Tela / display", name: "screen", widget: "string", required: false }
@@ -444,6 +445,7 @@ collections:
               - { label: "Exibir modelo anterior na tabela?", name: "enabled", widget: "boolean", default: false, required: false }
               - { label: "Nome do modelo anterior", name: "name", widget: "string", required: false }
               - { label: "Imagem do modelo anterior", name: "image", widget: "image", required: false }
+              - { label: "Exibir imagem do modelo anterior na tabela?", name: "show_image", widget: "boolean", default: true, required: false, hint: "Desative para ocultar a imagem. Se não houver arquivo, nada será exibido." }
               - { label: "Texto alternativo da imagem", name: "image_alt", widget: "string", required: false }
               - { label: "Destaque principal", name: "highlight", widget: "string", required: false }
               - { label: "Tela / display", name: "screen", widget: "string", required: false }
@@ -460,6 +462,7 @@ collections:
             fields:
               - { label: "Nome do concorrente", name: "name", widget: "string" }
               - { label: "Foto do concorrente", name: "image", widget: "image", required: false }
+              - { label: "Exibir imagem deste concorrente na tabela?", name: "show_image", widget: "boolean", default: true, required: false, hint: "Desative para ocultar a imagem. Se não houver arquivo, nada será exibido." }
               - { label: "Texto alternativo da foto", name: "image_alt", widget: "string", required: false }
               - { label: "Slug do review concorrente", name: "article_slug", widget: "string", required: false }
               - { label: "Link externo alternativo", name: "external_url", widget: "string", required: false }
