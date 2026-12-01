@@ -32,8 +32,8 @@
   <meta name="twitter:description" content="{{ pageDescription | striptags | trim | escape }}">
   {% if image %}<meta name="twitter:image" content="{{ image | absoluteUrl('https://guiarapidotech.com.br') | escape }}">{% endif %}
   {% set faviconUrl = site.favicon or "/assets/images/favicon.png" %}
-  <link rel="icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
-  <link rel="shortcut icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
+  <link rel="icon" type="image/png" sizes="128x128" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
+  <link rel="shortcut icon" type="image/png" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
   <link rel="apple-touch-icon" href="{{ faviconUrl | absoluteUrl('https://guiarapidotech.com.br') }}">
   <script type="application/ld+json">
   {
