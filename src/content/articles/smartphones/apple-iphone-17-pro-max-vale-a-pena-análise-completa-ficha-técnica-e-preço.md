@@ -97,6 +97,9 @@ feature_checklist:
     status: yes
   fingerprint_reader:
     status: no
+gaming_performance:
+  enabled: false
+  games: []
 pros:
   - Suporte nativo a ProRes RAW, Apple Log 2, Genlock e 4K Dolby Vision a 120
     fps colocam o aparelho no topo para criadores de conteúdo e produtores.
@@ -117,7 +120,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
-    price: $9.674,05
+    price: R$10.069,04
     url: https://link.amazon/B02BM4bp2
     rating: 4.7
     detail: Confira condições no site
@@ -125,14 +128,14 @@ offers:
     availability: available
     rating_status: rated
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
-    url: https://meli.la/266xgSs
-    price: R$ 10.615,32
+    url: https://meli.la/22J6D8J
+    price: R$ 10.069,05
     detail: Confira condições no site
     rating: 4.9
   shopee:
     availability: available
     rating_status: rated
-    price: R$10.023,92
+    price: R$9.399,00
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
     detail: Confira condições no site
     url: https://s.shopee.com.br/2BGV2Dyuuf
@@ -160,6 +163,46 @@ specs:
   os: iOS 26 de fábrica com integração nativa à Apple Intelligence, suporte ao
     chip sem fio Apple N1 (Wi-Fi 7 e Bluetooth 6) e longo ciclo oficial de
     atualizações da Apple.
+comparison_table:
+  featured_device:
+    name: Apple iPhone 17 Pro Max
+    highlight: Câmeras Pro de 48 MP com zoom 8x e maior bateria da linha
+    screen: 6,9" Super Retina XDR OLED LTPO, 2868 x 1320 px, 120 Hz, 3.000 nits
+    processor: Apple A19 Pro (3 nm) Hexa-core
+    memory: 12 GB RAM | 256 GB | 512 GB | 1 TB | 2 TB
+    battery: 4.823 mAh | 40 W com fio | 25 W sem fio MagSafe/Qi2
+    camera_graphics: Tripla 48 MP (principal + ultrawide + tele 4x/8x) | Frontal 18 MP
+    price: R$ 8.740 (256 GB) | R$ 10.999 (512 GB
+  previous_model:
+    memory: 8 GB RAM | 256 GB | 512 GB | 1 TB
+    enabled: true
+    camera_graphics: Tripla 48 MP + 48 MP + 12 MP (tele 5x) | Frontal 12 MP
+    price: R$ 6.478 (Seminovo) | R$ 9.048 (Novo 256 GB)
+    name: Apple iPhone 16 Pro Max
+    screen: 6,9" Super Retina XDR OLED LTPO, 2868 x 1320 px, 120 Hz, 2.000 nits
+    battery: 4.685 mAh | 25 W com fio | 25 W sem fio MagSafe
+    processor: Apple A18 Pro (3 nm) Hexa-core
+    highlight: Estrutura em titânio e preço mais baixo após lançamento do sucessor
+  competitors:
+    - memory: 12 GB ou 16 GB RAM | 256 GB | 512 GB | 1 TB
+      camera_graphics: Quádrupla 200 MP + 50 MP + 10 MP (3x) + 50 MP (5x) | Frontal 12 MP
+      price: R$ 7.010 a R$ 7.299 (256 GB)
+      name: Samsung Galaxy S26 Ultra
+      screen: 6,9" Dynamic LTPO AMOLED 2X, QHD+ 1440 x 3120 px, 120 Hz, 2.600 nits
+      battery: 5.000 mAh | 60 W com fio | 25 W sem fio Qi2
+      processor: Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy (3 nm)
+      article_slug: galaxy-s26-ultra-analise-completa
+      highlight: S Pen integrada e Tela de Privacidade
+    - highlight: Quatro câmeras de 50 MP em corpo de 6,99 mm e 186 g
+      name: Motorola Signature
+      screen: 6,8" Extreme AMOLED | 1264 x 2780 px | 165 Hz | pico de 6.200 nits
+      processor: Snapdragon 8 Gen 5 (3 nm)
+      memory: 12 GB (+12 GB RAM Boost) | 512 GB | existe versão de 256 GB
+      battery: 5.200 mAh | 90 W com fio | 50 W sem fio
+      camera_graphics: 50 MP principal f/1.6 | 50 MP ultrawide 122° | 50 MP periscópio
+        3x | frontal 50 MP
+      price: R$ 8.999 no lançamento | ofertas a partir de cerca de R$ 4.900 (varia
+        muito)
 ---
 .
 
