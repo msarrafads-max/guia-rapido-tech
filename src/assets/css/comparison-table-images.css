@@ -89,17 +89,23 @@ table.comparison-table .comparison-device-tag {
   white-space: normal;
   overflow-wrap: anywhere;
 }
-table.comparison-table .comparison-device-name { font-weight: 750; }
-table.comparison-table .comparison-device-tag { font-size: .82em; font-weight: 600; }
-table.comparison-table .comparison-image-placeholder {
-  display: flex;
-  width: 100%;
-  height: 128px;
-  min-height: 128px;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: .8rem;
+table.comparison-table .comparison-device-name {
+  display: block;
+  margin-top: 3px;
+  font-size: clamp(.98rem, 1.15vw, 1.08rem);
+  font-weight: 850;
+  letter-spacing: -.03em;
+  line-height: 1.22;
+  color: var(--light-text, #172033);
+  text-wrap: balance;
+}
+html[data-theme="dark"] table.comparison-table .comparison-device-name {
+  color: var(--dark-text, #edf2ff);
+}
+table.comparison-table .comparison-device-tag {
+  font-size: .78em;
+  font-weight: 650;
+  line-height: 1.35;
   color: var(--muted);
 }
 /* If a third-party image cannot be processed due to cross-origin restrictions, visually blend white
