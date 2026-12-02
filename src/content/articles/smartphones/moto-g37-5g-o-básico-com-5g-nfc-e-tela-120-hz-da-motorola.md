@@ -115,7 +115,7 @@ offers:
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
     url: https://link.amazon/B05GKmsdS
     price: R$799,10
-    rating: 3
+    rating: 4.5
   mercadolivre:
     availability: available
     rating_status: rated
