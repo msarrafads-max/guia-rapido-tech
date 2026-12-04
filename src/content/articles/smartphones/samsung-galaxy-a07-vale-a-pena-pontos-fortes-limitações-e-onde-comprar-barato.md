@@ -1,44 +1,119 @@
 ---
-title: Samsung Galaxy A07 Vale a Pena? Pontos Fortes, Limitações e Onde Comprar Barato
+title: "Galaxy A07 análise: vale a pena o básico mais atualizado da Samsung?"
 slug: samsung-galaxy-a07-analise
 status: published
 date: 2026-11-22T15:13:00-03:00
+updated: 2026-12-04T19:40:00-03:00
 brand: Samsung
 model: Galaxy A07
-seo_title: Galaxy A07 Vale a Pena? Veja Prós, Contras e Menor Preço
-seo_description: Samsung Galaxy A07 vale a pena? Avaliamos desempenho, bateria,
-  tela 90 Hz e as diferenças entre os modelos de 128 GB e 256 GB. Confira os
-  preços!
-keywords: samsung galaxy a07, galaxy a07 128gb, galaxy a07 256gb, samsung galaxy
-  a07 ficha tecnica, galaxy a07 vale a pena, samsung galaxy a07 preco, galaxy
-  a07 e bom, galaxy a07 4g analise, celular samsung barato 2026, galaxy a07
-  pontos positivos e negativos
-image: https://http2.mlstatic.com/D_NQ_NP_2X_765861-MLA95532186080_102025-F.webp
-gallery:
-  - image: https://http2.mlstatic.com/D_Q_NP_798192-MLA119791461575_102026-F.webp
-    caption: "Destaque do processador (Foto: Divulgação / Mercado Livre)"
-  - image: https://http2.mlstatic.com/D_Q_NP_645853-MLA93328863175_092025-F.webp
-    caption: "Tela (Foto: Divulgação / Mercado Livre)"
-  - image: https://http2.mlstatic.com/D_Q_NP_821684-MLA93329040839_092025-F.webp
-    caption: "Atualização (Foto: Divulgação / Mercado Livre)"
+seo_title: Galaxy A07 Vale o Preço? Pontos Positivos, Negativos e Preços
+seo_description: Quer saber se o Samsung Galaxy A07 vale a pena? Veja nosso
+  resumo direto sobre desempenho, bateria, falta de NFC e compare preços na
+  Amazon, Mercado Livre e Shopee.
+quick_summary: Quer saber se o Samsung Galaxy A07 vale a pena? Veja nosso resumo
+  direto sobre desempenho, bateria, falta de NFC e compare preços na Amazon,
+  Mercado Livre e Shopee.
+keywords: samsung galaxy a07 é bom, galaxy a07 vale a pena, galaxy a07 ficha
+  técnica, samsung a07 pontos positivos e negativos, galaxy a07 tem nfc, galaxy
+  a07 vem carregador na caixa, galaxy a07 ou galaxy a06, galaxy a07 vs moto g06,
+  samsung galaxy a07 roda jogos, galaxy a07 câmera é boa
+image: https://ik.imagekit.io/aeofmnypd/Imagens%20site/galaxya07.png?updatedAt=1796424190843
+image_caption: Imagem ilustrativa gerada por inteligência artificial. A
+  aparência pode diferir do produto real.
+gallery: []
 badge: 6 anos de atualizações Android e chip Helio G99 mais ágil
-estimated_price: R$ 799,00 a R$ 899,00 (versão de 128 GB / 4 GB RAM) e R$ 999,00
-  a R$ 1.199,00 (versão de 256 GB / 8 GB RAM) no varejo nacional.
-specs:
-  screen: 6,7" PLS LCD HD+ (720 x 1600 pixels), taxa de atualização de 90 Hz e
-    vidro temperado reforçado.
-  processor: MediaTek Helio G99 (Octa-Core de até 2,2 GHz, litografia de 6 nm) com
-    GPU Mali-G57 MC2.
-  memory: "Disponível em duas versões no Brasil: 4 GB de RAM + 128 GB internos ou
-    8 GB de RAM + 256 GB internos (ambas com RAM Plus virtual e gaveta dedicada
-    para microSD de até 1 TB)."
-  battery: 5.000 mAh com suporte a carregamento rápido de até 25 W (acompanha
-    carregador de 15 W e cabo USB-C na caixa no Brasil).
-  camera_graphics: Traseira dupla de 50 MP (f/1.8, foco automático) + 2 MP
-    (profundidade); frontal de 8 MP (f/2.0), gravando vídeos em Full HD (1080p)
-    a 30 fps.
-  os: Android 15 de fábrica (One UI 7), com garantia oficial de até 6 atualizações
-    de sistema Android e 6 anos de pacotes de segurança.
+estimated_price: R$ 719,00 a R$ 899,00 (versão de 128 GB) | R$ 1.289,00 a R$
+  1.520,00 (versão de 256 GB)
+technical_sheet:
+  title: Ficha técnica completa do Samsung Galaxy A07
+  screen:
+    size: 6,7"
+    panel: PLS LCD
+    resolution: HD+ (720 x 1600 pixels)
+    refresh_rate: 90 Hz
+    brightness: 400 nits (500 nits no modo automático)
+    protection: Vidro temperado reforçado
+  processor_gpu:
+    chipset: MediaTek Helio G99 (6 nm)
+    cpu: Octa-core (2x 2,2 GHz Cortex-A76 + 6x 2,0 GHz Cortex-A55)
+    gpu: Mali-G57 MC2
+  memory_storage:
+    ram: 4 GB (com até 4 GB de RAM Plus virtual) | 8 GB (na versão de 256 GB),
+    ram_type: LPDDR4X
+    storage: 128 GB | 256 GB
+    storage_type: eMMC 5.1
+    microsd: Até 2 TB
+  battery:
+    capacity: 5.000 mAh
+    wired_charging: 25 W
+    wireless_charging: "-"
+    reverse_charging: "-"
+  cameras:
+    primary:
+      megapixels: 50 MP
+      details: f/1.8; foco automático PDAF e zoom digital de até 10x
+      stabilization: ""
+    ultrawide:
+      megapixels: "-"
+      stabilization: ""
+      details: "-"
+    telephoto:
+      megapixels: Câmera auxiliar de profundidade de 2 MP
+      details: abertura f/2.4
+      stabilization: ""
+    front:
+      megapixels: 8 MP
+      details: f/2.2
+      stabilization: ""
+    video_recording: Full HD (1080p) a 60 fps
+  connectivity:
+    os: Android 15 (interface One UI 7.0 com promessa de 6 atualizações de sistema)
+    mobile_network: 4G LTE / Dual Nano SIM dedicado
+    wifi: Wi-Fi 5 Dual Band (2,4 GHz e 5 GHz)
+    bluetooth: Bluetooth 5.3
+    ports: USB-C 2.0 e entrada P2 (3,5 mm)
+    security: Leitor de impressão digital na lateral e reconhecimento facial
+feature_checklist:
+  water_resistance:
+    status: custom
+    custom_text: IP54 (resistente a poeira e respingos)
+  case_included:
+    status: no
+  nfc:
+    status: no
+  headphone_jack:
+    status: yes
+  wireless_charging:
+    status: no
+  esim:
+    status: no
+  stylus:
+    status: no
+  charger_in_box:
+    status: yes
+    custom_text: 15 W
+  microsd:
+    status: yes
+  face_recognition:
+    status: yes
+  title: Checklist Rápido
+  stereo_speakers:
+    status: no
+  fingerprint_reader:
+    status: yes
+gaming_performance:
+  enabled: true
+  games:
+    - game_name: Minecraf
+      fps: 50
+      graphics: Gráficos no médio
+      channel_name: Duck Clever
+      video_url: https://www.youtube.com/watch?v=ryPzEukTWJ4
+    - game_name: Genshin Impact
+      fps: 20
+      graphics: Gráficos no médio
+      channel_name: Duck Clever
+      video_url: https://www.youtube.com/watch?v=ryPzEukTWJ4
 pros:
   - "Longevidade de software inédita na categoria: Promessa oficial de até 6
     gerações de Android e 6 anos de atualizações de segurança."
@@ -60,7 +135,7 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/amazon_icon.png
-    price: "R$727,20 "
+    price: R$718,00
     url: https://link.amazon/B09gbVr42
     rating: 4.8
     detail: Confira variações na loja.
@@ -68,18 +143,33 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/mercadolivre.webp
-    price: R$ 793,19
+    price: R$ 719,10
     detail: Confira variações na loja.
-    url: https://meli.la/2NB6otq
+    url: https://meli.la/1puK6rG
     rating: 4.9
   shopee:
     availability: available
     rating_status: rated
-    url: https://s.shopee.com.br/80ERZuhj8C
+    url: https://s.shopee.com.br/1150gGt9Mr
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
-    price: R$800,31
+    price: R$731,31
     detail: Confira variações na loja.
     rating: 5
+specs:
+  screen: 6,7" PLS LCD HD+ (720 x 1600 pixels), taxa de atualização de 90 Hz e
+    vidro temperado reforçado.
+  processor: MediaTek Helio G99 (Octa-Core de até 2,2 GHz, litografia de 6 nm) com
+    GPU Mali-G57 MC2.
+  memory: "Disponível em duas versões no Brasil: 4 GB de RAM + 128 GB internos ou
+    8 GB de RAM + 256 GB internos (ambas com RAM Plus virtual e gaveta dedicada
+    para microSD de até 1 TB)."
+  battery: 5.000 mAh com suporte a carregamento rápido de até 25 W (acompanha
+    carregador de 15 W e cabo USB-C na caixa no Brasil).
+  camera_graphics: Traseira dupla de 50 MP (f/1.8, foco automático) + 2 MP
+    (profundidade); frontal de 8 MP (f/2.0), gravando vídeos em Full HD (1080p)
+    a 30 fps.
+  os: Android 15 de fábrica (One UI 7), com garantia oficial de até 6 atualizações
+    de sistema Android e 6 anos de pacotes de segurança.
 ---
 
 
