@@ -170,6 +170,46 @@ specs:
     a 30 fps.
   os: Android 15 de fábrica (One UI 7), com garantia oficial de até 6 atualizações
     de sistema Android e 6 anos de pacotes de segurança.
+comparison_table:
+  featured_device:
+    highlight: 6 anos de Android e chip Helio G99 ágil
+    name: Samsung Galaxy A07
+    screen: 6,7" PLS LCD HD+ (720 x 1600), 90 Hz
+    processor: MediaTek Helio G99 (6 nm, até 2,2 GHz)
+    memory: 4 GB ou 8 GB RAM | 128 GB ou 256 GB + microSD
+    battery: 5.000 mAh, suporta 25 W (15 W na caixa)
+    camera_graphics: 50 MP + 2 MP | Frontal 8 MP
+    price: R$ 719 a R$ 899 (128 GB) | R$ 1.289 a R$ 1.520 (256 GB)
+  previous_model:
+    memory: 4 GB RAM | 128 GB + microSD
+    enabled: true
+    camera_graphics: 50 MP + 2 MP | Frontal 8 MP
+    price: R$ 599 a R$ 899 (128 GB)
+    name: Samsung Galaxy A06 - Fora das principais lojas
+    screen: 6,7" PLS LCD HD+ (720 x 1600), 60 Hz
+    battery: 5.000 mAh, suporta 25 W (15 W na caixa)
+    processor: MediaTek Helio G85 (12 nm, até 2,0 GHz)
+    highlight: Configuração bem parecida com a do A07
+    show_image: false
+  competitors:
+    - memory: 4 GB, 6 GB ou 8 GB RAM | 128 GB ou 256 GB + microSD
+      camera_graphics: 50 MP + auxiliar | Frontal 8 MP
+      price: R$ 1.050 a R$ 1.360 (128/256 GB)
+      name: Xiaomi Redmi 15C
+      screen: 6,9" IPS LCD HD+ (720 x 1600), 120 Hz
+      battery: 6.000 mAh, carregador de 33 W
+      processor: MediaTek Helio G81 Ultra (12 nm, até 2,0 GHz)
+      highlight: Bateria de 6.000 mAh e recarga de 33 W
+      show_image: false
+    - memory: 4 GB RAM | 128 GB + microSD
+      camera_graphics: 50 MP (Sony Lytia 600) | Frontal 32 MP
+      price: R$ 772 a R$ 800 (128 GB)
+      name: Motorola Moto G17
+      screen: 6,72" IPS LCD Full HD+ (1080 x 2400), 60 Hz
+      battery: 5.200 mAh, carregador TurboPower de 20 W
+      processor: MediaTek Helio G81 Extreme (12 nm, até 2,0 GHz)
+      highlight: Tela Full HD+, NFC e selfie de 32 MP
+      show_image: false
 ---
 
 
