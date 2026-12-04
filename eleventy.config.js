@@ -15,6 +15,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("articles", api => newestFirst(
     api.getFilteredByGlob("src/content/articles/**/*.md")
   ));
+
+  const reviewsByCategory = category => api => newestFirst(
+    api.getFilteredByGlob("src/content/articles/**/*.md")
+      .filter(article => article.data.category === category)
+  );
+  eleventyConfig.addCollection("smartphoneReviews", reviewsByCategory("smartphones"));
+  eleventyConfig.addCollection("tabletReviews", reviewsByCategory("tablets"));
+  eleventyConfig.addCollection("notebookReviews", reviewsByCategory("notebooks"));
   eleventyConfig.addCollection("guidesList", api => newestFirst(api.getFilteredByGlob("src/content/guides/listas/*.md")));
   eleventyConfig.addCollection("guidesComparison", api => newestFirst(api.getFilteredByGlob("src/content/guides/comparativos/*.md")));
   eleventyConfig.addCollection("editorialGuides", api => newestFirst([
