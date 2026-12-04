@@ -1,5 +1,6 @@
 ---
-title: "Motorola Razr 70 5G: Vale a Pena Comprar o Dobrável Mais Barato do Brasil?"
+title: "Motorola Razr 70 5G análise: ficha técnica, prós e contras e onde
+  comprar mais barato"
 slug: motorola-razr-70-5g-analise
 status: published
 date: 2026-11-21T13:29:00-03:00
