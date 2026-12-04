@@ -1,11 +1,18 @@
 ---
 layout: layouts/base.njk
-permalink: /tablets/index.html
+permalink: "/tablets/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
+pagination:
+  data: collections.tabletReviews
+  size: 12
+  alias: pageArticles
+eleventyComputed:
+  title: "Tablets{% if pagination.pageNumber > 0 %} — Página {{ pagination.pageNumber + 1 }}{% endif %} | Guia Rápido Tech"
 ---
 {% set categoryConfig = categories.tablets %}
 <section class="category-hero container">
-  <div><span class="eyebrow">CATÁLOGO DE TABLETS</span><h1>{{ categoryConfig.title }}</h1><p>{{ categoryConfig.description }}</p></div>
+  <div><span class="eyebrow">CATÁLOGO DE TABLETS{% if pagination.pageNumber > 0 %} · PÁGINA {{ pagination.pageNumber + 1 }}{% endif %}</span><h1>{{ categoryConfig.title }}</h1><p>{{ categoryConfig.description }}</p></div>
 </section>
+{% if pagination.pageNumber == 0 %}
 {% set mainConfigured = (categoryConfig.main_card.article_slugs and categoryConfig.main_card.article_slugs.length) or categoryConfig.main_card.guide_slug %}
 {% set sideConfigured = (categoryConfig.left_card.article_slugs and categoryConfig.left_card.article_slugs.length) or categoryConfig.left_card.guide_slug or (categoryConfig.right_card.article_slugs and categoryConfig.right_card.article_slugs.length) or categoryConfig.right_card.guide_slug %}
 {% if mainConfigured or sideConfigured %}
@@ -43,20 +50,20 @@ permalink: /tablets/index.html
   {% endif %}
 </section>
 {% endif %}
+{% endif %}
 <section class="container catalog-section">
-  <div class="section-heading section-heading-row"><div><span class="eyebrow">CATÁLOGO COMPLETO</span><h2>Encontre por marca</h2><p>Os reviews publicados entram automaticamente no catálogo.</p></div><label class="search-box"><span class="sr-only">Pesquisar produto</span><input type="search" id="catalog-search" placeholder="Pesquisar modelo..." autocomplete="off"></label></div>
-  <div class="brand-filters" role="group" aria-label="Filtrar por marca">
+  <div class="section-heading section-heading-row"><div><span class="eyebrow">CATÁLOGO COMPLETO</span><h2>Encontre por marca</h2><p>Os reviews mais recentes aparecem primeiro, em páginas de até 12 análises.</p></div><label class="search-box"><span class="sr-only">Pesquisar reviews desta página</span><input type="search" id="catalog-search" placeholder="Pesquisar nesta página..." autocomplete="off"></label></div>
+  <div class="brand-filters" role="group" aria-label="Filtrar por marca nesta página">
     <button class="brand-filter is-active" data-brand="all">Todos</button>
     {% for brand in categoryConfig.brands %}<button class="brand-filter" data-brand="{{ brand | lower }}">{{ brand }}</button>{% endfor %}
     <button class="brand-filter" data-brand="other">Outros</button>
   </div>
   <div class="article-grid catalog-grid" id="catalog-grid">
-    {% for article in collections.articles %}
-      {% if article.data.category == "tablets" %}
-        {% include "partials/article-card.njk" %}
-      {% endif %}
+    {% for article in pageArticles %}
+      {% include "partials/article-card.njk" %}
     {% endfor %}
   </div>
   <div class="empty-state catalog-empty" hidden><span>⌕</span><h3>Nenhum review encontrado</h3><p>Tente outra marca ou termo de pesquisa.</p></div>
+  {% include "partials/catalog-pagination.njk" %}
 </section>
 <script src="/assets/js/catalog.js" defer></script>
