@@ -11,9 +11,10 @@ seo_title: Galaxy A08 Vale a Pena Comprar? Ficha Técnica Oficial e Melhores Pre
 seo_description: "Análise completa do Galaxy A08 (SM-A085M): descubra os pontos
   fortes e fracos do básico da Samsung e compare os preços atualizados na
   Amazon, Shopee e Mercado Livre."
-quick_summary: "Análise completa do Galaxy A08 (SM-A085M): descubra os pontos
-  fortes e fracos do básico da Samsung e compare os preços atualizados na
-  Amazon, Shopee e Mercado Livre."
+quick_summary: Quer um celular barato que dure quase dois dias longe da tomada?
+  Analisamos o Galaxy A08 (6.000 mAh, Helio G99+ e 6 anos de updates), apontamos
+  onde a Samsung economizou (sem NFC e sem 5G) e comparamos os melhores preços
+  na Amazon, Mercado Livre e Shopee.
 keywords: samsung galaxy a08, galaxy a08 analise, galaxy a08 ficha tecnica,
   galaxy a08 vale a pena, galaxy a08 preco, galaxy a08 128gb, galaxy a08 bateria
   6000 mah, samsung a08 review, galaxy a08 tem nfc, celular samsung barato 2026
