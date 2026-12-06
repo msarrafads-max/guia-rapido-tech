@@ -7,7 +7,7 @@ date: 2026-11-23T12:22:00-03:00
 updated: 2026-12-06T14:33:00-03:00
 brand: Motorola
 model: Edge 70 Pro (5G)
-seo_title: "Análise Motorola Edge 70 Pro: Câmeras, Bateria e Melhores Ofertas"
+seo_title: Motorola Edge 70 Pro vale o preço? Ficha técnica, bateria e ofertas
 seo_description: Pensando em comprar o Motorola Edge 70 Pro 5G? Analisamos tela,
   desempenho, câmeras e bateria, além de comparar preços e rivais diretos para
   você decidir com segurança.
