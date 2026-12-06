@@ -27,7 +27,7 @@ image_caption: Imagem ilustrativa gerada por inteligência artificial. A
   aparência pode diferir do produto real.
 gallery: []
 badge: Tela Extreme AMOLED 1.5K de 5.200 nits + Carregador 90 W na caixa
-estimated_price: R$ 2.899 - R$ 3.399
+estimated_price: R$ 2.899 - R$ 4100
 technical_sheet:
   title: Ficha técnica do Motorola Edge 70 Pro 5G
   screen:
