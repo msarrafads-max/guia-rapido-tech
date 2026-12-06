@@ -1,0 +1,30 @@
+{% if pagination.hrefs and pagination.hrefs.length > 1 %}
+  {% set totalPages = pagination.hrefs.length %}
+  {% set visibleCount = 5 %}
+  {% set firstVisible = pagination.pageNumber - 2 %}
+  {% if firstVisible < 0 %}{% set firstVisible = 0 %}{% endif %}
+  {% set lastPossibleStart = totalPages - visibleCount %}
+  {% if lastPossibleStart < 0 %}{% set lastPossibleStart = 0 %}{% endif %}
+  {% if firstVisible > lastPossibleStart %}{% set firstVisible = lastPossibleStart %}{% endif %}
+  {% set endVisible = firstVisible + visibleCount %}
+  {% if endVisible > totalPages %}{% set endVisible = totalPages %}{% endif %}
+  <nav class="catalog-pagination" aria-label="Navegação das páginas de reviews">
+    {% if pagination.href.previous %}
+      <a class="catalog-pagination-arrow" href="{{ pagination.href.previous }}" aria-label="Página anterior"><span aria-hidden="true">‹</span><span class="catalog-pagination-label">Anterior</span></a>
+    {% endif %}
+    <ol class="catalog-pagination-pages">
+      {% for pageIndex in range(firstVisible, endVisible) %}
+        <li>
+          {% if pageIndex == pagination.pageNumber %}
+            <span class="catalog-pagination-number is-current" aria-current="page">{{ pageIndex + 1 }}</span>
+          {% else %}
+            <a class="catalog-pagination-number" href="{{ pagination.hrefs[pageIndex] }}" aria-label="Página {{ pageIndex + 1 }}">{{ pageIndex + 1 }}</a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+    {% if pagination.href.next %}
+      <a class="catalog-pagination-arrow" href="{{ pagination.href.next }}" aria-label="Próxima página"><span class="catalog-pagination-label">Seguinte</span><span aria-hidden="true">›</span></a>
+    {% endif %}
+  </nav>
+{% endif %}
