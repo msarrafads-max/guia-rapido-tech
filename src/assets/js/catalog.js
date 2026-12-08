@@ -1,6 +1,7 @@
 (() => {
   const grid = document.getElementById("catalog-grid");
-  if (!grid) return;
+  if (!grid || grid.dataset.paginationInitialized === "true") return;
+  grid.dataset.paginationInitialized = "true";
 
   const cards = Array.from(grid.querySelectorAll(".article-card"));
   const brandButtons = Array.from(document.querySelectorAll(".brand-filter"));
@@ -21,10 +22,10 @@
     .map(button => normalize(button.dataset.brand))
     .filter(brand => brand && brand !== "all" && brand !== "other"));
 
-  // Mantém todos os cards no HTML; a paginação só controla sua exibição no navegador.
+  // Controles acessíveis; os links dos reviews permanecem no HTML gerado.
   const pagination = document.createElement("nav");
   pagination.className = "catalog-pagination";
-  pagination.setAttribute("aria-label", "Paginação do catálogo");
+  pagination.setAttribute("aria-label", "Navegação entre páginas do catálogo");
   pagination.hidden = true;
 
   const status = document.createElement("span");
@@ -42,41 +43,45 @@
 
     return cards.filter(card => {
       const brand = normalize(card.querySelector(".eyebrow")?.textContent || "");
-      const text = normalize(card.textContent || "");
+      const cardText = normalize(card.textContent || "");
       const brandMatch = activeBrand === "all"
         || (activeBrand === "other" ? !knownBrands.has(brand) : brand === activeBrand);
-      const termMatch = !term || text.includes(term);
+      const termMatch = !term || cardText.includes(term);
       return brandMatch && termMatch;
     });
   }
 
-  function getPageItems(totalPages, page) {
-    if (totalPages <= 7) {
-      return Array.from({ length: totalPages }, (_, index) => index + 1);
-    }
-    if (page <= 4) return [1, 2, 3, 4, 5, "ellipsis", totalPages];
-    if (page >= totalPages - 3) {
-      return [1, "ellipsis", totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
-    }
-    return [1, "ellipsis", page - 1, page, page + 1, "ellipsis", totalPages];
-  }
-
-  function makePageButton(label, page, options = {}) {
+  function makeButton(label, targetPage, options = {}) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "catalog-page-button";
     button.textContent = label;
-    button.setAttribute("aria-label", options.ariaLabel || ("Página " + page));
-    if (page === currentPage && !options.disabled) button.setAttribute("aria-current", "page");
-    if (options.disabled) button.disabled = true;
+    button.setAttribute("aria-label", options.ariaLabel || ("Ir para a página " + targetPage));
+
+    if (options.current) {
+      button.setAttribute("aria-current", "page");
+    }
+    if (options.disabled) {
+      button.disabled = true;
+    }
+
     button.addEventListener("click", () => {
-      if (page === currentPage || page < 1) return;
-      currentPage = page;
+      if (options.disabled || targetPage === currentPage) return;
+      currentPage = targetPage;
       apply();
-      const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       grid.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
     });
+
     return button;
+  }
+
+  function getNumberWindow(totalPages) {
+    // Exibe no máximo cinco números consecutivos: duas páginas antes,
+    // a página atual e duas depois, ajustando nas extremidades.
+    const visibleCount = Math.min(5, totalPages);
+    const start = Math.max(1, Math.min(currentPage - 2, totalPages - visibleCount + 1));
+    return Array.from({ length: visibleCount }, (_, index) => start + index);
   }
 
   function renderPagination(totalPages, totalResults) {
@@ -89,25 +94,30 @@
     }
 
     status.textContent = "Página " + currentPage + " de " + totalPages + " · " + totalResults + " reviews";
-    controls.append(makePageButton("Anterior", currentPage - 1, {
+
+    controls.append(makeButton("« Primeira", 1, {
+      ariaLabel: "Ir para a primeira página",
+      disabled: currentPage === 1
+    }));
+    controls.append(makeButton("‹ Anterior", currentPage - 1, {
       ariaLabel: "Página anterior",
       disabled: currentPage === 1
     }));
 
-    getPageItems(totalPages, currentPage).forEach(item => {
-      if (item === "ellipsis") {
-        const ellipsis = document.createElement("span");
-        ellipsis.className = "catalog-page-ellipsis";
-        ellipsis.setAttribute("aria-hidden", "true");
-        ellipsis.textContent = "…";
-        controls.append(ellipsis);
-      } else {
-        controls.append(makePageButton(String(item), item));
-      }
+    const numberWindow = getNumberWindow(totalPages);
+    numberWindow.forEach(page => {
+      controls.append(makeButton(String(page), page, {
+        current: page === currentPage,
+        ariaLabel: "Página " + page
+      }));
     });
 
-    controls.append(makePageButton("Próxima", currentPage + 1, {
+    controls.append(makeButton("Próxima ›", currentPage + 1, {
       ariaLabel: "Próxima página",
+      disabled: currentPage === totalPages
+    }));
+    controls.append(makeButton("Última »", totalPages, {
+      ariaLabel: "Ir para a última página",
       disabled: currentPage === totalPages
     }));
   }
@@ -117,10 +127,13 @@
     const totalPages = Math.max(1, Math.ceil(filteredCards.length / pageSize));
     currentPage = Math.min(Math.max(currentPage, 1), totalPages);
 
-    const start = (currentPage - 1) * pageSize;
-    const visibleCards = new Set(filteredCards.slice(start, start + pageSize));
+    const firstVisibleIndex = (currentPage - 1) * pageSize;
+    const visibleCards = new Set(filteredCards.slice(firstVisibleIndex, firstVisibleIndex + pageSize));
+
     cards.forEach(card => {
-      card.hidden = !visibleCards.has(card);
+      const visible = visibleCards.has(card);
+      card.hidden = !visible;
+      card.setAttribute("aria-hidden", visible ? "false" : "true");
     });
 
     if (empty) empty.hidden = filteredCards.length > 0;
@@ -139,7 +152,6 @@
     apply();
   });
 
-  // Evita deixar o grid escondido abaixo do cabeçalho fixo ao trocar de página.
   grid.style.scrollMarginTop = "110px";
   apply();
 })();
