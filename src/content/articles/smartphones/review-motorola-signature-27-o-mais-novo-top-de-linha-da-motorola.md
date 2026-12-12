@@ -1,12 +1,12 @@
 ---
-title: "Motorola Signature 27 (512 GB): Análise Completa"
+title: "Motorola Signature 27: Análise Completa"
 slug: motorola-signature-27
 status: published
 date: 2026-11-11T14:03:00-03:00
 updated: 2026-11-30T11:09:00-03:00
 brand: Motorola
 model: Motorola Signature 27
-seo_title: Motorola Signature 27 Vale Tudo Isso na Pré-Venda?
+seo_title: Motorola Signature 27 Vale a Pena? Análise e Preço Hoje
 seo_description: Análise do Motorola Signature 27 de 512 GB. Veja o desempenho
   do Snapdragon 8 Elite Extreme Gen 6, bateria de 7.000 mAh e o sistema de
   câmeras com zoom de 200 MP.
@@ -23,7 +23,7 @@ image_caption: Imagem ilustrativa gerada por inteligência artificial. A
   aparência pode diferir do produto real.
 gallery: []
 badge: Potência máxima com Snapdragon Extreme Gen 6 e autonomia de até 2,5 dias
-estimated_price: Pré-venda
+estimated_price: R$ 10.799 – R$ 11.039 (256 GB) | R$ 11.699 – R$ 11.999 (512 GB)
 technical_sheet:
   title: Principais características
   screen:
@@ -114,14 +114,14 @@ offers:
     price: R$11.999,00
     detail: Consulte a disponibilidade na loja.
     url: https://link.amazon/B039o0SsL
-    rating_status: prelaunch
+    rating_status: no_reviews
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
   mercadolivre:
     availability: available
     price: R$ 10.799,10
     detail: Consulte a disponibilidade na loja.
     url: https://meli.la/2p3FnAJ
-    rating_status: prelaunch
+    rating_status: no_reviews
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
   shopee:
     availability: available
