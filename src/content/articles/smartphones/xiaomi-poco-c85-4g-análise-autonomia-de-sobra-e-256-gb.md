@@ -51,7 +51,7 @@ technical_sheet:
       details: /1.8, lente 5P, foco automático PDAF, zoom digital de até 10x e sensor
         auxiliar QVGA
     ultrawide:
-      megapixels: Nãi possui
+      megapixels: Não possui
     telephoto:
       megapixels: Não possui
     front:
