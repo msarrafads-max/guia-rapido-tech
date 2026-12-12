@@ -3,7 +3,7 @@ title: "Motorola Signature 27: Análise Completa"
 slug: motorola-signature-27
 status: published
 date: 2026-11-11T14:03:00-03:00
-updated: 2026-11-30T11:09:00-03:00
+updated: 2026-12-11T22:06:00-03:00
 brand: Motorola
 model: Motorola Signature 27
 seo_title: Motorola Signature 27 Vale a Pena? Análise e Preço Hoje
