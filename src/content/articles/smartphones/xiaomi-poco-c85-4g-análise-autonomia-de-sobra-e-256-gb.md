@@ -130,7 +130,7 @@ offers:
     rating: 4.8
   shopee:
     availability: available
-    rating_status: unavailable
+    rating_status: rated
     detail: Os vendedores podem ser independentes. Confira a reputação do vendedor e
       as condições diretamente na loja antes da compra — o Guia Rápido Tech não
       intermedeia vendas e não se responsabiliza pelas transações.
