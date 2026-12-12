@@ -113,22 +113,22 @@ offers:
     availability: available
     price: R$11.999,00
     detail: Consulte a disponibilidade na loja.
-    url: https://www.amazon.com.br/Smartphone-Motorola-Signature-27-5G/dp/B0HP3YPLXQ?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1LLK8C0MJC1I0&dib=eyJ2IjoiMSJ9.BL3sBjRX4ALg59VmL0wdzIE4GiB6ZsiHaKzYvWC4-A0Z7YsAdnYzDm-siWumHD9lk1vd9mhi5EvV39pYeN23VuFaDiVgCKwmsgiI3QCR12XTBkTjzWusY0T1vmqVEDOb6awn3-2W3grwLMA4UERFlz0s20wPT6BUKQa1vdUaaWXg2BHsiPonPIhM5MKhl7pbIzw819hWOwFnH8FGxroBmg5JWUrYId_M2xP1wtuvFizVIG94d5CQv8J50OuS2nzYxQ9qxFdgsdkyJP4ALo0lhYwhyQsaDAycumqZoFg1VZ0.Yby0mwaDUH-IediT9ooRCsQErEbt8-ahXwf4kyG_L_g&dib_tag=se&keywords=motorola%2Bsignature%2B27&qid=1794416647&sprefix=motorola%2Bsignature%2B%2Caps%2C352&sr=8-6&ufe=app_do%3Aamzn1.fos.a492fd4a-f54d-4e8d-8c31-35e0a04ce61e&th=1&linkCode=ll2&tag=guiatech0f3-20&linkId=d41589bf8407bfc2de4d6c8a3c6dea1d&ref_=as_li_ss_tl
+    url: https://link.amazon/B039o0SsL
     rating_status: prelaunch
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
   mercadolivre:
     availability: available
     price: R$ 10.799,10
     detail: Consulte a disponibilidade na loja.
-    url: https://www.mercadolivre.com.br/social/mn20261104102749986?matt_word=mn20261104102749986&matt_tool=60495128&forceInApp=true&ref=BK4mG8Xl2qm61WYqE8hJakis%2FLU%2FnE1keoZNej0PJrqik0nia8Vjhm4MyRI6YzPvId85OUwiENfL%2Fpk2aL37JLR1jr4ntW5DriZLiiyk8umQhuoJLOqcAKIfT6SMmJpRrDtC0Yv0pjGfuDPcWGuU1nI7qK9QpYxCoJhmhCtyIqgtPHkdN1jjm%2Fg3Z5mzEKR6tzkW9Q8Y35MG%2FguLmO%2FyjJ%2FpvAkPDcLkSMlhawht1vxmszzPw7pyp9t6fLaKz1lg34Nv1A%3D%3D
+    url: https://meli.la/2p3FnAJ
     rating_status: prelaunch
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
   shopee:
-    availability: unavailable
-    price: ""
+    availability: available
+    price: R$10.671,18
     detail: Consulte a disponibilidade na loja.
-    url: ""
-    rating_status: prelaunch
+    url: https://s.shopee.com.br/60TrtBEx0X
+    rating_status: no_reviews
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 youtube_url: ""
 summary_analysis: O Motorola Signature 27 estabelece um novo patamar no segmento
