@@ -161,6 +161,7 @@ comparison_table:
       screen: 6,7" Super AMOLED Plus Full HD+ (2340 x 1080 px), 120 Hz, 1.900 nits
       battery: 5.000 mAh | Suporta até 45W (fonte de 15W na caixa)
       processor: Samsung Exynos 1680 (4 nm)
+      article_slug: samsung-galaxy-a57-5g-analise
       highlight: Corpo ultrafino de 6,9 mm, chip Exynos 1680 e ultrawide de 12 MP
       show_image: false
     - memory: 8 GB ou 12 GB RAM | 256 GB ou 512 GB
