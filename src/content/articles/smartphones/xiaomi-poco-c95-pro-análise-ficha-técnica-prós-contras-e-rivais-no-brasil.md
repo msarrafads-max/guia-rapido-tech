@@ -3,6 +3,7 @@ title: "Xiaomi Poco C95 Pro análise: ficha técnica, prós, contras e rivais no
 slug: xiaomi-poco-c95-pro-analise
 status: published
 date: 2026-12-09T11:29:00-03:00
+updated: 2026-12-27T17:58:00-03:00
 brand: Xiaomi
 model: Poco C95 Pro
 seo_title: Poco C95 Pro é bom para jogos e fotos? Veja prós, contras e preço
@@ -126,7 +127,7 @@ offers:
     rating_status: rated
     store_icon: /assets/images/uploads/mercadolivre.webp
     url: https://meli.la/1kxfKbv
-    price: R$1.630
+    price: R$1.565
     detail: No momento, o aparelho está disponível apenas via vendedores
       independentes no Mercado Livre (não oficial). Os preços, avaliações e a
       disponibilidade podem mudar. Confira a reputação do vendedor e as
