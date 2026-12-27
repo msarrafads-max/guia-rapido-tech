@@ -3,6 +3,7 @@ title: "Xiaomi POCO C85 4G análise: autonomia de sobra e 256 GB"
 slug: xiaomi-poco-c85-analise
 status: published
 date: 2026-12-11T22:47:00-03:00
+updated: 2026-12-27T17:55:00-03:00
 brand: Xiaomi
 model: POCO C85
 seo_title: "Xiaomi POCO C85 4G: é bom para o dia a dia? Análise completa"
