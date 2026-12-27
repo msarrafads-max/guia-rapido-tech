@@ -112,9 +112,9 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/amazon_icon.png
-    url: https://link.amazon/B03OBaySg
-    rating: 4.6
-    price: "R$1.348,04 "
+    url: https://link.amazon/B08v3WEYl
+    rating: 4.8
+    price: R$1.139,90
     detail: Os vendedores podem ser independentes. Confira a reputação do vendedor e
       as condições diretamente na loja antes da compra — o Guia Rápido Tech não
       intermedeia vendas e não se responsabiliza pelas transações.
@@ -122,12 +122,12 @@ offers:
     availability: available
     rating_status: rated
     store_icon: /assets/images/uploads/mercadolivre.webp
-    url: https://meli.la/1H57o8H
-    price: R$1.719,90
+    url: https://meli.la/1tNZvNP
+    price: R$1.219
     detail: Os vendedores podem ser independentes. Confira a reputação do vendedor e
       as condições diretamente na loja antes da compra — o Guia Rápido Tech não
       intermedeia vendas e não se responsabiliza pelas transações.
-    rating: 4.8
+    rating: 4.7
   shopee:
     availability: available
     rating_status: rated
@@ -135,7 +135,7 @@ offers:
       as condições diretamente na loja antes da compra — o Guia Rápido Tech não
       intermedeia vendas e não se responsabiliza pelas transações.
     store_icon: /assets/images/uploads/shopee_logo.svg.webp
-    price: R$1.558,25
+    price: R$1.357,83
     url: https://s.shopee.com.br/1qeJ2s0bRB
     rating: 4.9
 comparison_table:
