@@ -3,7 +3,7 @@ title: "Motorola Signature 27: Análise Completa"
 slug: motorola-signature-27
 status: published
 date: 2026-11-11T14:03:00-03:00
-updated: 2026-12-11T22:06:00-03:00
+updated: 2027-01-01T17:32:00-03:00
 brand: Motorola
 model: Motorola Signature 27
 seo_title: Motorola Signature 27 Vale a Pena? Análise e Preço Hoje
@@ -118,14 +118,15 @@ offers:
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
   mercadolivre:
     availability: available
-    price: R$ 10.799,10
+    price: R$11.399,05
     detail: Consulte a disponibilidade na loja.
     url: https://meli.la/2p3FnAJ
-    rating_status: no_reviews
+    rating_status: rated
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
+    rating: 5
   shopee:
     availability: available
-    price: R$10.671,18
+    price: R$11.867,08
     detail: Consulte a disponibilidade na loja.
     url: https://s.shopee.com.br/60TrtBEx0X
     rating_status: no_reviews
