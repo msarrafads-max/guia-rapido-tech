@@ -4,7 +4,7 @@ title: "Moto G37 5G: Análise Detalhada do Celular de Entrada com Som Estéreo e
 slug: motorola-moto-g37-5g-analise
 status: published
 date: 2026-11-17T09:32:00-03:00
-updated: 2026-12-02T15:35:00-03:00
+updated: 2027-01-01T14:37:00-03:00
 brand: Motorola
 model: Moto G37 5G (64 GB / 128 GB)
 seo_title: "Moto G37 5G por menos de R$ 800: agora vale a pena?"
@@ -114,37 +114,24 @@ offers:
     detail: Valor referente à versão de 64 GB (opção de 128 GB disponível no anúncio).
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
     url: https://link.amazon/B05GKmsdS
-    price: R$799,10
-    rating: 4.5
+    price: R$899,10
+    rating: 4.8
   mercadolivre:
     availability: available
     rating_status: rated
     detail: Valor referente à versão de 64 GB (opção de 128 GB disponível no anúncio).
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
     url: https://meli.la/2aTEJbR
-    price: R$799
+    price: R$899,89
     rating: 4.9
   shopee:
     availability: available
     rating_status: rated
     detail: Valor referente à versão de 128 GB.
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-    price: R$960,53
+    price: R$1.047,93
     url: https://s.shopee.com.br/70Lm2ea921
-    rating: 4.9
-specs:
-  screen: 6,7" LCD HD+ (720 x 1604 pixels), taxa de atualização de 120 Hz, brilho
-    de até 1.050 nits e proteção Corning Gorilla Glass 7i.
-  processor: MediaTek Dimensity 6300 (Octa-Core de até 2,4 GHz, litografia de 6
-    nm) com GPU Mali-G57 MC2.
-  memory: 4 GB de RAM física (+ até 8 GB via RAM Boost) e 64 GB de armazenamento
-    interno (expansível via cartão microSD de até 1 TB).
-  battery: 5.200 mAh (autonomia estimada de até 63 horas pela fabricante) com
-    carregador rápido TurboPower de 20 W incluso na caixa.
-  camera_graphics: Traseira principal de 50 MP (f/1.8, Quad Pixel) + sensor
-    auxiliar de luz/flicker; Frontal de 8 MP (f/2.0) com gravação até 2K/Full HD
-    a 30 fps.
-  os: Android 16 de fábrica (com recursos Gemini e Circule para Pesquisar).
+    rating: 5
 comparison_table:
   featured_device:
     name: Moto G37 5G
@@ -184,6 +171,20 @@ comparison_table:
       processor: Qualcomm Snapdragon 6s Gen 3 (6 nm)
       highlight: Bateria gigante de 7.000 mAh e tela Full HD+ 144 Hz
       show_image: false
+youtube_url: https://www.youtube.com/watch?v=Ak8r7MdOhSI&t=1s
+specs:
+  screen: 6,7" LCD HD+ (720 x 1604 pixels), taxa de atualização de 120 Hz, brilho
+    de até 1.050 nits e proteção Corning Gorilla Glass 7i.
+  processor: MediaTek Dimensity 6300 (Octa-Core de até 2,4 GHz, litografia de 6
+    nm) com GPU Mali-G57 MC2.
+  memory: 4 GB de RAM física (+ até 8 GB via RAM Boost) e 64 GB de armazenamento
+    interno (expansível via cartão microSD de até 1 TB).
+  battery: 5.200 mAh (autonomia estimada de até 63 horas pela fabricante) com
+    carregador rápido TurboPower de 20 W incluso na caixa.
+  camera_graphics: Traseira principal de 50 MP (f/1.8, Quad Pixel) + sensor
+    auxiliar de luz/flicker; Frontal de 8 MP (f/2.0) com gravação até 2K/Full HD
+    a 30 fps.
+  os: Android 16 de fábrica (com recursos Gemini e Circule para Pesquisar).
 ---
 
 
