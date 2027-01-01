@@ -4,7 +4,7 @@ title: "Samsung Galaxy S26 Ultra 5G: Análise, Ficha Técnica e Onde Comprar Mai
 slug: galaxy-s26-ultra-analise-completa
 status: published
 date: 2026-11-13T16:46:00-03:00
-updated: 2026-12-09T12:02:00-03:00
+updated: 2027-01-01T17:23:00-03:00
 brand: Samsung
 model: Galaxy S26 Ultra 5G (512GB)
 seo_title: "Review Galaxy S26 Ultra 5G: Tudo Sobre o Top de Linha Samsung"
@@ -133,24 +133,24 @@ offers:
     rating_status: rated
     store_icon: https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
     url: https://link.amazon/B0gMuqpGj
-    price: R$8.198,99
+    price: "R$8.999,00 "
     detail: Consulte a disponibilidade na loja.
     rating: 4.8
   mercadolivre:
     availability: available
     rating_status: rated
     store_icon: https://static.wikia.nocookie.net/logopedia/images/1/1a/MercadoLivre.svg/revision/latest/scale-to-width-down/250?cb=20250929015014
-    url: https://meli.la/23PqTzi
+    url: https://meli.la/21bttFL
     detail: Consulte a disponibilidade na loja.
-    price: R$8.000
+    price: R$6.999
     rating: 4.9
   shopee:
     availability: available
     rating_status: rated
-    detail: "ATENÇÃO: Versão de 256 Gb"
+    detail: ATENÇÃO! Versão de 256 Gb
     url: https://s.shopee.com.br/LpDfRQc4b
     store_icon: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopee_logo.svg/330px-Shopee_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-    price: R$8.121,58
+    price: R$10.596,53
     rating: 4.9
 specs:
   screen: 6,9 polegadas Dynamic LTPO AMOLED 2X, resolução Quad HD+ (1440 x 3120
